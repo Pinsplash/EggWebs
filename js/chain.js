@@ -710,17 +710,17 @@ function LogChains(Chains)
 	console.log(")");
 }
 
-function LogChainAdd(NewChain, Chains, Depth, MaxDepth, MacroDepth, Location)
+function LogChainAdd(NewChain, Chains, Depth, MaxDepth, MacroDepth, CodeLocation)
 {
 	let Learner = NewChain["LearnList"][0];
 	let Instance = Learner["ShowInstance"];
-	console.log(Depth + " " + MacroDepth + " Adding chain for " + Learner["MoveName"] + " to list (" + GetLearnerSpecies(Learner) + ", " + MethodStr(Instance, ", ") + ", location " + Location + ") (");
+	console.log(Depth + " " + MacroDepth + " Adding chain for " + Learner["MoveName"] + " to list (" + GetLearnerSpecies(Learner) + ", " + MethodStr(Instance, ", ") + ", location " + CodeLocation + ") (");
 	LogChains(Chains);
 }
 /*
-function LogChainClear(Chains, Depth, MaxDepth, MacroDepth, Location)
+function LogChainClear(Chains, Depth, MaxDepth, MacroDepth, CodeLocation)
 {
-	console.log(Depth + " " + MacroDepth + " Clearing chains (location " + Location + ") (");
+	console.log(Depth + " " + MacroDepth + " Clearing chains (location " + CodeLocation + ") (");
 	LogChains(Chains);
 }
 */
@@ -767,9 +767,9 @@ function ComboAddMove(MoveName, Satisfied)
 	g_ComboData["SatisfiedStatus"].push(Satisfied);
 }
 
-function ComboSetSatisfied(WantedMove, Satisfied, Location)
+function ComboSetSatisfied(WantedMove, Satisfied, CodeLocation)
 {
-	console.log(WantedMove + (Satisfied ? " Satisfied" : " Not satisfied") + " (location " + Location + ")");
+	console.log(WantedMove + (Satisfied ? " Satisfied" : " Not satisfied") + " (location " + CodeLocation + ")");
 	for (let iMove = 0; iMove < g_Combo; iMove++)
 	{
 		if (g_ComboData["ComboMoves"][iMove] === WantedMove)
