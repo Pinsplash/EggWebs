@@ -76,12 +76,10 @@ function ProcessMove(ReadFile)
 			if (!LevelupSection && TextLine === "===By [[Level|leveling up]]===")
 				LevelupSection = true;
 			else if (!TMTutorSection && (
-				TextLine === "===By [[TM]]===" ||
-				TextLine === "===By [[Move Tutor]]===" ||
-				TextLine === "===By [[TM]]/[[HM]]===" ||
-				TextLine === "===By [[TM]]/[[TR]]===" ||
-				TextLine === "===By [[TM]]/[[Move Tutor]]===" ||
-				TextLine === "===By [[TM]]/[[TR]]/[[Move Tutor]]==="))
+				TextLine.includes("[[TM]]") ||
+				TextLine.includes("[[Move Tutor]]") ||
+				TextLine.includes("[[HM]]") ||
+				TextLine.includes("[[TR]]")))
 				TMTutorSection = true;
 			else if (!BreedSection && TextLine === "===By {{pkmn|breeding}}===")
 				BreedSection = true;
