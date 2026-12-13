@@ -10,7 +10,7 @@
 |damagecategory=Physical
 |basepp=30
 |maxpp=48
-|power={{tt|25|10 in Generations III-IV}}
+|power={{tt|25|10 prior to Generation V}}
 |accuracy=100
 |bdesc=Attacks 2-5 times in a row.
 |gen=III
@@ -104,6 +104,7 @@ Bullet Seed will always hit 5 times. When used as a [[Plus Move]], it will alway
 {{movedescentry|{{gameabbrev6|XYORAS}}<br>{{gameabbrev7|SMUSUMPE}}<br>{{gameabbrev8|SwShBDSPLA}}|The user forcefully shoots seeds at the target two to five times in a row.}}
 {{movedescentry|{{gameabbrev9|SV}}|The user attacks by forcefully shooting seeds at the target. This move hits two to five times in a row.}}
 {{movedescentry|{{gameabbrev9|ZA}}|The user attacks by forcefully shooting out five seeds, one after the other.}}
+{{movedescentry|{{gameabbrevss|Champs}}|The user attacks 2 to 5 times in a row.}}
 |}
 |}{{left clear}}
 
@@ -232,8 +233,8 @@ Bullet Seed will always hit 5 times. When used as a [[Plus Move]], it will alway
 {{Moveentry/6|0549|Lilligant|type=Grass|1|Grass|Grass|||−||✔|STAB='''}}
 {{Moveentry/6|0549|formsig=H|Lilligant|type=Grass|type2=Fighting|1|Grass|Grass|form=Hisuian Form|||||✔|STAB='''}}
 {{Moveentry/6|0556|Maractus|type=Grass|1|Grass|Grass|||✔|||STAB='''}}
-{{Moveentry/6|0568|Trubbish|type=Poison|1|Mineral|Mineral|||–|||✔}}
-{{Moveentry/6|0569|Garbodor|type=Poison|1|Mineral|Mineral|||–|||✔}}
+{{Moveentry/6|0568|Trubbish|type=Poison|1|Mineral|Mineral|||−|||✔}}
+{{Moveentry/6|0569|Garbodor|type=Poison|1|Mineral|Mineral|||−|||✔}}
 {{Moveentry/6|0572|Minccino|type=Normal|1|Field|Field|||−||✔}}
 {{Moveentry/6|0573|Cinccino|type=Normal|1|Field|Field|||✔||✔}}
 {{Moveentry/6|0585|Deerling|type=Normal|type2=Grass|1|Field|Field|form=All forms|||||✔|STAB='''}}
@@ -259,6 +260,7 @@ Bullet Seed will always hit 5 times. When used as a [[Plus Move]], it will alway
 {{Moveentry/6|0733|Toucannon|type=Normal|type2=Flying|1|Flying|Flying|||||✔}}
 {{Moveentry/6|0753|Fomantis|type=Grass|1|Grass|Grass|||✔||✔|STAB='''}}
 {{Moveentry/6|0754|Lurantis|type=Grass|1|Grass|Grass|||✔||✔|STAB='''}}
+{{Moveentry/6|0761|Bounsweet|type=Grass|1|Grass|Grass|||−||✔|STAB='''}}
 {{Moveentry/6|0762|Steenee|type=Grass|1|Grass|Grass|||−||✔|STAB='''}}
 {{Moveentry/6|0763|Tsareena|type=Grass|1|Grass|Grass|||−||✔|STAB='''}}
 {{Moveentry/6|0764|Comfey|type=Fairy|1|Grass|Grass|||✔||✔}}
@@ -335,26 +337,45 @@ Bullet Seed will always hit 5 times. When used as a [[Plus Move]], it will alway
 {{Moveentry/1|0511|Pansage|type=Grass|1|Field|Field|[[List of Wi-Fi Japanese event Pokémon distributions in Generation V#Cilan's Pansage|Mystery Egg]]<br>[[List of local English event Pokémon distributions in Generation V#Cilan's Pansage|Secret Egg]]<br>[[List of local Japanese event Pokémon distributions in Generation V#Cilan's Pansage|Pokémon Center Best Wishes]]|STAB='''}}
 {{Movefoot|Grass|1}}
 
+===In {{g|Champions}}===
+{{Movehead/Champions|Grass}}
+{{Moveentry/Champions|0003|Venusaur|type=Grass|type2=Poison|✔|STAB='''}}
+{{Moveentry/Champions|0045|Vileplume|type=Grass|type2=Poison|✔|STAB='''}}
+{{Moveentry/Champions|0071|Victreebel|type=Grass|type2=Poison|✔|STAB='''}}
+{{Moveentry/Champions|0154|Meganium|type=Grass|✔|STAB='''}}
+{{Moveentry/Champions|0214|Heracross|type=Bug|type2=Fighting|✔}}
+{{Moveentry/Champions|0254|Sceptile|type=Grass|✔|STAB='''}}
+{{Moveentry/Champions|0317|Swalot|type=Poison|✔}}
+{{Moveentry/Champions|0389|Torterra|type=Grass|type2=Ground|✔|STAB='''}}
+{{Moveentry/Champions|0407|Roserade|type=Grass|type2=Poison|✔|STAB='''}}
+{{Moveentry/Champions|0460|Abomasnow|type=Grass|type2=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0470|Leafeon|type=Grass|✔|STAB='''}}
+{{Moveentry/Champions|0497|Serperior|type=Grass|✔|STAB='''}}
+{{Moveentry/Champions|0505|Watchog|type=Normal|✔}}
+{{Moveentry/Champions|0512|Simisage|type=Grass|✔|STAB='''}}
+{{Moveentry/Champions|0569|Garbodor|type=Poison|−}}
+{{Moveentry/Champions|0640|Virizion|type=Grass|type2=Fighting|✔|STAB='''}}
+{{Moveentry/Champions|0652|Chesnaught|type=Grass|type2=Fighting|✔|STAB='''}}
+{{Moveentry/Champions|0673|Gogoat|type=Grass|✔|STAB='''}}
+{{Moveentry/Champions|0711|Gourgeist|type=Ghost|type2=Grass|form=All forms|✔|STAB='''}}
+{{Moveentry/Champions|0724|Decidueye|type=Grass|type2=Ghost|✔|STAB='''}}
+{{Moveentry/Champions|0724|formsig=H|Decidueye|type=Grass|type2=Fighting|form=Hisuian Form|✔|STAB='''}}
+{{Moveentry/Champions|0733|Toucannon|type=Normal|type2=Flying|✔}}
+{{Moveentry/Champions|0763|Tsareena|type=Grass|✔|STAB='''}}
+{{Moveentry/Champions|0812|Rillaboom|type=Grass|✔|STAB='''}}
+{{Moveentry/Champions|0841|Flapple|type=Grass|type2=Dragon|✔|STAB='''}}
+{{Moveentry/Champions|0842|Appletun|type=Grass|type2=Dragon|✔|STAB='''}}
+{{Moveentry/Champions|0877|Morpeko|type=Electric|type2=Dark|✔}}
+{{Moveentry/Champions|0908|Meowscarada|type=Grass|type2=Dark|✔|STAB='''}}
+{{Moveentry/Champions|0925|Maushold|type=Normal|form=All forms|✔}}
+{{Moveentry/Champions|0930|Arboliva|type=Grass|type2=Normal|✔|STAB='''}}
+{{Moveentry/Champions|0952|Scovillain|type=Grass|type2=Fire|✔|STAB='''}}
+{{Moveentry/Champions|1019|Hydrapple|type=Grass|type2=Dragon|✔|STAB='''}}
+{{Movefoot/Champions|Grass}}
+
 ==In other games==
-===[[Pokémon Mystery Dungeon series]]===
-Bullet Seed inflicts damage, hitting the target 2-5 times per use. Each hit has a separate accuracy check, though the move will continue even when a hit fails. The move's critical-hit rate is reduced (2% in the Rescue Team, Explorers and Adventure Squad series).
-
-Prior to {{pkmn|Mystery Dungeon: Gates to Infinity|Gates to Infinity}}, if a targeted Pokémon faints in middle of the attack, the remaining projectiles will be able to hit a new target, and are still executed if a {{DL|Seed|Reviver Seed}} activates.
-
-{{MDMoveheader|type=grass}}
-{{MDMoveRow|game=RB|pow=10|pp=10|acc=78%|range=10 tiles away|target=All|cuts=Yes}}
-{{MDMoveRow|game=TDS|pow=10|pp=10|acc=48%|range=10 tiles away|target=All|cuts=Yes}}
-{{MDMoveRow|game=BSL|pow=10|pp=10|acc=48%|range=10 tiles away|target=All|cuts=Yes}}
-{{MDMoveRow|game=GTI|pow=2|powmax=99|pp=20|ppmax=99|acc=65%|accmax=85%|range=10 tiles away|target=All|cuts=Yes}}
-{{MDMoveRow|game=SMD|pow=2|powmax=50|pp=15|ppmax=30|acc=50%|accmax=85%|range=4 tiles away|target=Enemy|cuts=Yes}}
-{{MDMovefoot|type=grass|RB=yes|TDS=yes|BSL=yes|GTI=yes|SMD=yes|RTDX=yes}}
-
-===Super Smash Bros. series===
-[[File:Bullet Seed SSBB.png|225px|thumb|Bullet Seed in Super Smash Bros. Brawl]]
-{{sbw|Bullet Seed}} is {{SSB|Pokémon Trainer|Ivysaur}}'s Neutral Special move. Using it causes seeds to shoot up from Ivysaur's bulb, dealing repeated damage to those caught in the flare.
-
 ===[[Pokémon GO]]===
-In Pokémon GO, Bullet Seed is a Fast Attack that has been available since February 16, 2017.
+Bullet Seed is a Fast Attack that has been available since February 16, 2017.
 
 {{GoFastAttack
 |id=271
@@ -386,7 +407,7 @@ In Pokémon GO, Bullet Seed is a Fast Attack that has been available since Febru
 {| class="roundy" style="margin:auto; background:#{{grass color}}; border:3px solid #{{grass color dark}}; text-align:center; width:80%"
 |- style="background: #{{grass color light}}"
 ! style="{{roundytl|5px}}" | Name
-! {{color2|000|Damage category|Category}}
+! {{color2|000|Move category|Category}}
 ! Move gauge cost
 ! MP<br>(uses)
 ! Base {{color2|000|power}}
@@ -410,7 +431,20 @@ In Pokémon GO, Bullet Seed is a Fast Attack that has been available since Febru
 |style="{{roundybr|5px}}"|{{sync|Brendan|Treecko}}/Grovyle/Sceptile<hr>{{sync|Ramos|Weepinbell}}/Victreebel<hr>{{sync|Acerola|Tapu Bulu|sygna=y}}<hr>{{sync|Greta|Breloom}}<hr>{{sync|Morgan|Virizion}}<hr>{{sync|Clavell|Sprigatito|Alt.}}<hr>{{sync|Rosa|Deerling|Academy}}<hr>{{sync|Samson Oak|Exeggutor}}<hr>{{sync|Skyla|Jumpluff|Summer 2025}}
 |}
 
-==={{g|Rumble Rush}}===
+===[[Pokémon Mystery Dungeon series]]===
+Bullet Seed inflicts damage, hitting the target 2-5 times per use. Each hit has a separate accuracy check, though the move will continue even when a hit fails. The move's critical-hit rate is reduced (2% in the Rescue Team, Explorers and Adventure Squad series).
+
+Prior to {{pkmn|Mystery Dungeon: Gates to Infinity|Gates to Infinity}}, if a targeted Pokémon faints in middle of the attack, the remaining projectiles will be able to hit a new target, and are still executed if a {{DL|Seed|Reviver Seed}} activates.
+
+{{MDMoveheader|type=grass}}
+{{MDMoveRow|game=RB|pow=10|pp=10|acc=78%|range=10 tiles away|target=All|cuts=Yes}}
+{{MDMoveRow|game=TDS|pow=10|pp=10|acc=48%|range=10 tiles away|target=All|cuts=Yes}}
+{{MDMoveRow|game=BSL|pow=10|pp=10|acc=48%|range=10 tiles away|target=All|cuts=Yes}}
+{{MDMoveRow|game=GTI|pow=2|powmax=99|pp=20|ppmax=99|acc=65%|accmax=85%|range=10 tiles away|target=All|cuts=Yes}}
+{{MDMoveRow|game=SMD|pow=2|powmax=50|pp=15|ppmax=30|acc=50%|accmax=85%|range=4 tiles away|target=Enemy|cuts=Yes}}
+{{MDMovefoot|type=grass|RB=yes|TDS=yes|BSL=yes|GTI=yes|SMD=yes|RTDX=yes}}
+
+===[[Pokémon Rumble Rush]]===
 {{RumbleRushPhysicalAttack|move=Bullet Seed|type=Grass
 |stars=4
 |pow=20.66411 (Hits 1-4), 56.4819 (Hit 5)
@@ -421,8 +455,14 @@ In Pokémon GO, Bullet Seed is a Fast Attack that has been available since Febru
 |crit=1.5
 |effect=None}}
 
-==={{g|UNITE}}===
-In Pokémon UNITE, Bullet Seed is {{p|Greedent}}'s first move. It is obtained by reaching level 7 and upgrading {{m|Tackle}} into it instead of {{m|Belch}}. The user spits Berry seeds in the designated direction, dealing damage to enemies in the area of effect and decrease their movement speed for a short time. The more Oran Berries the user has stashed, the more damage this move deals. At level 13, this move's damage is increased.
+===[[Pokémon UNITE]]===
+{{MoveUNITE/Header|move=Bullet Seed|type=Grass}}
+{{MoveUNITE|move=Bullet Seed|pokemon=Greedent|level=7|cooldown=4.5|description=Has the user spit Berry seeds in the designated direction, dealing damage to opposing Pokémon in the area of effect and decreasing their movement speed for a short time. The more Berries the user had stashed away, the more damage this move deals.|upgradelevel=13|upgrade=Increases damage dealt by this move.}}
+{{MoveUNITE/Footer}}
+
+===Super Smash Bros. series===
+[[File:Bullet Seed SSBB.png|225px|thumb|Bullet Seed in Super Smash Bros. Brawl]]
+{{sbw|Bullet Seed}} is {{SSB|Pokémon Trainer|Ivysaur}}'s Neutral Special move. Using it causes seeds to shoot up from Ivysaur's bulb, dealing repeated damage to those caught in the flare.
 
 ===Description===
 {{movedesc|Grass}}
@@ -444,7 +484,7 @@ In Pokémon UNITE, Bullet Seed is {{p|Greedent}}'s first move. It is obtained by
 {{movemid|type=grass|user=Shiftry (Pokémon)|user1=A wild Shiftry|startcode=BW135|startname=Mystery on a Deserted Island!}}
 {{movep|type=grass|ms=0273|pkmn=Seedot|method=Seedot spins around quickly and releases multiple glowing yellow seeds at the opponent, or Seedot jumps into the air and releases multiple glowing yellow seeds at the opponent from the top of its head.}}
 {{movemid|type=grass|user=Seedot (Pokémon)|user1=Multiple wild Seedot|startcode=AG037|startname=Jump for Joy!}}
-{{movemid|type=grass|pkmn=Seedot (Pokémon)|user1=A wild Seedot|startcode=DP134|startname=Promoting Healthy Tangrowth!}}
+{{movemid|type=grass|pkmn=Seedot (Pokémon)|user=Seedot (Pokémon)|user1=A wild Seedot|startcode=DP134|startname=Promoting Healthy Tangrowth!}}
 {{movep|type=grass|ms=0274|pkmn=Nuzleaf|method=Nuzleaf spits glowing yellow or light blue seeds from its mouth at the opponent at a high velocity.}}
 {{movemid|type=grass|user=Nuzleaf (Pokémon)|user1=Multiple wild Nuzleaf|startcode=AG037|startname=Jump for Joy!}}
 {{movemid|type=grass|user=Nuzleaf (Pokémon)|user1=Multiple wild Nuzleaf|startcode=M13|startname=Zoroark: Master of Illusions}}
@@ -528,14 +568,16 @@ In Pokémon UNITE, Bullet Seed is {{p|Greedent}}'s first move. It is obtained by
 {{movep|type=grass|ms=0820|pkmn=Greedent|method=Greedent fires multiple light green seeds from its mouth at the opponent.}}
 {{movemid|type=grass|user=Goh's Greedent|startcode=JN101|startname=A One-Stick Wonder!}}
 {{movep|type=grass|ms=0951|pkmn=Capsakid|method=Capsakid fires multiple light green seeds from its mouth at the opponent.}}
-{{movebtm|type=grass|user=Capsakid (Pokémon)|user1=A wild Capsakid|startcode=HZ052|startname=Wattrel's High Wind Warning!}}
+{{movemid|type=grass|user=Capsakid (Pokémon)|user1=A wild Capsakid|startcode=HZ052|startname=Wattrel's High Wind Warning!}}
+{{movep|type=grass|ms=0952|pkmn=Scovillain|method=Scovillain fires multiple light green seeds from the mouth on its green head at the opponent.}}
+{{movebtm|type=grass|user=Pepper (HZ102)|user1=Pepper's Scovillain|startcode=HZ102|startname=The Knight in the Ruins|notes=Affected by {{color2|000|Laquium}}}}
 
 * In ''[[SM097|No Stone Unturned!]]'', {{Ash}} tried to teach his {{AP|Rowlet}} Bullet Seed, despite {{p|Rowlet}} being unable to learn the move until [[Generation IX]].
 
 ===POKÉTOON===
 {{moveanime|type=grass|exp=yes|gen=The user shoots high-velocity seeds at the opponent.|image1=Akira Capsakid Bullet Seed PT.png|image1p=Capsakid}}
 {{movep|type=grass|ms=0951|pkmn=Capsakid|method=Capsakid fires multiple light green seeds from its mouth at the opponent.}}
-{{movebtm|type=grass|user=Capsakid (Pokémon)|user1=Akira's Capsakid|startcode=PT15|notes=Debut}}
+{{movebtm|type=grass|user=Capsakid (Pokémon)|user1=Akira's Capsakid|startcode=PT15|startname=The Legend of Capsakid|notes=Debut}}
 
 ==In the manga==
 ===Ash & Pikachu===
@@ -544,9 +586,11 @@ In Pokémon UNITE, Bullet Seed is {{p|Greedent}}'s first move. It is obtained by
 {{MovebtmManga|type=grass|user=Ash's Grovyle|startcode=SP25|startname=I'll Win With My Own Battle Style!!|notes=Debut}}
 
 ===Movie adaptations===
-{{movemanga|type=grass|exp=yes|gen=The user shoots a barrage of seeds from its mouth.|image1=Maury Torterra Bullet Seed M10 manga.png|image1p=Torterra}}
-{{movep|type=grass|ms=389|pkmn=Torterra|method=Torterra opens its mouth and shoots a barrage of seeds at the opponent.}}
-{{movebtmManga|type=grass|user=Maury|user1=Maury's Torterra|startcode=The Rise of Darkrai (manga)|startname=The Rise of Darkrai|notes=Debut}}
+{{movemanga|type=grass|exp=yes|gen=The user shoots a barrage of seeds from its mouth.|image1=Maury Torterra Bullet Seed M10 manga.png|image1p=Torterra|image2=Skwovet Bullet Seed M23 manga.png|image2p=Skwovet}}
+{{movep|type=grass|ms=0389|pkmn=Torterra|method=Torterra opens its mouth and shoots a barrage of seeds at the opponent.}}
+{{movemid|type=grass|user=Maury|user1=Maury's Torterra|startcode=The Rise of Darkrai (manga)|startname=The Rise of Darkrai|notes=Debut}}
+{{movep|type=grass|ms=0819|pkmn=Skwovet|method=Skwovet shoots a barrage of seeds from its mouth at the opponent.}}
+{{movebtmManga|type=grass|user=Skwovet (Pokémon)|user1=A wild Skwovet|startcode=Pokémon the Movie: Secrets of the Jungle—Another Beginning}}
 
 ===Phantom Thief Pokémon 7===
 {{Movemanga|type=grass|exp=yes|gen=The user fires seeds at the opponent.|image1=Lily Leafeon Bullet Seed P7.png|image1p=Leafeon}}
@@ -564,39 +608,40 @@ In Pokémon UNITE, Bullet Seed is {{p|Greedent}}'s first move. It is obtained by
 
 ==In other generations==
 ===Core series games===
-{{movegen|
-type=Grass|
-genIII=Bullet Seed III|
-genIV=Bullet Seed IV|
-genV=Bullet Seed V|
-genVI=Bullet Seed VI|
-genVI2=Bullet Seed VI 2|
+{{movegen
+|type=Grass
+|genIII=Bullet Seed III
+|genIV=Bullet Seed IV
+|genV=Bullet Seed V
+|genVI=Bullet Seed VI
+|genVI2=Bullet Seed VI 2
 }}
-{{movegen|
-type=Grass|
-genVII=Bullet Seed VII|
-genVIII=Bullet Seed VIII|
-ZA=Bullet Seed ZA
+{{movegen
+|type=Grass
+|genVII=Bullet Seed VII
+|genVIII=Bullet Seed VIII
+|ZA=Bullet Seed ZA
 }}
 
 ===Side series games===
-{{movegen|
-type=Grass|
-Colo=Bullet Seed Colo|
-XD=Bullet Seed XD|
-PBR=Bullet Seed PBR
+{{movegen
+|type=Grass
+|Colo=Bullet Seed Colo
+|XD=Bullet Seed XD
+|PBR=Bullet Seed PBR
 }}
+
 ===Spin-off series games===
-{{movegen|
-type=Grass|
-PMDRB=Bullet Seed PMD RB|
-PMDTDS=Bullet Seed PMD TDS|
-PMDGTI=Bullet Seed PMD GTI|
-PSMD=Bullet Seed PSMD|
+{{movegen
+|type=Grass
+|PMDRB=Bullet Seed PMD RB
+|PMDTDS=Bullet Seed PMD TDS
+|PMDGTI=Bullet Seed PMD GTI
+|PSMD=Bullet Seed PSMD
 }}
-{{movegen|
-type=Grass|
-Masters=Bullet Seed Masters
+{{movegen
+|type=Grass
+|Masters=Bullet Seed Masters
 }}
 
 ==Trivia==
@@ -606,6 +651,7 @@ Masters=Bullet Seed Masters
 {{Langtable|color={{grass color}}|bordercolor={{grass color light}}
 |zh_yue=種子機關槍 ''{{tt|Júngjí Gēigwāanchēung|Seed Machine Gun}}''
 |zh_cmn=種子機關槍 / 种子机关枪 ''{{tt|Zhǒngzǐ Jīguānqiāng|Seed Machine Gun}}''
+|ca=Metrallavor{{tt|*|S25}}<br>Metrallavors{{tt|*|JN047}}
 |cs=Semínková střela
 |nl=Kogelzaad
 |fi=Siemenhyökkäys
@@ -617,8 +663,8 @@ Masters=Bullet Seed Masters
 |it=Semitraglia
 |ko=씨기관총 ''{{tt|Ssi-Gigwanchong|Seed Machine Gun}}''<sup>{{gen|IX}}+</sup><br>기관총 ''{{tt|Gigwanchong|Machine Gun}}''<sup>{{gen|III}}–{{gen|VIII}}</sup>
 |pl=Nasienny Pocisk<!--{{tt|*|Diamond and Pearl series onwards}}<br>Puls Nasion{{tt|*|Advanced}}-->
-|pt_br=Projétil de Semente (games, [[XY073]]–present, {{TCG|Secret Wonders}}, {{TCG|Dragons Exalted}}–present, {{TCG|BW Black Star Promos|BW Promo}}, manga)<br>Semente de Bala ({{TCG|Emerging Powers}})<br>Rajada de Sementes (''[[Pokémon the Series: Ruby and Sapphire]]''{{tt|*|AG041–AG086, AG095–AG101, AG107–AG110, AG129–AG130, AG163–AG174, AG184–AG188}}–''[[Pokémon the Series: Black & White]]'')<br>Balas de Semente (''Pokémon the Series: Ruby and Sapphire''{{tt|*|AG093, AG103–AG107, AG121–AG128, AG131–AG162, AG178, AG191}})<br>Semente Bala ([[AG037]])
-|pt_eu=Balas de Semente<br>Recorrente<br>Semente Bala (animated series)
+|pt_br=Projétil de Semente (games, [[XY073]]–present, TCG, manga)<br>Rajada de Sementes ([[AG041]]–[[AG086]], [[AG095]]<!--–[[AG101]], [[AG107]]–[[AG110]], [[AG129]]–[[AG130]], [[AG163]]–[[AG174]], [[AG184]]-->–[[AG188]],<ref group=n name=n>During the [[S08|eighth]] and [[S09|ninth seasons]], ''Rajada de Sementes'' and ''Balas de Semente'' were used interchangeably between episodes.</ref> [[DP004]]–[[BW140]])<br>'''Other names:''' <small>Balas de Semente ([[AG093]]<!--, [[AG103]]–[[AG107]], [[AG121]]–[[AG128]], [[AG131]]–[[AG162]], [[AG178]],-->–[[AG191]]),<ref group=n name=n /> Semente Bala ([[AG037]])</small>
+|pt_eu=Semente de Bala ([[AG037]], [[AG149]]–[[AG172]], [[AG178]]–[[AG191]], [[DP060]]–present)<br>Bala de Semente ([[DP004]]–[[DP052]])<br>'''Other names:''' <small>Bala Semente ([[AG174]]), Sementes Bala ([[AG041]]–[[AG140]])</small>
 |ro=Sămânța Glonț
 |ru=Выстреливающие Семена ''{{tt|Vystrelivayushchiye Semena|Shooting Seeds}}''
 |sr=Ispaljivanje semenki
@@ -628,8 +674,9 @@ Masters=Bullet Seed Masters
 |th=ปืนกลเมล็ดพืช ''{{tt|Puenkon Maletphuet|Seed Machine Gun}}''
 |tr=Mermi Tohumu
 |vi=Đạn Hạt Mầm <br> Đạn Hạt Liên Thanh
-|ca=Metrallavors
 }}
+===Notes===
+{{reflist|group=n}}
 
 {{Bullet Seed}}
 {{Generation III TMs}}

@@ -102,6 +102,7 @@ In games where height and weight are variable between members of the same specie
 {{movedescentry|{{gameabbrev4|DPPtHGSS}}{{gameabbrevss|PBR}}|The user snares the foe with grass and trips it. The heavier the foe, the greater the damage.}}
 {{movedescentry|{{gameabbrev5|BWB2W2}}|The user snares the target with grass and trips it. The heavier the target, the greater the damage.}}
 {{movedescentry|{{gameabbrev6|XYORAS}}<br>{{gameabbrev7|SMUSUMPE}}<br>{{gameabbrev8|SwShBDSPLA}}<br>{{gameabbrev9|SV}}|The user snares the target with grass and trips it. The heavier the target, the greater the move's power.}}
+{{movedescentry|{{gameabbrevss|CHP}}|The heavier the target, the greater this move's power (ranging between 20 and 120).}}
 |}
 |}{{left clear}}
 
@@ -484,9 +485,126 @@ In games where height and weight are variable between members of the same specie
 {{Moveentry/1|0080|Slowbro|type=Water|type2=Psychic|2|Monster|Water 1|[[Terastal phenomenon|Wild Tera Pokémon]] - [[Casseroya Lake]]{{sup/9|SV}}}}
 {{Movefoot|Grass|1}}
 
+===In {{g|Champions}}===
+{{Movehead/Champions|Grass}}
+{{Moveentry/Champions|0003|Venusaur|type=Grass|type2=Poison|✔|STAB='''}}
+{{Moveentry/Champions|0025|Pikachu|type=Electric|✔}}
+{{Moveentry/Champions|0026|Raichu|type=Electric|✔}}
+{{Moveentry/Champions|0026|formsig=A|Raichu|type=Electric|type2=Psychic|form=Alolan Form|✔}}
+{{Moveentry/Champions|0036|Clefable|type=Fairy|✔}}
+{{Moveentry/Champions|0040|Wigglytuff|type=Normal|type2=Fairy|✔}}
+{{Moveentry/Champions|0045|Vileplume|type=Grass|type2=Poison|✔|STAB='''}}
+{{Moveentry/Champions|0065|Alakazam|type=Psychic|✔}}
+{{Moveentry/Champions|0071|Victreebel|type=Grass|type2=Poison|✔|STAB='''}}
+{{Moveentry/Champions|0080|Slowbro|type=Water|type2=Psychic|✔}}
+{{Moveentry/Champions|0080|formsig=G|Slowbro|type=Poison|type2=Psychic|form=Galarian Form|✔}}
+{{Moveentry/Champions|0121|Starmie|type=Water|type2=Psychic|✔}}
+{{Moveentry/Champions|0122|Mr. Mime|type=Psychic|type2=Fairy|✔}}
+{{Moveentry/Champions|0154|Meganium|type=Grass|✔|STAB='''}}
+{{Moveentry/Champions|0184|Azumarill|type=Water|type2=Fairy|✔}}
+{{Moveentry/Champions|0196|Espeon|type=Psychic|✔}}
+{{Moveentry/Champions|0199|Slowking|type=Water|type2=Psychic|✔}}
+{{Moveentry/Champions|0199|formsig=G|Slowking|type=Poison|type2=Psychic|form=Galarian Form|✔}}
+{{Moveentry/Champions|0254|Sceptile|type=Grass|✔|STAB='''}}
+{{Moveentry/Champions|0282|Gardevoir|type=Psychic|type2=Fairy|✔}}
+{{Moveentry/Champions|0303|Mawile|type=Steel|type2=Fairy|✔}}
+{{Moveentry/Champions|0308|Medicham|type=Fighting|type2=Psychic|✔}}
+{{Moveentry/Champions|0326|Grumpig|type=Psychic|✔}}
+{{Moveentry/Champions|0335|Zangoose|type=Normal|✔}}
+{{Moveentry/Champions|0352|Kecleon|type=Normal|✔}}
+{{Moveentry/Champions|0358|Chimecho|type=Psychic|✔}}
+{{Moveentry/Champions|0376|Metagross|type=Steel|type2=Psychic|✔}}
+{{Moveentry/Champions|0380|Latias|type=Dragon|type2=Psychic|✔}}
+{{Moveentry/Champions|0381|Latios|type=Dragon|type2=Psychic|✔}}
+{{Moveentry/Champions|0389|Torterra|type=Grass|type2=Ground|✔|STAB='''}}
+{{Moveentry/Champions|0392|Infernape|type=Fire|type2=Fighting|✔}}
+{{Moveentry/Champions|0395|Empoleon|type=Water|type2=Steel|✔}}
+{{Moveentry/Champions|0407|Roserade|type=Grass|type2=Poison|✔|STAB='''}}
+{{Moveentry/Champions|0428|Lopunny|type=Normal|✔}}
+{{Moveentry/Champions|0460|Abomasnow|type=Grass|type2=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0470|Leafeon|type=Grass|✔|STAB='''}}
+{{Moveentry/Champions|0475|Gallade|type=Psychic|type2=Fighting|✔}}
+{{Moveentry/Champions|0497|Serperior|type=Grass|✔|STAB='''}}
+{{Moveentry/Champions|0500|Emboar|type=Fire|type2=Fighting|✔}}
+{{Moveentry/Champions|0503|Samurott|type=Water|✔}}
+{{Moveentry/Champions|0503|formsig=H|Samurott|type=Water|type2=Dark|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0505|Watchog|type=Normal|✔}}
+{{Moveentry/Champions|0510|Liepard|type=Dark|✔}}
+{{Moveentry/Champions|0512|Simisage|type=Grass|✔|STAB='''}}
+{{Moveentry/Champions|0514|Simisear|type=Fire|✔}}
+{{Moveentry/Champions|0516|Simipour|type=Water|✔}}
+{{Moveentry/Champions|0531|Audino|type=Normal|✔}}
+{{Moveentry/Champions|0534|Conkeldurr|type=Fighting|✔}}
+{{Moveentry/Champions|0547|Whimsicott|type=Grass|type2=Fairy|✔|STAB='''}}
+{{Moveentry/Champions|0553|Krookodile|type=Ground|type2=Dark|✔}}
+{{Moveentry/Champions|0560|Scrafty|type=Dark|type2=Fighting|✔}}
+{{Moveentry/Champions|0563|Cofagrigus|type=Ghost|✔}}
+{{Moveentry/Champions|0571|Zoroark|type=Dark|✔}}
+{{Moveentry/Champions|0571|formsig=H|Zoroark|type=Normal|type2=Ghost|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0579|Reuniclus|type=Psychic|✔}}
+{{Moveentry/Champions|0604|Eelektross|type=Electric|✔}}
+{{Moveentry/Champions|0614|Beartic|type=Ice|✔}}
+{{Moveentry/Champions|0623|Golurk|type=Ground|type2=Ghost|✔}}
+{{Moveentry/Champions|0640|Virizion|type=Grass|type2=Fighting|✔|STAB='''}}
+{{Moveentry/Champions|0652|Chesnaught|type=Grass|type2=Fighting|✔|STAB='''}}
+{{Moveentry/Champions|0655|Delphox|type=Fire|type2=Psychic|✔}}
+{{Moveentry/Champions|0658|Greninja|type=Water|type2=Dark|form=All forms|✔}}
+{{Moveentry/Champions|0660|Diggersby|type=Normal|type2=Ground|✔}}
+{{Moveentry/Champions|0670|formsig=E|Floette|type=Fairy|form=Eternal Flower|✔}}
+{{Moveentry/Champions|0671|Florges|type=Fairy|form=All forms|✔}}
+{{Moveentry/Champions|0673|Gogoat|type=Grass|✔}}
+{{Moveentry/Champions|0675|Pangoro|type=Fighting|type2=Dark|✔}}
+{{Moveentry/Champions|0676|Furfrou|type=Normal|form=All forms|✔}}
+{{Moveentry/Champions|0689|Barbaracle|type=Rock|type2=Water|✔}}
+{{Moveentry/Champions|0695|Heliolisk|type=Electric|type2=Normal|✔}}
+{{Moveentry/Champions|0701|Hawlucha|type=Fighting|type2=Flying|✔}}
+{{Moveentry/Champions|0702|Dedenne|type=Electric|type2=Fairy|✔}}
+{{Moveentry/Champions|0709|Trevenant|type=Ghost|type2=Grass|✔|STAB='''}}
+{{Moveentry/Champions|0711|Gourgeist|type=Ghost|type2=Grass|form=All forms|✔|STAB='''}}
+{{Moveentry/Champions|0724|Decidueye|type=Grass|type2=Ghost|✔|STAB='''}}
+{{Moveentry/Champions|0724|formsig=H|Decidueye|type=Grass|type2=Fighting|form=Hisuian Form|✔|STAB='''}}
+{{Moveentry/Champions|0763|Tsareena|type=Grass|✔|STAB='''}}
+{{Moveentry/Champions|0766|Passimian|type=Fighting|✔}}
+{{Moveentry/Champions|0780|Drampa|type=Normal|type2=Dragon|✔}}
+{{Moveentry/Champions|0812|Rillaboom|type=Grass|✔|STAB='''}}
+{{Moveentry/Champions|0828|Thievul|type=Dark|✔}}
+{{Moveentry/Champions|0841|Flapple|type=Grass|type2=Dragon|✔|STAB='''}}
+{{Moveentry/Champions|0842|Appletun|type=Grass|type2=Dragon|✔|STAB='''}}
+{{Moveentry/Champions|0866|Mr. Rime|type=Ice|type2=Psychic|✔}}
+{{Moveentry/Champions|0867|Runerigus|type=Ground|type2=Ghost|✔}}
+{{Moveentry/Champions|0903|Sneasler|type=Fighting|type2=Poison|✔}}
+{{Moveentry/Champions|0908|Meowscarada|type=Grass|type2=Dark|✔|STAB='''}}
+{{Moveentry/Champions|0923|Pawmot|type=Electric|type2=Fighting|✔}}
+{{Moveentry/Champions|0925|Maushold|type=Normal|form=All forms|✔}}
+{{Moveentry/Champions|0930|Arboliva|type=Grass|type2=Normal|✔|STAB='''}}
+{{Moveentry/Champions|0952|Scovillain|type=Grass|type2=Fire|✔|STAB='''}}
+{{Moveentry/Champions|0964|Palafin|type=Water|✔}}
+{{Moveentry/Champions|0981|Farigiraf|type=Normal|type2=Psychic|✔}}
+{{Moveentry/Champions|0983|Kingambit|type=Dark|type2=Steel|✔}}
+{{Moveentry/Champions|1019|Hydrapple|type=Grass|type2=Dragon|✔|STAB='''}}
+{{Movefoot/Champions|Grass}}
+
 ==In other games==
-==={{g|Mystery Dungeon series}}===
-Grass Knot deals damage depending on the weight of the target. The heavier the target, the greater the damage dealt. In the [[Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|Explorers]] and [[Pokémon Mystery Dungeon (WiiWare)|Adventure Sqaud]] series, the damage calculation is as follows.
+===[[Pokémon GO]]===
+Grass Knot is a Charged Attack that has been available since February 16, 2017.
+
+{{GoChargedAttack
+|id=272
+|move=Grass Knot
+|type=Grass
+|pow=90
+|energy=50
+|duration=2.6
+|damage_window=1.7 - 2.6
+|pow_trainer=90
+|energy_trainer=50
+|users={{MSP/GO|0025GOFest2022Finale|Pikachu|Shaymin scarf}}{{MSP/GO|0026A|Raichu|Alolan Form}}{{MSP/GO|0114|Tangela}}{{MSP/GO|0151|Mew}}{{MSP/GO|0152|Chikorita}}{{MSP/GO|0153|Bayleef}}{{MSP/GO|0161|Sentret}}{{MSP/GO|0173|Cleffa}}{{MSP/GO|0187|Hoppip}}{{MSP/GO|0188|Skiploom}}{{MSP/GO|0191|Sunkern}}{{MSP/GO|0252|Treecko}}{{MSP/GO|0253|Grovyle}}{{MSP/GO|0263|Zigzagoon}}{{MSP/GO|0264|Linoone}}{{MSP/GO|0271|Lombre}}{{MSP/GO|0273|Seedot}}{{MSP/GO|0274|Nuzleaf}}{{MSP/GO|0285|Shroomish}}{{MSP/GO|0311|Plusle}}{{MSP/GO|0312|Minun}}{{MSP/GO|0331|Cacnea}}{{MSP/GO|0332|Cacturne}}{{MSP/GO|0345|Lileep}}{{MSP/GO|0346|Cradily}}{{MSP/GO|0399|Bidoof}}{{MSP/GO|0406|Budew}}{{MSP/GO|0407|Roserade}}{{MSP/GO|0492|Shaymin|Land Forme}}{{MSP/GO|0492S|Shaymin|Sky Forme}}{{MSP/GO|0496|Servine}}{{MSP/GO|0497|Serperior}}{{MSP/GO|0504|Patrat}}{{MSP/GO|0505|Watchog}}{{MSP/GO|0512|Simisage}}{{MSP/GO|0546|Cottonee}}{{MSP/GO|0547|Whimsicott}}{{MSP/GO|0590|Foongus}}{{MSP/GO|0591|Amoonguss}}{{MSP/GO|0620|Mienshao}}{{MSP/GO|0641|Tornadus|Incarnate Forme}}{{MSP/GO|0676|Furfrou}}{{MSP/GO|0689|Barbaracle}}{{MSP/GO|0695|Heliolisk}}{{MSP/GO|0710|Pumpkaboo}}{{MSP/GO|0753|Fomantis}}{{MSP/GO|0762|Steenee}}{{MSP/GO|0763|Tsareena}}{{MSP/GO|0764|Comfey}}{{MSP/GO|0787|Tapu Bulu}}{{MSP/GO|0810|Grookey}}{{MSP/GO|0811|Thwackey}}{{MSP/GO|0812|Rillaboom}}{{MSP/GO|0829|Gossifleur}}{{MSP/GO|0830|Eldegoss}}{{MSP/GO|0905|Enamorus|Incarnate Forme}}{{MSP/GO|0906|Sprigatito}}{{MSP/GO|0907|Floragato}}{{MSP/GO|0908|Meowscarada}}
+|elite_users={{MSP/GO|0286|Breloom}}{{MSP/GO|0488|Cresselia}}
+|snapshot_users={{MSP/GO|0235|Smeargle}}
+}}
+
+===[[Pokémon Mystery Dungeon series]]===
+Grass Knot deals damage depending on the weight of the target. The heavier the target, the greater the damage dealt. In the [[Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|Explorers]] and [[Pokémon Mystery Dungeon (WiiWare)|Adventure Squad]] series, the damage calculation is as follows.
 
 {| class="roundy" style="background: #{{Grass color light}}; border: 3px solid #{{Grass color}}"
 |-
@@ -540,25 +658,7 @@ Grass Knot deals damage depending on the weight of the target. The heavier the t
 {{MDMoveRow|game=SMD|pow=1|powmax=99|pp=20|ppmax=99|acc=100%|range=Front|target=Enemy|cuts=No}}
 {{MDMovefoot|type=grass|TDS=yes|BSL=yes|GTI=yes|SMD=yes|RTDX=yes}}
 
-===[[Pokémon GO]]===
-In Pokémon GO, Grass Knot is a Charged Attack that has been available since February 16, 2017.
-
-{{GoChargedAttack
-|id=272
-|move=Grass Knot
-|type=Grass
-|pow=90
-|energy=50
-|duration=2.6
-|damage_window=1.7 - 2.6
-|pow_trainer=90
-|energy_trainer=50
-|users={{MSP/GO|0025GOFest2022Finale|Pikachu|Shaymin scarf}}{{MSP/GO|0026A|Raichu|Alolan Form}}{{MSP/GO|0114|Tangela}}{{MSP/GO|0151|Mew}}{{MSP/GO|0152|Chikorita}}{{MSP/GO|0153|Bayleef}}{{MSP/GO|0161|Sentret}}{{MSP/GO|0173|Cleffa}}{{MSP/GO|0187|Hoppip}}{{MSP/GO|0188|Skiploom}}{{MSP/GO|0191|Sunkern}}{{MSP/GO|0252|Treecko}}{{MSP/GO|0253|Grovyle}}{{MSP/GO|0263|Zigzagoon}}{{MSP/GO|0264|Linoone}}{{MSP/GO|0271|Lombre}}{{MSP/GO|0273|Seedot}}{{MSP/GO|0274|Nuzleaf}}{{MSP/GO|0285|Shroomish}}{{MSP/GO|0311|Plusle}}{{MSP/GO|0312|Minun}}{{MSP/GO|0331|Cacnea}}{{MSP/GO|0332|Cacturne}}{{MSP/GO|0345|Lileep}}{{MSP/GO|0346|Cradily}}{{MSP/GO|0399|Bidoof}}{{MSP/GO|0406|Budew}}{{MSP/GO|0407|Roserade}}{{MSP/GO|0492|Shaymin|Land Forme}}{{MSP/GO|0492S|Shaymin|Sky Forme}}{{MSP/GO|0496|Servine}}{{MSP/GO|0497|Serperior}}{{MSP/GO|0504|Patrat}}{{MSP/GO|0505|Watchog}}{{MSP/GO|0512|Simisage}}{{MSP/GO|0546|Cottonee}}{{MSP/GO|0547|Whimsicott}}{{MSP/GO|0590|Foongus}}{{MSP/GO|0591|Amoonguss}}{{MSP/GO|0620|Mienshao}}{{MSP/GO|0641|Tornadus|Incarnate Forme}}{{MSP/GO|0676|Furfrou}}{{MSP/GO|0689|Barbaracle}}{{MSP/GO|0695|Heliolisk}}{{MSP/GO|0710|Pumpkaboo}}{{MSP/GO|0753|Fomantis}}{{MSP/GO|0762|Steenee}}{{MSP/GO|0763|Tsareena}}{{MSP/GO|0764|Comfey}}{{MSP/GO|0787|Tapu Bulu}}{{MSP/GO|0810|Grookey}}{{MSP/GO|0811|Thwackey}}{{MSP/GO|0812|Rillaboom}}{{MSP/GO|0829|Gossifleur}}{{MSP/GO|0830|Eldegoss}}{{MSP/GO|0905|Enamorus|Incarnate Forme}}{{MSP/GO|0906|Sprigatito}}{{MSP/GO|0907|Floragato}}{{MSP/GO|0908|Meowscarada}}
-|elite_users={{MSP/GO|0286|Breloom}}{{MSP/GO|0488|Cresselia}}
-|snapshot_users={{MSP/GO|0235|Smeargle}}
-}}
-
-==={{g|Rumble Rush}}===
+===[[Pokémon Rumble Rush]]===
 {{RumbleRushPhysicalAttack|move=Grass Knot|type=Grass
 |stars=3
 |pow=33.04546
@@ -568,6 +668,12 @@ In Pokémon GO, Grass Knot is a Charged Attack that has been available since Feb
 |projectiles=1
 |crit=1.5
 |effect=None}}
+
+===[[Pokémon UNITE]]===
+{{MoveUNITE/Header|move=Grass Knot|type=Grass}}
+{{MoveUNITE|move=Grass Knot|pokemon=Meganium|level=5|cooldown=6|description=Has the user slash its vines in the designated direction, dealing damage to opposing Pokémon and leaving them unable to move. When this move is in full bloom, the user’s vines grow thicker, and after this move hits an opposing Pokémon, vines will also spread around that Pokémon and ensnare other nearby opposing Pokémon, leaving them unable to move after a set amount of time.|upgradelevel=11|upgrade=Reduces this move’s cooldown.}}
+{{MoveUNITE|move=Grass Knot|pokemon=Comfey|level=6|cooldown=7|description=Has the user unleash vines in the designated direction, dealing damage to opposing Pokémon it hits and leaving them unable to move. This move can hit up to two opposing Pokémon. If it hits two opposing Pokémon, it pulls the second to the first's location and deals additional damage to both.|upgradelevel=12|upgrade=Increases this move's area of effect.}}
+{{MoveUNITE/Footer}}
 
 ===Description===
 {{movedesc|Grass}}
@@ -592,7 +698,7 @@ In Pokémon GO, Grass Knot is a Charged Attack that has been available since Feb
 {{movep|type=grass|ms=929|pkmn=Dolliv|method=Dolliv creates two blades of grass near the opponent's feet that tie themselves into a knot and cause the opponent to trip.}}
 {{movemid|type=grass|user=Brassius|user1=Brassius's Dolliv|startcode=HZ055|startname=Showdown! The Paldea Elite Four}}
 {{movep|type=grass|ms=311|pkmn=Plusle|method=Plusle slams its paws on the ground, and a burst of green energy then rushes towards the opponents. When the energy reaches them, it ties their feet together with a green knot.}}
-{{movebtm|type=grass|user=Lacey|user1=Lacey's Plusle|startcode=HZ115|startname=HZ115}}
+{{movebtm|type=grass|user=Lacey|user1=Lacey's Plusle|startcode=HZ115|startname=Welcome to Blueberry Academy!}}
 
 ==In the manga==
 ===Pocket Monsters Platinum: Aim to Be Battle King!!===
@@ -607,6 +713,8 @@ In Pokémon GO, Grass Knot is a Charged Attack that has been available since Feb
 {{movep|type=grass|ms=420|pkmn=Cherubi|method=Cherubi stares at a patch of grass by the opponent. Two patches of grass then begin to move toward each other and ties up a body part on the opponent closest to the grass patches.}}
 {{movebtmManga|type=grass|user=Gardenia|user1=Gardenia's Cherubi|startcode=PS347|startname=Ring Around the Roserade Roserade II}}
 
+* {{adv|Platinum}}'s {{p|Cherrim }} was revealed to know Grass Knot in [[PokéSPedia]], but she has never been shown using the move.
+
 ===Pokémon Diamond and Pearl Adventure!===
 {{movemanga|type=grass|exp=yes|gen=The foe's foot is caught in a piece of grass, tripping it.|image1=Gardenia Turtwig Grass Knot DPA.png|image1p=Caught in grass}}
 {{movep|type=grass|ms=387|pkmn=Turtwig|method=Turtwig manipulates the grass and pieces of it wrap around the opponent's foot.}}
@@ -614,31 +722,31 @@ In Pokémon GO, Grass Knot is a Charged Attack that has been available since Feb
 
 ==In other generations==
 ===Core series games===
-{{Movegen|
-type=Grass|
-genIV=Grass Knot IV|
-genV=Grass Knot V|
-genVI=Grass Knot VI|
-genVI2=Grass Knot VI 2|
+{{Movegen
+|type=Grass
+|genIV=Grass Knot IV
+|genV=Grass Knot V
+|genVI=Grass Knot VI
+|genVI2=Grass Knot VI 2
 }}
-{{Movegen|
-type=Grass|
-genVII=Grass Knot VII|
-genVIII=Grass Knot VIII|
+{{Movegen
+|type=Grass
+|genVII=Grass Knot VII
+|genVIII=Grass Knot VIII
 }}
 
 ===Side series games===
-{{movegen|
-type=Grass|
-PBR=Grass Knot PBR
+{{movegen
+|type=Grass
+|PBR=Grass Knot PBR
 }}
 
 ===Spin-off series games===
-{{movegen|
-type=Grass|
-PMDTDS=Grass Knot PMD TDS|
-PMDGTI=Grass Knot PMD GTI|
-PSMD=Grass Knot PSMD
+{{movegen
+|type=Grass
+|PMDTDS=Grass Knot PMD TDS
+|PMDGTI=Grass Knot PMD GTI
+|PSMD=Grass Knot PSMD
 }}
 
 ==In other languages==

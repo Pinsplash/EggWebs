@@ -98,6 +98,7 @@ Nasty Plot raises the user's offensive stats for five turns. It also increases t
 {{movedescentry|{{gameabbrev8|LA}}|The user stimulates its brain by thinking bad thoughts, raising the user's offensive stats.}}
 {{movedescentry|{{gameabbrev9|SV}}|The user stimulates its brain by thinking bad thoughts. This sharply boosts the user's Sp. Atk stat.}}
 {{movedescentry|{{gameabbrev9|ZA}}|The user boosts its Sp. Atk stat for a while by thinking bad thoughts to stimulate its brain.}}
+{{movedescentry|{{gameabbrevss|CHP}}|Boosts the user's Sp. Atk stat by 2 stages.}}
 |}
 |}{{left clear}}
 
@@ -443,6 +444,76 @@ Nasty Plot raises the user's offensive stats for five turns. It also increases t
 {{Moveentry/1|0720|Hoopa|type=Psychic|type2=Ghost|1|No Eggs Discovered|No Eggs Discovered|{{DL|List of local event Pokémon distributions in Generation VI|Cinema Hoopa}}<br>[[Hoopa (Pokémon)#In events|Manesh Hoopa]]<br>{{DL|List of PAL region serial code event Pokémon distributions in Generation VI|Harry Hoopa}}<br>[[Hoopa (Pokémon)#In events|Mighty Hoopa]]<br>{{DL|List of American region Nintendo Network event Pokémon distributions in Generation VI|Mac Hoopa}}<br>[[List of Korean region serial code event Pokémon distributions in Generation VI#Hoopa|Korean Hoopa]]<br>{{DL|List of American region serial code event Pokémon distributions in Generation VI|Alexander Hoopa}}|note=Lv.&nbsp;50|form=Confined}}
 {{Movefoot|Dark|1}}
 
+===In {{g|Champions}}===
+{{Movehead/Champions|Dark}}
+{{Moveentry/Champions|0025|Pikachu|type=Electric|✔}}
+{{Moveentry/Champions|0026|Raichu|type=Electric|✔}}
+{{Moveentry/Champions|0026|formsig=A|Raichu|type=Electric|type2=Psychic|form=Alolan Form|✔}}
+{{Moveentry/Champions|0038|Ninetales|type=Fire|✔}}
+{{Moveentry/Champions|0038|formsig=A|Ninetales|type=Ice|type2=Fairy|form=Alolan Form|✔}}
+{{Moveentry/Champions|0040|Wigglytuff|type=Normal|type2=Fairy|✔}}
+{{Moveentry/Champions|0053|Persian|type=Normal|✔}}
+{{Moveentry/Champions|0053|formsig=A|Persian|form=Alolan Form|type=Dark|✔}}
+{{Moveentry/Champions|0065|Alakazam|type=Psychic|✔}}
+{{Moveentry/Champions|0080|Slowbro|type=Water|type2=Psychic|✔}}
+{{Moveentry/Champions|0080|formsig=G|Slowbro|type=Poison|type2=Psychic|form=Galarian Form|✔}}
+{{Moveentry/Champions|0094|Gengar|type=Ghost|type2=Poison|✔}}
+{{Moveentry/Champions|0122|Mr. Mime|type=Psychic|type2=Fairy|✔}}
+{{Moveentry/Champions|0199|Slowking|type=Water|type2=Psychic|✔}}
+{{Moveentry/Champions|0199|formsig=G|Slowking|type=Poison|type2=Psychic|form=Galarian Form|✔}}
+{{Moveentry/Champions|0229|Houndoom|type=Dark|type2=Fire|✔}}
+{{Moveentry/Champions|0302|Sableye|type=Dark|type2=Ghost|✔}}
+{{Moveentry/Champions|0326|Grumpig|type=Psychic|✔}}
+{{Moveentry/Champions|0352|Kecleon|type=Normal|✔}}
+{{Moveentry/Champions|0354|Banette|type=Ghost|✔}}
+{{Moveentry/Champions|0392|Infernape|type=Fire|type2=Fighting|✔}}
+{{Moveentry/Champions|0442|Spiritomb|type=Ghost|type2=Dark|✔}}
+{{Moveentry/Champions|0445|Garchomp|type=Dragon|type2=Ground|−}}
+{{Moveentry/Champions|0448|Lucario|type=Fighting|type2=Steel|✔}}
+{{Moveentry/Champions|0454|Toxicroak|type=Poison|type2=Fighting|✔}}
+{{Moveentry/Champions|0461|Weavile|type=Dark|type2=Ice|✔}}
+{{Moveentry/Champions|0474|Porygon-Z|type=Normal|✔}}
+{{Moveentry/Champions|0478|Froslass|type=Ice|type2=Ghost|✔}}
+{{Moveentry/Champions|0479|Rotom|type=Electric|type2=Ghost|form=All available forms|✔}}
+{{Moveentry/Champions|0505|Watchog|type=Normal|✔}}
+{{Moveentry/Champions|0510|Liepard|type=Dark|✔}}
+{{Moveentry/Champions|0512|Simisage|type=Grass|✔}}
+{{Moveentry/Champions|0514|Simisear|type=Fire|✔}}
+{{Moveentry/Champions|0516|Simipour|type=Water|✔}}
+{{Moveentry/Champions|0563|Cofagrigus|type=Ghost|✔}}
+{{Moveentry/Champions|0571|Zoroark|type=Dark|✔}}
+{{Moveentry/Champions|0571|formsig=H|Zoroark|type=Normal|type2=Ghost|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0635|Hydreigon|type=Dark|type2=Dragon|✔}}
+{{Moveentry/Champions|0655|Delphox|type=Fire|type2=Psychic|✔}}
+{{Moveentry/Champions|0658|Greninja|type=Water|type2=Dark|−}}
+{{Moveentry/Champions|0678|Meowstic|type=Psychic|form=All forms|✔}}
+{{Moveentry/Champions|0683|Aromatisse|type=Fairy|✔}}
+{{Moveentry/Champions|0687|Malamar|type=Dark|type2=Psychic|✔}}
+{{Moveentry/Champions|0711|Gourgeist|type=Ghost|type2=Grass|form=All forms|✔}}
+{{Moveentry/Champions|0724|Decidueye|type=Grass|type2=Ghost|✔}}
+{{Moveentry/Champions|0724|formsig=H|Decidueye|type=Grass|type2=Fighting|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0727|Incineroar|type=Fire|type2=Dark|✔}}
+{{Moveentry/Champions|0758|Salazzle|type=Poison|type2=Fire|✔}}
+{{Moveentry/Champions|0765|Oranguru|type=Normal|type2=Psychic|✔}}
+{{Moveentry/Champions|0823|Corviknight|type=Flying|type2=Steel|✔}}
+{{Moveentry/Champions|0828|Thievul|type=Dark|✔}}
+{{Moveentry/Champions|0855|Polteageist|type=Ghost|form=All forms|✔}}
+{{Moveentry/Champions|0861|Grimmsnarl|type=Dark|type2=Fairy|✔}}
+{{Moveentry/Champions|0863|Perrserker|type=Steel|✔}}
+{{Moveentry/Champions|0866|Mr. Rime|type=Ice|type2=Psychic|✔}}
+{{Moveentry/Champions|0867|Runerigus|type=Ground|type2=Ghost|✔}}
+{{Moveentry/Champions|0877|Morpeko|type=Electric|type2=Dark|✔}}
+{{Moveentry/Champions|0903|Sneasler|type=Fighting|type2=Poison|✔}}
+{{Moveentry/Champions|0908|Meowscarada|type=Grass|type2=Dark|✔}}
+{{Moveentry/Champions|0945|Grafaiai|type=Poison|type2=Normal|✔}}
+{{Moveentry/Champions|0952|Scovillain|type=Grass|type2=Fire|−}}
+{{Moveentry/Champions|0978|Tatsugiri|type=Dragon|type2=Water|form=All forms|✔}}
+{{Moveentry/Champions|0981|Farigiraf|type=Normal|type2=Psychic|✔}}
+{{Moveentry/Champions|1000|Gholdengo|type=Steel|type2=Ghost|✔}}
+{{Moveentry/Champions|1013|Sinistcha|type=Grass|type2=Ghost|form=All forms|✔}}
+{{Moveentry/Champions|1019|Hydrapple|type=Grass|type2=Dragon|✔}}
+{{Movefoot/Champions|Dark}}
+
 ==In other games==
 ===[[Pokémon Mystery Dungeon series]]===
 Nasty Plot raises the user's Sp. Atk by two stages.
@@ -453,6 +524,11 @@ Nasty Plot raises the user's Sp. Atk by two stages.
 {{MDMoveRow|game=GTI|pp=13|ppmax=50|acc=—%|range=User|target=User}}
 {{MDMoveRow|game=SMD|pp=13|ppmax=30|acc=—%|range=User|target=User}}
 {{MDMovefoot|type=dark|TDS=yes|BSL=yes|GTI=yes|SMD=yes|RTDX=yes}}
+
+===[[Pokémon UNITE]]===
+{{MoveUNITE/Header|move=Nasty Plot|type=Dark}}
+{{MoveUNITE|move=Nasty Plot|pokemon=Darkrai|level=7|cooldown=4|description=Has the user gain 1 Nasty Plot counter while moving in the designated direction. A maximum of 2 Nasty Plot counters can be stored. When the user uses its next basic attack or boosted attack, the user consumes all Nasty Plot counters and deals additional damage based on the number of counters consumed. A maximum of 2 uses can be kept in reserve for this move.|upgradelevel=13|upgrade=Stores 1 use of this move in reserve when an opposing Pokémon falls asleep.}}
+{{MoveUNITE/Footer}}
 
 ===Description===
 {{movedesc|Dark}}
@@ -510,6 +586,7 @@ PSMD=Nasty Plot PSMD
 {{Langtable|color={{dark color}}|bordercolor={{dark color light}}
 |zh_yue=詭計 ''{{tt|Gwáigai|Crafty Scheme}}''
 |zh_cmn=詭計 / 诡计 ''{{tt|Guǐjì|Crafty Scheme}}''
+|nl=Gemeen complot
 |fr=Machination
 |de=Ränkeschmied
 |el=Μηχανορραφία ''Michanorrafía''

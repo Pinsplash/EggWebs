@@ -312,29 +312,64 @@ If powered up by a [[Firium Z]], the user's {{stat|Attack}} stat rises one stage
 {{Moveentry/1|0778|Mimikyu|type=Ghost|type2=Fairy|1|Amorphous|Amorphous|[[Terastal phenomenon|Wild Tera Pokémon]] - [[North Province (Area Two)]]{{sup/9|SV}}}}
 {{Movefoot|Fire|1}}
 
+===In {{g|Champions}}===
+{{Movehead/Champions|Fire}}
+{{Moveentry/Champions|0006|Charizard|type=Fire|type2=Flying|✔}}
+{{Moveentry/Champions|0038|Ninetales|type=Fire|✔}}
+{{Moveentry/Champions|0059|Arcanine|type=Fire|✔}}
+{{Moveentry/Champions|0059|formsig=H|Arcanine|type=Fire|type2=Rock|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0094|Gengar|type=Ghost|type2=Poison|✔}}
+{{Moveentry/Champions|0128|formsig=PB|Tauros|type=Fighting|type2=Fire|form=Paldean Form<br>(Blaze Breed)|✔}}
+{{Moveentry/Champions|0136|Flareon|type=Fire|✔}}
+{{Moveentry/Champions|0157|Typhlosion|type=Fire|✔}}
+{{Moveentry/Champions|0157|formsig=H|Typhlosion|type=Fire|type2=Ghost|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0229|Houndoom|type=Dark|type2=Fire|✔}}
+{{Moveentry/Champions|0257|Blaziken|type=Fire|type2=Fighting|✔}}
+{{Moveentry/Champions|0282|Gardevoir|type=Psychic|type2=Fairy|✔}}
+{{Moveentry/Champions|0302|Sableye|type=Dark|type2=Ghost|✔}}
+{{Moveentry/Champions|0323|Camerupt|type=Fire|type2=Ground|✔}}
+{{Moveentry/Champions|0324|Torkoal|type=Fire|✔}}
+{{Moveentry/Champions|0334|Altaria|type=Dragon|type2=Flying|✔}}
+{{Moveentry/Champions|0354|Banette|type=Ghost|✔}}
+{{Moveentry/Champions|0359|Absol|type=Dark|✔}}
+{{Moveentry/Champions|0392|Infernape|type=Fire|type2=Fighting|✔}}
+{{Moveentry/Champions|0442|Spiritomb|type=Ghost|type2=Dark|✔}}
+{{Moveentry/Champions|0475|Gallade|type=Psychic|type2=Fighting|✔}}
+{{Moveentry/Champions|0478|Froslass|type=Ice|type2=Ghost|✔}}
+{{Moveentry/Champions|0479|Rotom|type=Electric|type2=Ghost|form=All available forms|✔}}
+{{Moveentry/Champions|0485|Heatran|type=Fire|type2=Steel|✔}}
+{{Moveentry/Champions|0500|Emboar|type=Fire|type2=Fighting|✔}}
+{{Moveentry/Champions|0514|Simisear|type=Fire|✔}}
+{{Moveentry/Champions|0563|Cofagrigus|type=Ghost|✔}}
+{{Moveentry/Champions|0571|formsig=H|Zoroark|type=Normal|type2=Ghost|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0609|Chandelure|type=Ghost|type2=Fire|✔}}
+{{Moveentry/Champions|0637|Volcarona|type=Bug|type2=Fire|✔}}
+{{Moveentry/Champions|0655|Delphox|type=Fire|type2=Psychic|✔}}
+{{Moveentry/Champions|0663|Talonflame|type=Fire|type2=Flying|✔}}
+{{Moveentry/Champions|0668|Pyroar|type=Fire|type2=Normal|form=All forms|✔}}
+{{Moveentry/Champions|0709|Trevenant|type=Ghost|type2=Grass|✔}}
+{{Moveentry/Champions|0711|Gourgeist|type=Ghost|type2=Grass|form=All forms|✔}}
+{{Moveentry/Champions|0727|Incineroar|type=Fire|type2=Dark|✔}}
+{{Moveentry/Champions|0758|Salazzle|type=Poison|type2=Fire|✔}}
+{{Moveentry/Champions|0778|Mimikyu|type=Ghost|type2=Fairy|✔}}
+{{Moveentry/Champions|0815|Cinderace|type=Fire|✔}}
+{{Moveentry/Champions|0828|Thievul|type=Dark|−}}
+{{Moveentry/Champions|0855|Polteageist|type=Ghost|form=All forms|✔}}
+{{Moveentry/Champions|0867|Runerigus|type=Ground|type2=Ghost|✔}}
+{{Moveentry/Champions|0887|Dragapult|type=Dragon|type2=Ghost|✔}}
+{{Moveentry/Champions|0911|Skeledirge|type=Fire|type2=Ghost|✔}}
+{{Moveentry/Champions|0936|Armarouge|type=Fire|type2=Psychic|✔}}
+{{Moveentry/Champions|0937|Ceruledge|type=Fire|type2=Ghost|✔}}
+{{Moveentry/Champions|0952|Scovillain|type=Grass|type2=Fire|✔}}
+{{Moveentry/Champions|0972|Houndstone|type=Ghost|✔}}
+{{Movefoot/Champions|Fire}}
+
 ==In other games==
-===[[Pokémon Mystery Dungeon series]]===
-Will-O-Wisp leaves the target with a {{DL|Status condition (Mystery Dungeon)|burn}}. This move is affected by {{m|Magic Coat}}.
-
-{{MDMoveheader|type=fire}}
-{{MDMoveRow|game=RB|pp=17|acc=100%|range=Front|target=Enemy|cuts=Yes}}
-{{MDMoveRow|game=TDS|pp=17|acc=100%|range=Front|target=Enemy|cuts=Yes}}
-{{MDMoveRow|game=BSL|pp=17|acc=100%|range=Front|target=Enemy|cuts=Yes}}
-{{MDMoveRow|game=GTI|pp=15|ppmax=50|acc=70%|accmax=98%|range=Front|target=Enemy|cuts=Yes}}
-{{MDMoveRow|game=SMD|pp=15|ppmax=30|acc=70%|accmax=98%|range=Front|target=Enemy|cuts=Yes}}
-{{MDMovefoot|type=fire|RB=yes|TDS=yes|BSL=yes|GTI=yes|SMD=yes|RTDX=yes}}
-
-===[[Super Smash Bros. for Nintendo 3DS and Wii U]]===
-In the Nintendo 3DS version's Smash Run mode, Chandelure appears as an enemy who can use Will-O-Wisp, which consists of three weak purple fireballs that home in on the player.
-
-===[[Pokkén Tournament]]===
-{{p|Chandelure}} also uses Will-O-Wisp in ''Pokkén''. Chandelure sends weak purple flames that either fly forward or remain in place if charged. The flames cannot be nullified by other projectiles, and upon contact, the opponent's Attack is lowered, similar to a {{status|burn}}.
-
 ===[[Pokémon Masters EX]]===
 {| class="roundy" style="margin:auto; background:#{{fire color}}; border:3px solid #{{fire color dark}}; text-align:center; width:80%"
 |- style="background: #{{fire color light}}"
 ! style="{{roundytl|5px}}" | Name
-! {{color2|000|Damage category|Category}}
+! {{color2|000|Move category|Category}}
 ! Move gauge cost
 ! MP<br>(uses)
 ! Base {{color2|000|power}}
@@ -355,16 +390,33 @@ In the Nintendo 3DS version's Smash Run mode, Chandelure appears as an enemy who
 |An opponent
 |—
 |Leaves the target burned.
-|style="{{roundybr|5px}}"|{{sync|Flannery|Torkoal}}<hr>{{sync|Morty|Banette|Fall 2021}}<hr>{{sync|Lucas|Flareon}}<hr>{{sync|Kiawe|Arcanine}}<hr>{{sync|Leon|Dragapult|Alt.}}<hr>{{sync|Ingo|Chandelure|sygna=y}}<hr>{{sync|Bianca|Chandelure}}<hr>{{sync|Florian|Fuecoco}}<hr>{{sync|Hugh|Pignite|Academy}}<hr>{{sync/player|egg|Magby/Magmar}} <small>(Tech role only)</small>
+|style="{{roundybr|5px}}"|{{sync|Flannery|Torkoal}}<hr>{{sync|Morty|Banette|Fall 2021}}<hr>{{sync|Lucas|Flareon}}<hr>{{sync|Kiawe|Arcanine}}<hr>{{sync|Leon|Dragapult|Alt.}}<hr>{{sync|Ingo|Chandelure|sygna=y}}<hr>{{sync|Bianca|Chandelure}}<hr>{{sync|Florian|Fuecoco}}<hr>{{sync|Hugh|Pignite|Academy}}<hr>{{sync|Tabitha|Camerupt}}<hr>{{sync|Calem|Delphox|sygna=y}}<hr>{{sync/player|egg|Magby/Magmar}} <small>(Tech role only)</small>
 |}
 
-==={{g|UNITE}}===
+===[[Pokémon Mystery Dungeon series]]===
+Will-O-Wisp leaves the target with a {{DL|Status condition (Mystery Dungeon)|burn}}. This move is affected by {{m|Magic Coat}}.
+
+{{MDMoveheader|type=fire}}
+{{MDMoveRow|game=RB|pp=17|acc=100%|range=Front|target=Enemy|cuts=Yes}}
+{{MDMoveRow|game=TDS|pp=17|acc=100%|range=Front|target=Enemy|cuts=Yes}}
+{{MDMoveRow|game=BSL|pp=17|acc=100%|range=Front|target=Enemy|cuts=Yes}}
+{{MDMoveRow|game=GTI|pp=15|ppmax=50|acc=70%|accmax=98%|range=Front|target=Enemy|cuts=Yes}}
+{{MDMoveRow|game=SMD|pp=15|ppmax=30|acc=70%|accmax=98%|range=Front|target=Enemy|cuts=Yes}}
+{{MDMovefoot|type=fire|RB=yes|TDS=yes|BSL=yes|GTI=yes|SMD=yes|RTDX=yes}}
+
+===[[Pokémon UNITE]]===
 {{MoveUNITE/Header|move=Will-O-Wisp|type=Fire}}
 {{MoveUNITE|move=Will-O-Wisp|pokemon=Gengar|level=1 or 3|cooldown=5|description=Shoots multiple sinister flames, dealing damage to opposing Pokémon and leaving them burned when it hits.}}
 {{MoveUNITE|move=Will-O-Wisp|pokemon=Delphox|level=1 or 3|cooldown=7|description=Has the user conjure up three sinister flames and launch them toward the designated area. These flames then explode, dealing damage to opposing Pokémon hit by the explosion and decreasing their movement speed for a short time.}}
 {{MoveUNITE|move=Will-O-Wisp|pokemon=Trevenant|level=1 or 3|cooldown=6|description=Shoots sinister flames in the designated direction, dealing damage to any opposing Pokémon hit and leaving them burned for a short time.}}
 {{MoveUNITE|move=Will-O-Wisp|pokemon=Armarouge|level=1 or 3|cooldown=9|description=Has the user shoot a flame in the designated direction, dealing damage and applying a slowing effect to opposing Pokémon if it hits and leaving them burned for a short time. After using this move, the user's next basic attack becomes a boosted attack.}}
-|}</div></div>
+{{MoveUNITE/Footer}}
+
+===[[Pokkén Tournament]]===
+{{p|Chandelure}}'s Will-O-Wisp is depicted as weak purple flames that either fly forward or remain in place if charged. The flames cannot be nullified by other projectiles, and upon contact, the opponent's Attack is lowered, similar to a {{status|burn}}.
+
+===[[Super Smash Bros. series]]===
+In [[Super Smash Bros. for Nintendo 3DS and Wii U|Super Smash Bros. for Nintendo 3DS]]'s Smash Run mode, Chandelure appears as an enemy who can use Will-O-Wisp, which consists of three weak purple fireballs that home in on the player.
 
 ===Description===
 {{movedesc|Fire}}
@@ -378,18 +430,18 @@ In the Nintendo 3DS version's Smash Run mode, Chandelure appears as an enemy who
 
 ==In animation==
 ===Pokémon animated series===
-{{moveanime|type=fire|exp=yes|gen=The user shoots intense, sinister flames at the target.|image1=Roxie Koffing Will-O-Wisp.png|image1p=Koffing|image2=Wylie Delphox Will-O-Wisp.png|image2p=Delphox|image3=Giratina Will-O-Wisp.png|image3p=Origin Forme Giratina|image4=Ash Gengar Will-O-Wisp.png|image4p=Gengar}}
+{{moveanime|type=fire|exp=yes|gen=The user shoots intense, sinister flames at the target.|image1=Roxie Koffing Will-O-Wisp.png|image1p=Koffing|image2=Wylie Delphox Will-O-Wisp.png|image2p=Delphox|image3=Brandon Dusclops Will-O-Wisp.png|image3p=Dusclops|image4=Ash Gengar Will-O-Wisp.png|image4p=Gengar}}
 {{movep|type=fire|ms=356|pkmn=Dusclops|method=A blue fireball appears in between Dusclops's hands and it fires it at the opponent.}}
-{{movemid|type=fire|user=Butler|user1=Butler's Dusclops|startcode=M06|startname=Jirachi: Wish Maker|notes=Debut}}
-{{movemid|type=fire|user=Timmy Grimm|user1=Timmy Grimm's Dusclops|startcode=AG061|startname=Disaster of Disguise}}
-{{movemid|type=fire|user=Dusclops (Pokémon)|user1=A wild Dusclops|startcode=PK15|startname=Pikachu's Ghost Carnival}}
+{{movemid|type=fire|user=Butler|user1=Butler's Dusclops|startcode=M06|startname=Jirachi: Wish Maker|notes=Debut<br>Incorrectly dubbed as "Capitata"}}
+{{movemid|type=fire|user=Timmy Grimm|user1=Timmy Grimm's Dusclops|startcode=AG061|startname=Disaster of Disguise|notes=English dub debut}}
+{{movemid|type=fire|user=Dusclops (Pokémon)|user1=A wild Dusclops|startcode=PK15}}
 {{movemid|type=fire|user=Brandon (anime)|user1=Brandon's Dusclops|startcode=AG189|startname=Gathering the Gang of Four!}}
 {{movemid|type=fire|user=Pokémon Coordinator|user1=A Coordinator's Dusclops|startcode=DP061|startname=Team Shocker!}}
 {{movep|type=fire|ms=354|pkmn=Banette|method=Banette raises its arms and balls of blue flames appear around it. Banette then shoots them at the opponent, or Banette opens its mouth and fires blue fireballs from its mouth at the opponent.}}
 {{movemid|type=fire|user=Harley|user1=Harley's Banette|startcode=AG122|startname=Deceit and Assist}}
 {{movemid|type=fire|user=Banette (Pokémon)|user1=A wild Banette|startcode=M19|startname=Volcanion and the Mechanical Marvel}}
 {{movep|type=fire|ms=355|pkmn=Duskull|method=Duskull puts its hands together and a light blue fireball appears in between them. Duskull then fires the fireball at the opponent.}}
-{{movemid|type=fire|user=Duskull (Pokémon)|user1=A wild Duskull|startcode=PK15|startname=Pikachu's Ghost Carnival}}
+{{movemid|type=fire|user=Duskull (Pokémon)|user1=A wild Duskull|startcode=PK15}}
 {{movep|type=fire|ms=487O|pkmn=Giratina|method=The headplates on Origin Forme Giratina's face opens and it opens its mouth and fires a blue fireball from its mouth at the opponent.}}
 {{movemid|type=fire|user=Giratina (movie)|startcode=M11|startname=Giratina and the Sky Warrior}}
 {{movep|type=fire|ms=487|pkmn=Giratina|method=Giratina opens its mouth and releases a blue fireball  from its mouth at the opponent.}}
@@ -423,13 +475,23 @@ In the Nintendo 3DS version's Smash Run mode, Chandelure appears as an enemy who
 * In ''[[SM094|A Haunted House for Everyone!]]'', [[Acerola]] mentioned that her {{p|Shuppet}} knows Will-O-Wisp, but it was never seen using it.
 
 ==In the manga==
+===Movie adaptations===
+{{movemanga|type=fire|exp=yes|gen=The user shoots intense, sinister flames at the target.|image1=Butler Dusclops Will-O-Wisp M06 manga.png|image1p=Dusclops}}
+{{movep|type=fire|ms=0356|pkmn=Dusclops|method=Dusclops releases multiple balls of fire from its hands at the opponent.}}
+{{movebtmManga|type=fire|user=Butler|user1=Butler's Dusclops|startcode=Jirachi: Wish Maker (manga)|startname=Jirachi: Wish Maker|notes=Debut}}
+
+===Pocket Monsters XY: The Legend of the Pokémon Dragon King===
+{{movemanga|type=fire|exp=yes|gen=The user shoots a sinister flame at the target to inflict a burn.|image1=Akira Charizard Will-O-Wisp LDK.png|image1p=Charizard}}
+{{movep|type=fire|ms=0006|pkmn=Charizard|method=Charizard fires a a small flame from its mouth at the opponent, causing them to become burned.}}
+{{movebtmManga|type=fire|user=Akira (LDK)|user1=Akira's Charizard|startcode=LDK1|notes=Debut}}
+
 ===Pokémon Adventures===
-{{movemanga|type=fire|exp=yes|gen= The user shoots intense, sinister flames at the target.|image1=Emerald Dusclops Will O Wisp.png|image1p=Dusclops|image2=Flannery Vulpix Will O Wisp Adventures.png|image2p=Vulpix|image3=Essentia Trevenant Will O Wisp Adventures.png|image3p=Trevenant}}
-{{movep|type=fire|ms=037|pkmn=Vulpix|method=Vulpix shoots a blast of fire from its tails at the opponent.}}
+{{movemanga|type=fire|exp=yes|gen=The user shoots intense, sinister flames at the target.|image1=Emerald Dusclops Will O Wisp.png|image1p=Dusclops|image2=Flannery Vulpix Will O Wisp Adventures.png|image2p=Vulpix|image3=Essentia Trevenant Will O Wisp Adventures.png|image3p=Trevenant}}
+{{movep|type=fire|ms=0037|pkmn=Vulpix|method=Vulpix shoots a blast of fire from its tails at the opponent.}}
 {{movemid|type=fire|user=Flannery|user1=Flannery's Vulpix|startcode=PS245|startname=Bravo, Vibrava|notes=Debut}}
-{{movep|type=fire|ms=356|pkmn=Dusclops|method=Dusclops releases multiple balls of fire from its hands at the opponent. When the fireballs hit it, the opponent becomes burned.}}
+{{movep|type=fire|ms=0356|pkmn=Dusclops|method=Dusclops releases multiple balls of fire from its hands at the opponent. When the fireballs hit it, the opponent becomes burned.}}
 {{movemid|type=fire|user=Emerald's Dusclops|startcode=PS317|startname=Sneaky Like Shedinja}}
-{{movep|type=fire|ms=709|pkmn=Trevenant|method=Trevenant releases fire from its hands onto the opponent, burning them.}}
+{{movep|type=fire|ms=0709|pkmn=Trevenant|method=Trevenant releases fire from its hands onto the opponent, burning them.}}
 {{movebtm|type=fire|user=Emma|user1=Essentia's Trevenant|startcode=PS561|startname=Heracross Transforms}}
 
 ==In other generations==
@@ -453,28 +515,28 @@ In the Nintendo 3DS version's Smash Run mode, Chandelure appears as an enemy who
 }}
 
 ===Side series games===
-{{Movegen|
-type=Fire|
-Colo=Will-O-Wisp Colo|
-XD=Will-O-Wisp XD|
-PBR=Will-O-Wisp PBR|
+{{Movegen
+|type=Fire
+|Colo=Will-O-Wisp Colo
+|XD=Will-O-Wisp XD
+|PBR=Will-O-Wisp PBR
 }}
 
 ===Spin-off series games===
-{{Movegen|
-type=Fire|
-PMDRB=Will-O-Wisp PMD RB|
-PMDTDS=Will-O-Wisp PMD TDS|
-PMDGTI=Will-O-Wisp PMD GTI|
-PSMD=Will-O-Wisp PSMD|
+{{Movegen
+|type=Fire
+|PMDRB=Will-O-Wisp PMD RB
+|PMDTDS=Will-O-Wisp PMD TDS
+|PMDGTI=Will-O-Wisp PMD GTI
+|PSMD=Will-O-Wisp PSMD
 }}
-{{Movegen|
-type=Fire|
-Masters=Will-O-Wisp Masters
+{{Movegen
+|type=Fire
+|Masters=Will-O-Wisp Masters
 }}
 
 ==Trivia==
-* Will-O-Wisp is named after the {{wp|will-o'-the-wisp}}, a ghost light seen over wetlands. Befittingly, several {{type|Ghost}} {{OBP|Pokémon|species}} are able to learn this [[move]].
+* Will-O-Wisp is named after the {{wp|will-o'-the-wisp}}, a ghost light seen over wetlands. Befittingly, many {{type|Ghost}} {{OBP|Pokémon|species}} are able to learn this [[move]].
 * In all handheld games starting from [[Generation IV]] and in [[Pokémon Battle Revolution]], the animation shows the flames being purple, although the description says they are bluish-white.
 * Will-O-Wisp is one of a few moves with its accuracy being different between the core series (up to 85%) and [[Pokémon Masters EX]] (90%).
 * Even though Will-O-Wisp is a [[status move]], its depiction in the {{pkmn|animated series}} prior to ''[[Pokémon Journeys: The Series]]'' was similar to that of a damage-dealing move, even to the point of being recognized in ''[[AG189|Gathering the Gang of Four!]]'' as an equal to a {{AP|Charizard}}'s {{m|Flamethrower}} in terms of power.
@@ -486,6 +548,7 @@ Masters=Will-O-Wisp Masters
 {{Langtable|color={{fire color}}|bordercolor={{fire color light}}
 |zh_yue=鬼火 ''{{tt|Gwáifó|Will-O-Wisp}}''
 |zh_cmn=鬼火 ''{{tt|Guǐhuǒ|Will-O-Wisp}}'' {{tt|*|Games (Traditional; Simplified Pre-BDSP), various media}}<br>磷火 ''{{tt|Línhuǒ|Will-O-Wisp}}'' {{tt|*|Games (Simplified BDSP onwards; Unite)}}
+|ca=Foc Follet
 |nl=Dwaallicht
 |fi=Virvatuli
 |fr=Feu Follet
@@ -495,14 +558,16 @@ Masters=Will-O-Wisp Masters
 |it=Fuocofatuo
 |ko=도깨비불 ''{{tt|Dokkaebi Bul|Hobgoblin Fire}}''
 |pl=Ognik
-|pt_br=Fogo Fátuo ({{pkmn|UNITE}}, [[AG061]]–[[AG062]], [[BW115]]–present, TCG{{tt|*|Formatted as ''Fogo-fátuo'' from HeartGold & SoulSilver to Call of Legends and ''Fogo-Fátuo'' in BW Black Star Promos}}, manga)<br>Labareda ([[AG175]]–[[BW096]])<br>Acender Pavio ([[AG122]]–[[AG123]])
-|pt_eu=Fogo Fátuo
+|pt_br=Fogo Fátuo (games, [[AG061]]–[[AG062]], [[BW115]]–present, TCG,<ref group=n>Previously formatted as "Fogo-fátuo" from {{TCG|HeartGold & SoulSilver}} to {{TCG|Call of Legends}} and "Fogo-Fátuo" in the {{TCG|BW Black Star Promos|BW Promos}}. Current formatting started in {{TCG|Noble Victories}}.</ref> manga)<br>Labareda ([[AG175]]–[[BW096]])<br>Acender Pavio ([[AG122]]–[[AG123]])
+|pt_eu=Fogo-fátuo ([[AG061]]–[[AG123]], [[DP093]]–present)<br>Ilusão ([[AG175]]–[[AG190]])
 |ro=Flăcăraie
 |sr=Magični plamen
 |es=Fuego Fatuo
 |es_la=<!--Fuego Fatuo (games, [[AG062]]{{tt|*|During the Appeals Round}}, [[DP102]]–present)<br>Luz Fantasma ([[DP093]], [[DP128]])<br>Fogonazo ([[AG189]]–[[AG190]])<br>Ilusión ([[AG175]])<br>Tiro de Fuego ([[AG123]])<br>Ilusión de Fuego ([[AG122]])<br>Golpe de Fuego{{tt|*|Later used for Flame Burst}} ([[AG061]], [[AG062]]{{tt|*|During the Contest Battle}})-->
 |vi=Ma Trơi
 }}
+===Notes===
+{{reflist|group=n}}
 
 {{Lovely Kiss|Fire}}
 {{Generation IV TMs}}

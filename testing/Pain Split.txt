@@ -39,7 +39,7 @@
 |sound=no
 |target=anyadjacent
 }}
-'''Pain Split''' (Japanese: '''いたみわけ''' ''{{jwp|痛み分け|Pain Split}}'') is a non-damaging {{type|Normal}} [[move]] introduced in [[Generation II]]. Prior to [[Generation IV]], it was the [[signature move]] of {{p|Misdreavus}}, but other Pokémon could still inherit it via {{pkmn|breeding}}. It is [[TM202]] in {{g|Scarlet and Violet}}.
+'''Pain Split''' (Japanese: '''いたみわけ''' ''{{jwp|痛み分け|Pain Split}}'') is a non-damaging {{type|Normal}} [[move]] introduced in [[Generation II]]. Prior to [[Generation IV]], it was one of the [[signature move]]s of {{p|Misdreavus}}, but other Pokémon could still inherit it via {{pkmn|breeding}}. It is [[TM202]] in {{g|Scarlet and Violet}}.
 
 ==Effect==
 ===Generation II===
@@ -303,6 +303,59 @@ Pain Split averages the two Pokémon's non-Dynamax HP, calculates the signed dif
 {{Moveentry/1|0110|Weezing|type=Poison|1|Amorphous|Amorphous|[[In-game trade#The Isle of Armor|Regina's Weezing]] ([[The Isle of Armor]])}}
 {{Movefoot|Normal|1}}
 
+===In {{g|Champions}}===
+{{Movehead/Champions|Normal}}
+{{Moveentry/Champions|0024|Arbok|type=Poison|✔}}
+{{Moveentry/Champions|0038|Ninetales|type=Fire|✔}}
+{{Moveentry/Champions|0038|formsig=A|Ninetales|type=Ice|type2=Fairy|form=Alolan Form|✔}}
+{{Moveentry/Champions|0040|Wigglytuff|type=Normal|type2=Fairy|✔}}
+{{Moveentry/Champions|0053|Persian|type=Normal|✔}}
+{{Moveentry/Champions|0094|Gengar|type=Ghost|type2=Poison|✔}}
+{{Moveentry/Champions|0121|Starmie|type=Water|type2=Psychic|−}}
+{{Moveentry/Champions|0205|Forretress|type=Bug|type2=Steel|✔}}
+{{Moveentry/Champions|0211|Qwilfish|type=Water|type2=Poison|✔}}
+{{Moveentry/Champions|0229|Houndoom|type=Dark|type2=Fire|✔}}
+{{Moveentry/Champions|0282|Gardevoir|type=Psychic|type2=Fairy|✔}}
+{{Moveentry/Champions|0302|Sableye|type=Dark|type2=Ghost|✔}}
+{{Moveentry/Champions|0303|Mawile|type=Steel|type2=Fairy|−}}
+{{Moveentry/Champions|0308|Medicham|type=Fighting|type2=Psychic|✔}}
+{{Moveentry/Champions|0317|Swalot|type=Poison|✔}}
+{{Moveentry/Champions|0354|Banette|type=Ghost|✔}}
+{{Moveentry/Champions|0409|Rampardos|type=Rock|−}}
+{{Moveentry/Champions|0442|Spiritomb|type=Ghost|type2=Dark|✔}}
+{{Moveentry/Champions|0474|Porygon-Z|type=Normal|−}}
+{{Moveentry/Champions|0475|Gallade|type=Psychic|type2=Fighting|✔}}
+{{Moveentry/Champions|0478|Froslass|type=Ice|type2=Ghost|✔}}
+{{Moveentry/Champions|0479|Rotom|type=Electric|type2=Ghost|form=All available forms|✔}}
+{{Moveentry/Champions|0518|Musharna|type=Psychic|−}}
+{{Moveentry/Champions|0563|Cofagrigus|type=Ghost|−}}
+{{Moveentry/Champions|0569|Garbodor|type=Poison|✔}}
+{{Moveentry/Champions|0571|Zoroark|type=Dark|✔}}
+{{Moveentry/Champions|0571|formsig=H|Zoroark|type=Normal|type2=Ghost|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0579|Reuniclus|type=Psychic|✔}}
+{{Moveentry/Champions|0609|Chandelure|type=Ghost|type2=Fire|✔}}
+{{Moveentry/Champions|0618|Stunfisk|type=Ground|type2=Electric|✔}}
+{{Moveentry/Champions|0618|formsig=G|Stunfisk|type=Ground|type2=Steel|form=Galarian Form|✔}}
+{{Moveentry/Champions|0652|Chesnaught|type=Grass|type2=Fighting|✔}}
+{{Moveentry/Champions|0709|Trevenant|type=Ghost|type2=Grass|✔}}
+{{Moveentry/Champions|0711|Gourgeist|type=Ghost|type2=Grass|form=All forms|✔}}
+{{Moveentry/Champions|0748|Toxapex|type=Poison|type2=Water|✔}}
+{{Moveentry/Champions|0765|Oranguru|type=Normal|type2=Psychic|✔}}
+{{Moveentry/Champions|0766|Passimian|type=Fighting|✔}}
+{{Moveentry/Champions|0768|Golisopod|type=Bug|type2=Water|−}}
+{{Moveentry/Champions|0778|Mimikyu|type=Ghost|type2=Fairy|✔}}
+{{Moveentry/Champions|0853|Grapploct|type=Fighting|✔}}
+{{Moveentry/Champions|0855|Polteageist|type=Ghost|form=All forms|✔}}
+{{Moveentry/Champions|0858|Hatterene|type=Psychic|type2=Fairy|✔}}
+{{Moveentry/Champions|0869|Alcremie|type=Fairy|form=All forms|✔}}
+{{Moveentry/Champions|0871|Pincurchin|type=Electric|✔}}
+{{Moveentry/Champions|0902|Basculegion|type=Water|type2=Ghost|form=All forms|✔}}
+{{Moveentry/Champions|0904|Overqwil|type=Dark|type2=Poison|✔}}
+{{Moveentry/Champions|0943|Mabosstiff|type=Dark|✔}}
+{{Moveentry/Champions|0972|Houndstone|type=Ghost|✔}}
+{{Moveentry/Champions|1013|Sinistcha|type=Grass|type2=Ghost|form=All forms|✔}}
+{{Movefoot/Champions|Normal}}
+
 ==In other games==
 ===[[Pokémon Mystery Dungeon series]]===
 Pain Split targets a Pokémon in front, distributing its and the user's HP equally between the two.
@@ -315,10 +368,10 @@ Pain Split targets a Pokémon in front, distributing its and the user's HP equal
 {{MDMoveRow|game=SMD|pp=17|ppmax=40|acc=100%|range=Front|target=All|cuts=No}}
 {{MDMovefoot|type=normal|RB=yes|TDS=yes|BSL=yes|GTI=yes|SMD=yes|RTDX=yes}}
 
-==={{g|UNITE}}===
+===[[Pokémon UNITE]]===
 {{MoveUNITE/Header|move=Pain Split|type=Normal}}
 {{MoveUNITE|move=Pain Split|pokemon=Trevenant|level=7|cooldown=10|description=Creates a link between the user and a designated opposing Pokémon. While the link holds, the user redirects a portion of the damage it receives to the linked Pokémon. The lower the user’s remaining HP, the greater the percentage of damage that is redirected. Additionally, if the user’s percentage of remaining HP is lower than the linked Pokémon’s, this move continuously recovers the user’s HP and deals damage over time to the linked Pokémon. If the user and the linked opposing Pokémon are too far apart, the link will disappear. Using this move increases the user’s movement speed for a short time.|upgradelevel=13|upgrade=Increases the time the link persists before disappearing on its own.}}
-|}</div></div>
+{{MoveUNITE/Footer}}
 
 ===Description===
 {{movedesc|Normal}}
@@ -361,6 +414,7 @@ Pain Split targets a Pokémon in front, distributing its and the user's HP equal
 |XD=Pain Split XD
 |PBR=Pain Split PBR
 }}
+
 ===Spin-off series games===
 {{Movegen
 |type=Normal

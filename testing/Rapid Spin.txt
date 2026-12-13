@@ -34,17 +34,9 @@
 '''Rapid Spin''' (Japanese: '''こうそくスピン''' ''Rapid Spin'') is a damage-dealing {{type|Normal}} [[move]] introduced in [[Generation II]].
 
 ==Effect==
-===Generations II-VII===
-Rapid Spin inflicts damage and then removes the effects of any [[bound|binding effects]] and {{m|Leech Seed}} from the user, as well as [[entry hazard]]s from the user's side of the field (unless the user has fainted as a result of the move, such as from {{a|Rough Skin}}).
+Rapid Spin inflicts damage and then removes the effects of any [[bound|binding moves]] and {{m|Leech Seed}} from the user, as well as [[entry hazard]]s from the user's side of the field.
 
-Rapid Spin has a power of 20.
-
-===Generation VIII onwards===
-Rapid Spin now has a power of 50. When inflicting damage, Rapid Spin now also raises the user's {{stat|Speed}} by one stage.
-
-===Affected moves===
-The following moves are affected by Rapid Spin:
-
+The following moves' effects are affected:
 {| style="float:left; background: #{{normal color light}}; {{roundy|10px}} border: 5px solid #{{normal color}}"
 |-
 |
@@ -52,7 +44,7 @@ The following moves are affected by Rapid Spin:
 |- style="background: #{{normal color light}}"
 ! {{color2|000|Move}}
 ! {{color2|000|Type}}
-! {{color2|000|Damage category|Cat.}}
+! {{color2|000|Move category|Cat.}}
 {{movelist|Bind|Normal|cat=Physical}}
 {{movelist|Clamp|Water|cat=Physical}}
 {{movelist|Fire Spin|Fire|cat=Special}}
@@ -75,6 +67,21 @@ The following moves are affected by Rapid Spin:
 |}
 {{left clear}}
 
+===Generations II to IV===
+Rapid Spin has a power of 20.
+
+Rapid Spin's secondary effect triggers even if the user faints after using the move (due to target's {{a|Rough Skin}} or user's [[Life Orb]]).
+===Generations V to VII===
+Rapid Spin's secondary effect no longer triggers if the user faints from the target's Rough Skin, {{a|Iron Barbs}}, or [[Rocky Helmet]]. However, fainting from Life Orb's recoil still does not prevent this effect.
+
+===Generation VIII===
+Rapid Spin now has a power of 50. When inflicting damage, Rapid Spin now also raises the user's {{stat|Speed}} by one stage. Rapid Spin no longer removes binding, Leech Seed, or entry hazards when it is affected by {{a|Sheer Force}}.
+
+===Generation IX===
+
+====Champions====
+Rapid Spin's secondary effect now once again triggers even if the user faints from a target's Rough Skin, Iron Barbs or Rocky Helmet.
+
 ==Description==
 {{movedesc|Normal}}
 {{movedescentry|{{gameabbrevss|Stad2}}|A <sc>Normal</sc>-type attack. By spinning quickly, the user can escape from restraining moves.}}
@@ -85,6 +92,7 @@ The following moves are affected by Rapid Spin:
 {{movedescentry|{{gameabbrev4|DPPtHGSS}}{{gameabbrevss|PBR}}<br>{{gameabbrev5|BWB2W2}}<br>{{gameabbrev6|XYORAS}}<br>{{gameabbrev7|SMUSUMPE}}|A spin attack that can also eliminate such moves as Bind, Wrap, Leech Seed, and Spikes.}}
 {{movedescentry|{{gameabbrev8|SwShBDSPLA}}|A spin attack that can also eliminate such moves as Bind, Wrap, and Leech Seed. This also raises the user's Speed stat.}}
 {{movedescentry|{{gameabbrev9|SV}}|The user performs a spin attack that can also eliminate the effects of such moves as Bind, Wrap, and Leech Seed. This also boosts the user's Speed stat.}}
+{{movedescentry|{{gameabbrevss|Champs}}|Removes the Bound and Leech Seeded statuses from the user and removes the Sticky Web, Stealth Rock, Spikes, and Toxic Spikes statuses from the user's side. Boosts the user's Speed stat by 1 stage.}}
 |}
 |}{{left clear}}
 
@@ -159,10 +167,27 @@ The following moves are affected by Rapid Spin:
 {{Moveentry/1|0074|Geodude|type=Rock|type2=Ground|1|Mineral|Mineral|{{DL|List of PCNY event Pokémon distributions in Generation II|Rapid Spin Geodude|New York Pokémon Center}}}}
 {{Movefoot|Normal|1}}
 
+===In {{g|Champions}}===
+{{Movehead/Champions|Normal}}
+{{Moveentry/Champions|0009|Blastoise|type=Water|✔}}
+{{Moveentry/Champions|0121|Starmie|type=Water|type2=Psychic|✔}}
+{{Moveentry/Champions|0205|Forretress|type=Bug|type2=Steel|✔}}
+{{Moveentry/Champions|0324|Torkoal|type=Fire|✔}}
+{{Moveentry/Champions|0530|Excadrill|type=Ground|type2=Steel|✔}}
+{{Moveentry/Champions|0615|Cryogonal|type=Ice|✔}}
+{{Moveentry/Champions|0713|Avalugg|type=Ice|✔}}
+{{Moveentry/Champions|0713|formsig=H|Avalugg|type=Ice|type2=Rock|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0763|Tsareena|type=Grass|✔}}
+{{Moveentry/Champions|0866|Mr. Rime|type=Ice|type2=Psychic|✔}}
+{{Moveentry/Champions|0877|Morpeko|type=Electric|type2=Dark|✔}}
+{{Moveentry/Champions|0894|Regieleki|type=Electric|✔}}
+{{Moveentry/Champions|0914|Quaquaval|type=Water|type2=Fighting|✔}}
+{{Moveentry/Champions|0978|Tatsugiri|type=Dragon|type2=Water|form=All forms|✔}}
+{{Movefoot/Champions|Normal}}
+
 ==In other games==
 ===[[Pokémon Mystery Dungeon series]]===
 Rapid Spin deals damage and removes the {{DL|Status condition (Mystery Dungeon)|Leech Seed}} status from the user, as well as any status conditions that prevent the Pokémon from moving (e.g. {{DL|Status condition (Mystery Dungeon)|bound}}, {{DL|Status condition (Mystery Dungeon)|Ingrain}}, {{DL|Status condition (Mystery Dungeon)||Fire Spin}}). Starting with {{pkmn|Mystery Dungeon: Gates to Infinity|Gates to Infinity}}, it will also remove any traps from the tile in front.
-
 
 {{MDMoveheader|type=normal}}
 {{MDMoveRow|game=RB|pow=4|pp=17|acc=90%|range=Front|target=Enemy|cuts=No}}
@@ -172,7 +197,7 @@ Rapid Spin deals damage and removes the {{DL|Status condition (Mystery Dungeon)|
 {{MDMoveRow|game=SMD|pow=2|powmax=99|pp=30|ppmax=99|acc=95%|accmax=98%|range=Front|target=Enemy|cuts=No}}
 {{MDMovefoot|type=normal|RB=yes|TDS=yes|BSL=yes|GTI=yes|SMD=yes|RTDX=yes}}
 
-==={{g|Rumble Rush}}===
+===[[Pokémon Rumble Rush]]===
 {{RumbleRushPhysicalAttack|move=Rapid Spin|type=Normal
 |stars=1
 |pow=34.03969
@@ -183,12 +208,11 @@ Rapid Spin deals damage and removes the {{DL|Status condition (Mystery Dungeon)|
 |crit=1.5
 |effect=None}}
 
-==={{g|UNITE}}===
-In Pokémon UNITE, Rapid Spin is {{p|Blastoise}}'s and {{p|Tsareena}}'s second move.
-
-Blastoise can obtain the move by reaching level 7 as {{p|Wartortle}} and upgrading {{m|Skull Bash}} into it instead of {{m|Surf}}. The user withdraws into its shell and begins rapidly spinning, resetting the cooldown of its other move. The user is unstoppable for the duration of Rapid Spin and can freely move about the battlefield. While spinning, the user will damage and slow nearby enemies. The user's next basic attack after Rapid Spin ends becomes boosted. For the duration of Rapid Spin, the mechanics of the user's Basic attacks as well as Hydro Pump and Water Spout are changed. At level 13 or higher, the user gains a massive amount of Defense and Sp. Defense for the duration of Rapid Spin.
-
-Tsareena starts with the move as {{p|Bounsweet}}. The user spins in the designated direction, dealing damage to any enemy hit. When this move hits, the user's movement speed is increased for a short time. Upon evolving from {{p|Steenee}} at level 6, it is replaced by either {{m|Trop Kick}} or {{m|Grassy Glide}}.
+===[[Pokémon UNITE]]===
+{{MoveUNITE/Header|move=Rapid Spin|type=Normal}}
+{{MoveUNITE|move=Rapid Spin|pokemon=Blastoise|level=7|cooldown=10|description=Has the user spin rapidly, dealing damage over time to nearby opposing Pokémon. Changes the mechanics of the user's basic attacks as well as its Hydro Pump and Water Spout moves. Using this move resets the cooldown of Hydro Pump or Water Spout. While this move is in effect, the user becomes resistant to hindrances. In addition, the user's next basic attack after this move ends becomes a boosted attack.|upgradelevel=13|upgrade=Also increases the user's Defense and Sp. Def while using this move.}}
+{{MoveUNITE|move=Rapid Spin|pokemon=Tsareena|level=1 or 3|cooldown=7.5|description=Has the user spin in the designated direction, dealing damage to any opposing Pokémon it hits. When this move hits, it raises the user's movement speed for a short time.}}
+{{MoveUNITE/Footer}}
 
 ===Description===
 {{movedesc|Normal}}
@@ -204,78 +228,83 @@ Tsareena starts with the move as {{p|Bounsweet}}. The user spins in the designat
 ==In animation==
 ===Pokémon animated series===
 {{moveanime|type=normal|exp=yes|gen=The user performs a spin attack at high speed, which allows it to break free from binding moves and deflect the opponent's attacks.|image1=Wulfric Bergmite Rapid Spin.png|image1p=Bergmite|image2=Samson Komala Rapid Spin.png|image2p=Komala|image3=Buck Claydol Rapid Spin.png|image3p=Claydol|image4=Pagogo Rapid Spin.png|image4p=Terastal Form Terapagos}}
-{{movep|type=normal|ms=009|pkmn=Blastoise|method=Blastoise pulls its head, arms, legs, and cannons into its shell and spins like a disc. It either deflects the opponent's attack or spins into the opponent. The attack also allows Blastoise to escape binding attacks, such as {{mcolor|Fire Spin|000}}.}}
-{{movemid|type=normal|user=Mewtwo (M01)|user1=Mewtwo's Blastoisetwo|startcode=M01|startname=Mewtwo Strikes Back!|notes=Debut}}
+{{movep|type=normal|ms=0009|pkmn=Blastoise|method=Blastoise pulls its head, arms, legs, and cannons into its shell and spins like a disc. It either deflects the opponent's attack or spins into the opponent. The attack also allows Blastoise to escape binding attacks, such as {{mcolor|Fire Spin|000}}.}}
+{{movemid|type=normal|user=Mewtwo (M01)|user1=Mewtwo's Blastoisetwo|startcode=M01|startname=Mewtwo Strikes Back|notes=Debut}}
 {{movemid|type=normal|user=Gary's Blastoise|startcode=EP270|startname=Can't Beat the Heat!}}
 {{movemid|type=normal|user=Sid|user1=Sid's Blastoise|startcode=M07|startname=Destiny Deoxys}}
 {{movemid|type=normal|user=Tierno's Blastoise|startcode=XY090|startname=Tag Team Battle Inspiration!}}
-{{movep|type=normal|ms=120|pkmn=Staryu|method=Staryu spins like a saw blade, using the tips of its appendages as a cutting edge, or if stuck in a whirlpool, it spins around in the opposite direction as the whirlpool.}}
+{{movep|type=normal|ms=0120|pkmn=Staryu|method=Staryu spins like a saw blade, using the tips of its appendages as a cutting edge, or if stuck in a whirlpool, it spins around in the opposite direction as the whirlpool.}}
 {{movemid|type=normal|user=Misty's Staryu|startcode=M03|startname=Spell of the Unown: Entei}}
-{{movep|type=normal|ms=237|pkmn=Hitmontop|method=Hitmontop does a headstand, spins, and tackles the opponent.}}
+{{movep|type=normal|ms=0237|pkmn=Hitmontop|method=Hitmontop does a headstand, spins, and tackles the opponent.}}
 {{movemid|type=normal|user=Chigusa|user1=Chigusa's Hitmontop|startcode=EP166|startname=Two Hits and a Miss}}
 {{movemid|type=normal|user=Butch|user1=Butch's Hitmontop|startcode=EP222|startname=A Promise is a Promise}}
 {{movemid|type=normal|user=Terri|user1=Terri's Hitmontop|startcode=AG145|startname=Pasta La Vista!}}
 {{movemid|type=normal|user=Pokémon Trainer|user1=A Trainer's Hitmontop|startcode=AG176|startname=The Ole' Berate and Switch!}}
 {{movemid|type=normal|user=Pokémon Coordinator|user1=A Coordinator's Hitmontop|startcode=DP161|startname=Yes in Dee Dee, It's Dawn!}}
-{{movep|type=normal|ms=205|pkmn=Forretress|method=Forretress spins and tackles the opponent. Sometimes, it pulls its horns into its body and closes up its shell to attack.}}
+{{movep|type=normal|ms=0205|pkmn=Forretress|method=Forretress spins and tackles the opponent. Sometimes, it pulls its horns into its body and closes up its shell to attack.}}
 {{movemid|type=normal|user=Brock's Forretress|startcode=EP260|startname=A Crowning Achievement}}
-{{movep|type=normal|ms=343|pkmn=Baltoy|method=Baltoy spins rapidly, deflecting attacks.}}
+{{movep|type=normal|ms=0343|pkmn=Baltoy|method=Baltoy spins rapidly, deflecting attacks.}}
 {{movemid|type=normal|user=Calista (AG076)|user1=Calista's Baltoy|startcode=AG076|startname=Me, Myself and Time}}
-{{movep|type=normal|ms=344|pkmn=Claydol|method=Claydol spins around quickly, repelling any attack back at the opponent; or, Claydol lifts its arms, spins around quickly, and floats towards the opponent.}}
+{{movep|type=normal|ms=0344|pkmn=Claydol|method=Claydol spins around quickly, repelling any attack back at the opponent; or, Claydol lifts its arms, spins around quickly, and floats towards the opponent.}}
 {{movemid|type=normal|user=Giant Pokémon|user1=A giant Claydol|startcode=AG104|startname=Claydol Big and Tall}}
-{{movemid|type=normal|user=Spenser|user1=Spenser's Claydol|startcode=AG164|startname=Ka Boom with a View!}}
+{{movemid|type=normal|user=Spenser|user1=Spenser's Claydol|startcode=AG164|startname=Ka Boom With a View!}}
 {{movemid|type=normal|user=Buck|user1=Buck's Claydol|startcode=DP181|startname=Bucking the Treasure Trend!}}
-{{movep|type=normal|ms=007|pkmn=Squirtle|method=Squirtle pulls its limbs into its shell and spins around, hitting the opponent.}}
+{{movep|type=normal|ms=0007|pkmn=Squirtle|method=Squirtle pulls its limbs into its shell and spins around, hitting the opponent.}}
 {{movemid|type=normal|user=May's Squirtle|startcode=AG152|startname=On Olden Pond}}
 {{movemid|type=normal|user=Ash's Squirtle|startcode=AG189|startname=Gathering the Gang of Four!}}
 {{movemid|type=normal|user=Tierno's Squirtle|startcode=XY039|startname=Summer of Discovery!}}
-{{movep|type=normal|ms=008|pkmn=Wartortle|method=Wartortle pulls all of its limbs into its shell, and it spins like a disk.}}
+{{movep|type=normal|ms=0008|pkmn=Wartortle|method=Wartortle pulls all of its limbs into its shell, and it spins like a disk.}}
 {{movemid|type=normal|user=May's Wartortle|startcode=DP077|startname=Staging a Heroes' Welcome!}}
 {{movemid|type=normal|user=Tierno's Wartortle|startcode=XY065|startname=Good Friends, Great Training!}}
 {{movemid|type=normal|user=Pokémon Trainer|user1=A Trainer's Wartortle|startcode=HZ090|startname=Eyes to the Skies Once Again (Part One)}}
-{{movep|type=normal|ms=477|pkmn=Dusknoir|method=Dusknoir spins its body rapidly, knocking the opponent away from it.}}
+{{movep|type=normal|ms=0477|pkmn=Dusknoir|method=Dusknoir spins its body rapidly, knocking the opponent away from it.}}
 {{movemid|type=normal|user=Dusknoir (Explorers of Time, Darkness, and Sky)|startcode=Pokémon Mystery Dungeon: Explorers of Sky - Beyond Time & Darkness|startname=Pokémon Mystery Dungeon: Explorers of Sky - Beyond Time & Darkness|notes=Dusknoir {{color2|000|Animated series move errors|cannot legally learn}} Rapid Spin}}
-{{movep|type=normal|ms=530|pkmn=Excadrill|method=Excadrill opens both of its claws and holds them both forward. Both claws begin to glow silver and spin rapidly. As the claws spin, they let off yellow static electricity. Excadrill can then block attacks, or strike the opponent with one of its claws by thrusting its arm forward; or, Excadrill holds out both of its arms and both of its claws start to glow silver. It then spins its body rapidly while turning its head upwards. As it spins, its body releases yellow static electricity.}}
+{{movep|type=normal|ms=0530|pkmn=Excadrill|method=Excadrill opens both of its claws and holds them both forward. Both claws begin to glow silver and spin rapidly. As the claws spin, they let off yellow static electricity. Excadrill can then block attacks, or strike the opponent with one of its claws by thrusting its arm forward; or, Excadrill holds out both of its arms and both of its claws start to glow silver. It then spins its body rapidly while turning its head upwards. As it spins, its body releases yellow static electricity.}}
 {{movemid|type=normal|user=Clay's Excadrill|startcode=BW061|startname=Battling the King of the Mines!}}
-{{movep|type=normal|ms=615|pkmn=Cryogonal|method=Cryogonal spins rapidly and tackles the opponent.}}
+{{movep|type=normal|ms=0615|pkmn=Cryogonal|method=Cryogonal spins rapidly and tackles the opponent.}}
 {{movemid|type=normal|user=Brycen|user1=Brycen's Cryogonal|startcode=BW079|startname=Caution: Icy Battle Conditions!}}
 {{movemid|type=normal|user=Cryogonal (Pokémon)|user1=Multiple wild Cryogonal|startcode=BW102|startname=Team Eevee and the Pokémon Rescue Squad!}}
-{{movep|type=normal|ms=712|pkmn=Bergmite|method=Bergmite's body spins in a counterclockwise direction and charges towards the opponent.}}
+{{movep|type=normal|ms=0712|pkmn=Bergmite|method=Bergmite's body spins in a counterclockwise direction and charges towards the opponent.}}
 {{movemid|type=normal|user=Wulfric|user1=Wulfric's Bergmite|startcode=XY122|startname=A Real Icebreaker!}}
-{{movep|type=normal|ms=775|pkmn=Komala|method=Komala jumps up, spins around, and kicks its opponent with its feet.}}
+{{movep|type=normal|ms=0775|pkmn=Komala|method=Komala jumps up, spins around, and kicks its opponent with its feet.}}
 {{movemid|type=normal|user=Samson Oak|user1=Samson Oak's Komala|startcode=SM056|startname=Let Sleeping Pokémon Lie!}}
-{{movep|type=normal|ms=027A|pkmn=Sandshrew|method=Alolan Sandshrew spins around with the front part of its body facing the ground and then slams its body into the opponent once or multiple times.}}
+{{movep|type=normal|ms=0027A|pkmn=Sandshrew|method=Alolan Sandshrew spins around with the front part of its body facing the ground and then slams its body into the opponent once or multiple times.}}
 {{movemid|type=normal|user=Sandshrew (Pokémon)|user1=A wild Sandshrew|startcode=SM080|startname=Not Caving Under Pressure!}}
-{{movep|type=normal|ms=204|pkmn=Pineco|method=Pineco spins rapidly and tackles the opponent.}}
+{{movep|type=normal|ms=0204|pkmn=Pineco|method=Pineco spins rapidly and tackles the opponent.}}
 {{movemid|type=normal|user=Pineco (Pokémon)|user1=A wild Pineco|startcode=JN032|startname=Time After Time!}}
-{{movep|type=normal|ms=837|pkmn=Rolycoly|method=Rolycoly spins rapidly and tackles the opponent.}}
+{{movep|type=normal|ms=0837|pkmn=Rolycoly|method=Rolycoly spins rapidly and tackles the opponent.}}
 {{movemid|type=normal|user=Wakaba (HZ020)|user1=Wakaba's Rolycoly|startcode=HZ020|startname=Kabu's Battle Training!}}
-{{movep|type=normal|ms=946|pkmn=Bramblin|method=Bramblin's stalks spin rapidly and it slams its body into the opponent multiple times.}}
+{{movep|type=normal|ms=0946|pkmn=Bramblin|method=Bramblin's stalks spin rapidly and it slams its body into the opponent multiple times.}}
 {{movemid|type=normal|user=Shine|user1=Shine's Bramblin|startcode=HZ035|startname=The Wild Pair, Friede and Cap!}}
 {{movep|type=normal|ms=1024T|pkmn=Terapagos|method=Terastal Form Terapagos spins rapidly and tackles the opponent.}}
 {{movemid|type=normal|user=Pagogo|user1=Liko's Pagogo|startcode=HZ098|startname=Reunion in Cortondo}}
-{{movep|type=normal|ms=028|pkmn=Sandslash|method=Sandslash spins rapidly, allowing it to break free from a bind.}}
-{{movebtm|type=normal|user=Ann|user1=Ann's Sandslash|startcode=HZ115|startname=HZ115}}
+{{movep|type=normal|ms=0028|pkmn=Sandslash|method=Sandslash spins rapidly, allowing it to break free from a bind.}}
+{{movebtm|type=normal|user=Ann|user1=Ann's Sandslash|startcode=HZ115|startname=Welcome to Blueberry Academy!}}
 
 ==In the manga==
 ===Ash & Pikachu===
 {{movemanga|type=normal|exp=yes|gen=The user attacks by spinning around.|image1=Calista Baltoy Rapid Spin AP.png|image1p=Baltoy}}
-{{movep|type=normal|ms=343|pkmn=Baltoy|method=Baltoy spins around to attack.}}
+{{movep|type=normal|ms=0343|pkmn=Baltoy|method=Baltoy spins around to attack.}}
 {{movebtmManga|type=normal|user=Calista (AG076)|user1=Calista's Baltoy|startcode=SP26|startname=Hunt For The Treasure Of The Universe!|notes=Debut}}
 
 ===Pokémon Adventures===
 {{movemanga|type=normal|exp=yes|gen=The user performs a spin attack at high speed to strike the target.|image1=Misty Starmie Rapid Spin Adventures.png|image1p=Starmie|image2=Hau Komala Rapid Spin Adventures.png|image2p=Komala|image3=Chuck Hitmontop Rapid Spin Adventures.png|image3p=Hitmontop}}
-{{movep|type=normal|ms=121|pkmn=Starmie|method=Starmie jumps into the air and spins its body rapidly, then charges at the opponent, spinning like a frisbee.}}
+{{movep|type=normal|ms=0121|pkmn=Starmie|method=Starmie jumps into the air and spins its body rapidly, then charges at the opponent, spinning like a frisbee.}}
 {{movemid|type=normal|user=Misty's Starmie|startcode=PS156|startname=Notorious Noctowl|notes=Debut}}
-{{movep|type=normal|ms=237|pkmn=Hitmontop|method=Hitmontop jumps into the air and spins its body rapidly, then charges at the opponent.}}
+{{movep|type=normal|ms=0237|pkmn=Hitmontop|method=Hitmontop jumps into the air and spins its body rapidly, then charges at the opponent.}}
 {{movemid|type=normal|user=Chuck|user1=Chuck's Hitmontop|startcode=PS162|startname=Heckled by Hitmontop}}
-{{movep|type=normal|ms=775|pkmn=Komala|method=Komala turns on its side and rolls rapidly around the opponent.}}
+{{movep|type=normal|ms=0775|pkmn=Komala|method=Komala turns on its side and rolls rapidly around the opponent.}}
 {{movebtmManga|type=normal|user=Hau|user1=Hau's Komala|startcode=PASM05|startname=The Announcement and the Prize}}
 
 ===Pokémon: Yeah! I Got Pokémon!===
 {{movemanga|type=normal|exp=yes|gen=The user can repel attacks by spinning around.|image1=Hideki Pineco Rapid Spin.png|image1p=Pineco}}
-{{movep|type=normal|ms=204|pkmn=Pineco|method=Pineco spins around, repelling attacks.}}
+{{movep|type=normal|ms=0204|pkmn=Pineco|method=Pineco spins around, repelling attacks.}}
 {{movebtmManga|type=normal|user=Hideki|user1=Hideki's Pineco|startcode=GDZ75|notes=Debut}}
+
+===Pokémon Journeys===
+{{movemanga|type=normal|exp=yes|gen=The user performs a spin attack at high speed, which allows it to break free from binding moves.|image1=Gary Blastoise Rapid Spin JNM.png|image1p=Blastoise}}
+{{movep|type=normal|ms=0009|pkmn=Blastoise|method=Blastoise pulls its head and limbs into its shell and spins like a disc. The attack allows Blastoise to escape binding attacks, such as {{mcolor|Fire Spin|000}}.}}
+{{movebtmManga|type=normal|user=Gary's Blastoise|startcode=JNM20|startname=Advice to Goh!|notes=Debut}}
 
 ==In other generations==
 ===Core series games===
@@ -303,6 +332,7 @@ Tsareena starts with the move as {{p|Bounsweet}}. The user spins in the designat
 |XD=Rapid Spin XD
 |PBR=Rapid Spin PBR
 }}
+
 ===Spin-off series games===
 {{Movegen
 |type=Normal
@@ -318,6 +348,7 @@ Tsareena starts with the move as {{p|Bounsweet}}. The user spins in the designat
 
 ==In other languages==
 {{Langtable|color={{normal color}}|bordercolor={{normal color light}}
+|ca=Gir Ràpid{{tt|*|Pokémon Master Journeys: The Series}}
 |zh_yue=高速旋轉 ''{{tt|Gōuchūk Syùhnjyún|Rapid Spin}}'' {{tt|*|Games}}<br>高速迴轉 ''{{tt|Gōuchūk Wùihjyún|Rapid Rotation}}'' {{tt|*|XY065}}<br>高速游開 ''{{tt|Gōuchūk Yàuhhōi|Rapid Swim}}'' {{tt|*|M03}}
 |zh_cmn=高速旋轉 / 高速旋转 ''{{tt|Gāosù Xuánzhuǎn|Rapid Spin}}'' {{tt|*|Games}}<br>高速迴轉 / 高速回转 ''{{tt|Gāosù Huízhuǎn|Rapid Rotation}}'' {{tt|*|Pre-Gen VII Media}}
 |cs=Prudké otáčky <br> Rychlý vír (Black & White series)
@@ -327,12 +358,12 @@ Tsareena starts with the move as {{p|Bounsweet}}. The user spins in the designat
 |de=Turbodreher
 |el=Περιστροφή
 |hi=तेज़ घूमो ''Tez Ghoomo''
-|id=Putaran Kecepatan Tinggi
+|id=Putaran Kecepatan Tinggi<br>Putaran Cepat ({{Trading Card Game}})
 |it=Rapigiro
 |ko=고속스핀 ''Gosokseupin''
 |pl=Szybki Zwrot<!--{{tt|*|EP213-EP222, Diamond and Pearl series onwards}}<br>Wirująca Kula{{tt|*|AG040}}<br>Wirowanie{{tt|*|EP166, EP273, AG009-AG012, AG026}}<br>Bąk{{tt|*|AG025}}<br>Szybkie Wiertło{{tt|*|AG023}}<br>Szybki Obrót{{tt|*|EP213, EP273}}<br>Szybki Unik/Szybkie Wirowanie{{tt|*|EP270}}<br>Wirujący Pocisk/Szybki Atak{{tt|*|EP261}}<br>Raptowne Ścięcie{{tt|*|EP260}}<br>Piruet{{tt|*|M03}}-->
-|pt_br=Giro Rápido
-|pt_eu=Rodopio Rápido
+|pt_br=Giro Rápido<!-- ({{pkmn|UNITE}}, [[M03]], [[EP213]]–[[AG104]], [[AG152]]–present, TCG, manga)<br>Rodopio Rápido ([[AG145]])<br>Ciclone ([[EP166]])-->
+|pt_eu=Rodopio Rápido ([[EP166]], [[AG052]]–present)<br>Giro Rápido ([[EP222]]–[[AG040]])<!--<br>Rotação Rápida ([[EP213]])<br>Volta Rápida ([[M03]])-->
 |sr=Brzo Okretanje
 |es=Giro Rápido
 |sv=Snabbspinn

@@ -49,10 +49,10 @@ It is:
 ==Effect==
 In all generations, Curse acts differently depending on whether the user has the {{t|Ghost}} type or not.
 
-Curse is only affected by the Pokémon's current type rather than its original type. Thus, if the user's type has changed (such as gaining the Ghost type from {{m|Trick-or-Treat}}, losing this type by becoming a pure {{type|Water}} from {{m|Soak}}, changing species by using {{m|Transform}}, or {{Tera}}stallizing, the move will consider its current type rather than its previous one.
+Curse is only affected by the Pokémon's current type rather than its original type. Thus, if the user's type has changed (such as gaining the Ghost type from {{m|Trick-or-Treat}}, losing this type by becoming a pure {{type|Water}} from {{m|Soak}}, changing species by using {{m|Transform}}, or {{Tera}}stallizing), the move will consider its current type rather than its previous one.
 
 ===Ghost-type Pokémon===
-The user will lose half of its maximum [[HP]] (rounded down) and put a curse on the target. If this causes the user's HP to drop to 0, the move will execute fully but cause the user to faint. A cursed Pokémon will lose ¼ of its maximum HP at the end of each turn. The curse will remain until the Pokémon switches out or the battle ends. However, if a Pokémon switches out with {{m|Baton Pass}}, it will be transferred to the Pokémon switched in. This move is not blocked by {{m|Protect}}, {{m|Detect}}, or {{m|Spiky Shield}}, but is blocked by {{m|Crafty Shield}}.
+The user will lose half of its maximum [[HP]] (rounded down) and cause a random opponent to gain Cursed status. If this causes the user's HP to drop to 0, the move will execute fully but cause the user to faint. A cursed Pokémon will lose ¼ of its maximum HP at the end of each turn. The curse will remain until the Pokémon switches out or the battle ends. However, if a Pokémon switches out with {{m|Baton Pass}}, it will be transferred to the Pokémon switched in. This move is not blocked by {{m|Protect}}, {{m|Detect}}, or {{m|Spiky Shield}}, but is blocked by {{m|Crafty Shield}}.
 
 The user does not lose HP if Curse misses (due to a move with a [[semi-invulnerable turn]]), fails (due to the target already being affected by Curse), or is blocked by Crafty Shield.
 
@@ -120,6 +120,9 @@ Ghost-type Pokémon are no longer able to choose targets for Curse in a Double B
 |charge-time=1
 }}
 
+====Pokémon Champions====
+When used by a non-Ghost-type Pokémon with the {{a|Protean}} Ability, Curse now acts normally, randomly targeting an opponent to apply the effect, instead of afflicting the user.<ref>[https://www.smogon.com/forums/threads/champions-battle-mechanics-research.3780372/post-11074382 Smogon's Champions Battle Mechanics Research]</ref>
+
 ==Description==
 {{movedesc|Ghost}}
 {{movedescentry|{{gameabbrevss|Stad2}}|Raises <sc>Attack</sc> and <sc>Defense</sc> at the expense of <sc>Speed</sc>. It works differently for the <sc>Ghost</sc> type.}}
@@ -130,6 +133,7 @@ Ghost-type Pokémon are no longer able to choose targets for Curse in a Double B
 {{movedescentry|{{gameabbrev5|BWB2W2}}<br>{{gameabbrev6|XYORAS}}<br>{{gameabbrev7|SMUSUMPE}}<br>{{gameabbrev8|SwShBDSPLA}}|A move that works differently for the Ghost type than for all other types.}}
 {{movedescentry|{{gameabbrev9|SV}}|A move that has different effects depending on whether the user is a Ghost type or not.}}
 {{movedescentry|{{gameabbrev9|ZA}}|The user boosts its Attack and Defense stats in exchange for lowering its movement speed for a short time. When Ghost types use this move, the effect is different.}}
+{{movedescentry|{{gameabbrevss|CHP}}|The user loses 1/2 of its max HP to give the target the Cursed status. <small>(Ghost)</small><br/>Lowers the user's Speed stat by 1 stage and boosts its Attack and Defense stats by 1 stage. <small>(Non-Ghost)</small>}}
 |}
 |}{{left clear}}
 
@@ -211,28 +215,28 @@ Ghost-type Pokémon are no longer able to choose targets for Curse in a Double B
 In [[Generation II]], Curse can be learned by every Pokémon capable of learning TMs.{{Movehead/TMGames|Ghost|g1=none|g3=none|g4=none|g5=none|g6=none|g7=none|g8=none
 |g2tm=03
 |g9=2|g9tm-1=224|g9tm-2=091}}
-{{Moveentry/3|0001|Bulbasaur|type=Grass|type2=Poison|2|Monster|Grass|✔|✔|–}}
-{{Moveentry/3|0002|Ivysaur|type=Grass|type2=Poison|2|Monster|Grass|✔|✔|–}}
-{{Moveentry/3|0003|Venusaur|type=Grass|type2=Poison|2|Monster|Grass|✔|✔|–}}
-{{Moveentry/3|0004|Charmander|type=Fire|2|Monster|Dragon|✔|−|–}}
-{{Moveentry/3|0005|Charmeleon|type=Fire|2|Monster|Dragon|✔|−|–}}
-{{Moveentry/3|0006|Charizard|type=Fire|type2=Flying|2|Monster|Dragon|✔|−|–}}
-{{Moveentry/3|0007|Squirtle|type=Water|2|Monster|Water 1|✔|−|–}}
-{{Moveentry/3|0008|Wartortle|type=Water|2|Monster|Water 1|✔|−|–}}
-{{Moveentry/3|0009|Blastoise|type=Water|2|Monster|Water 1|✔|−|–}}
+{{Moveentry/3|0001|Bulbasaur|type=Grass|type2=Poison|2|Monster|Grass|✔|✔|−}}
+{{Moveentry/3|0002|Ivysaur|type=Grass|type2=Poison|2|Monster|Grass|✔|✔|−}}
+{{Moveentry/3|0003|Venusaur|type=Grass|type2=Poison|2|Monster|Grass|✔|✔|−}}
+{{Moveentry/3|0004|Charmander|type=Fire|2|Monster|Dragon|✔|−|−}}
+{{Moveentry/3|0005|Charmeleon|type=Fire|2|Monster|Dragon|✔|−|−}}
+{{Moveentry/3|0006|Charizard|type=Fire|type2=Flying|2|Monster|Dragon|✔|−|−}}
+{{Moveentry/3|0007|Squirtle|type=Water|2|Monster|Water 1|✔|−|−}}
+{{Moveentry/3|0008|Wartortle|type=Water|2|Monster|Water 1|✔|−|−}}
+{{Moveentry/3|0009|Blastoise|type=Water|2|Monster|Water 1|✔|−|−}}
 {{Moveentry/3|0012|Butterfree|type=Bug|type2=Flying|1|Bug|Bug|✔|}}
-{{Moveentry/3|0015|Beedrill|type=Bug|type2=Poison|1|Bug|Bug|✔||–}}
-{{Moveentry/3|0016|Pidgey|type=Normal|type2=Flying|1|Flying|Flying|✔||–}}
-{{Moveentry/3|0017|Pidgeotto|type=Normal|type2=Flying|1|Flying|Flying|✔||–}}
-{{Moveentry/3|0018|Pidgeot|type=Normal|type2=Flying|1|Flying|Flying|✔||–}}
+{{Moveentry/3|0015|Beedrill|type=Bug|type2=Poison|1|Bug|Bug|✔||−}}
+{{Moveentry/3|0016|Pidgey|type=Normal|type2=Flying|1|Flying|Flying|✔||−}}
+{{Moveentry/3|0017|Pidgeotto|type=Normal|type2=Flying|1|Flying|Flying|✔||−}}
+{{Moveentry/3|0018|Pidgeot|type=Normal|type2=Flying|1|Flying|Flying|✔||−}}
 {{Moveentry/3|0019|Rattata|type=Normal|1|Field|Field|✔|}}
 {{Moveentry/3|0020|Raticate|type=Normal|1|Field|Field|✔|}}
 {{Moveentry/3|0021|Spearow|type=Normal|type2=Flying|1|Flying|Flying|✔|}}
 {{Moveentry/3|0022|Fearow|type=Normal|type2=Flying|1|Flying|Flying|✔|}}
-{{Moveentry/3|0023|Ekans|type=Poison|2|Field|Dragon|✔|−|–}}
-{{Moveentry/3|0024|Arbok|type=Poison|2|Field|Dragon|✔|−|–}}
-{{Moveentry/3|0025|Pikachu|type=Electric|2|Field|Fairy|✔|−|–}}
-{{Moveentry/3|0026|Raichu|type=Electric|2|Field|Fairy|✔|−|–}}
+{{Moveentry/3|0023|Ekans|type=Poison|2|Field|Dragon|✔|−|−}}
+{{Moveentry/3|0024|Arbok|type=Poison|2|Field|Dragon|✔|−|−}}
+{{Moveentry/3|0025|Pikachu|type=Electric|2|Field|Fairy|✔|−|−}}
+{{Moveentry/3|0026|Raichu|type=Electric|2|Field|Fairy|✔|−|−}}
 {{Moveentry/3|0027|Sandshrew|type=Ground|1|Field|Field|✔|✔}}
 {{Moveentry/3|0027|formsig=A|Sandshrew|type=Ice|type2=Steel|1|Field|Field|form=Alolan Form||✔}}
 {{Moveentry/3|0028|Sandslash|type=Ground|1|Field|Field|✔|✔}}
@@ -243,8 +247,8 @@ In [[Generation II]], Curse can be learned by every Pokémon capable of learning
 {{Moveentry/3|0032|Nidoran♂|type=Poison|2|Monster|Field|✔|}}
 {{Moveentry/3|0033|Nidorino|type=Poison|2|Monster|Field|✔|}}
 {{Moveentry/3|0034|Nidoking|type=Poison|type2=Ground|2|Monster|Field|✔|}}
-{{Moveentry/3|0035|Clefairy|type=Fairy|1|Fairy|Fairy|✔|−|–}}
-{{Moveentry/3|0036|Clefable|type=Fairy|1|Fairy|Fairy|✔|−|–}}
+{{Moveentry/3|0035|Clefairy|type=Fairy|1|Fairy|Fairy|✔|−|−}}
+{{Moveentry/3|0036|Clefable|type=Fairy|1|Fairy|Fairy|✔|−|−}}
 {{Moveentry/3|0037|Vulpix|type=Fire|1|Field|Field|✔|−}}
 {{Moveentry/3|0038|Ninetales|type=Fire|1|Field|Field|✔|−}}
 {{Moveentry/3|0039|Jigglypuff|type=Normal|type2=Fairy|1|Fairy|Fairy|✔|−|−}}
@@ -275,15 +279,15 @@ In [[Generation II]], Curse can be learned by every Pokémon capable of learning
 {{Moveentry/3|0060|Poliwag|type=Water|1|Water 1|Water 1|✔|−}}
 {{Moveentry/3|0061|Poliwhirl|type=Water|1|Water 1|Water 1|✔|−}}
 {{Moveentry/3|0062|Poliwrath|type=Water|type2=Fighting|1|Water 1|Water 1|✔|−}}
-{{Moveentry/3|0063|Abra|type=Psychic|1|Human-Like|Human-Like|✔||–}}
-{{Moveentry/3|0064|Kadabra|type=Psychic|1|Human-Like|Human-Like|✔||–}}
-{{Moveentry/3|0065|Alakazam|type=Psychic|1|Human-Like|Human-Like|✔||–}}
-{{Moveentry/3|0066|Machop|type=Fighting|1|Human-Like|Human-Like|✔||–}}
-{{Moveentry/3|0067|Machoke|type=Fighting|1|Human-Like|Human-Like|✔||–}}
-{{Moveentry/3|0068|Machamp|type=Fighting|1|Human-Like|Human-Like|✔||–}}
-{{Moveentry/3|0069|Bellsprout|type=Grass|type2=Poison|1|Grass|Grass|✔|−|–}}
-{{Moveentry/3|0070|Weepinbell|type=Grass|type2=Poison|1|Grass|Grass|✔|−|–}}
-{{Moveentry/3|0071|Victreebel|type=Grass|type2=Poison|1|Grass|Grass|✔|−|–}}
+{{Moveentry/3|0063|Abra|type=Psychic|1|Human-Like|Human-Like|✔||−}}
+{{Moveentry/3|0064|Kadabra|type=Psychic|1|Human-Like|Human-Like|✔||−}}
+{{Moveentry/3|0065|Alakazam|type=Psychic|1|Human-Like|Human-Like|✔||−}}
+{{Moveentry/3|0066|Machop|type=Fighting|1|Human-Like|Human-Like|✔||−}}
+{{Moveentry/3|0067|Machoke|type=Fighting|1|Human-Like|Human-Like|✔||−}}
+{{Moveentry/3|0068|Machamp|type=Fighting|1|Human-Like|Human-Like|✔||−}}
+{{Moveentry/3|0069|Bellsprout|type=Grass|type2=Poison|1|Grass|Grass|✔|−|−}}
+{{Moveentry/3|0070|Weepinbell|type=Grass|type2=Poison|1|Grass|Grass|✔|−|−}}
+{{Moveentry/3|0071|Victreebel|type=Grass|type2=Poison|1|Grass|Grass|✔|−|−}}
 {{Moveentry/3|0072|Tentacool|type=Water|type2=Poison|1|Water 3|Water 3|✔|−}}
 {{Moveentry/3|0073|Tentacruel|type=Water|type2=Poison|1|Water 3|Water 3|✔|−}}
 {{Moveentry/3|0074|Geodude|type=Rock|type2=Ground|1|Mineral|Mineral|✔|✔}}
@@ -492,10 +496,12 @@ In [[Generation II]], Curse can be learned by every Pokémon capable of learning
 {{Moveentry/3|0289|Slaking|type=Normal|1|Field|Field||✔}}
 {{Moveentry/3|0297|Hariyama|type=Fighting|1|Human-Like|Human-Like||✔}}
 {{Moveentry/3|0299|Nosepass|type=Rock|1|Mineral|Mineral||✔}}
+{{Moveentry/3|0309|Electrike|type=Electric|1|Field|Field|||✔}}
+{{Moveentry/3|0310|Manectric|type=Electric|1|Field|Field|||✔}}
 {{Moveentry/3|0316|Gulpin|type=Poison|1|Amorphous|Amorphous||✔|✔}}
 {{Moveentry/3|0317|Swalot|type=Poison|1|Amorphous|Amorphous||✔|✔}}
-{{Moveentry/3|0322|Numel|type=Fire|type2=Ground|1|Field|Field||✔|−}}
-{{Moveentry/3|0323|Camerupt|type=Fire|type2=Ground|1|Field|Field||✔|−}}
+{{Moveentry/3|0322|Numel|type=Fire|type2=Ground|1|Field|Field||✔|✔}}
+{{Moveentry/3|0323|Camerupt|type=Fire|type2=Ground|1|Field|Field||✔|✔}}
 {{Moveentry/3|0324|Torkoal|type=Fire|1|Field|Field||✔}}
 {{Moveentry/3|0331|Cacnea|type=Grass|2|Grass|Human-Like||✔}}
 {{Moveentry/3|0332|Cacturne|type=Grass|type2=Dark|2|Grass|Human-Like||✔}}
@@ -529,7 +535,7 @@ In [[Generation II]], Curse can be learned by every Pokémon capable of learning
 {{Moveentry/3|0446|Munchlax|type=Normal|1|No Eggs Discovered|No Eggs Discovered||✔}}
 {{Moveentry/3|0449|Hippopotas|type=Ground|1|Field|Field||✔|✔}}
 {{Moveentry/3|0450|Hippowdon|type=Ground|1|Field|Field||✔|✔}}
-{{Moveentry/3|0459|Snover|type=Grass|type2=Ice|2|Monster|Grass||✔|–}}
+{{Moveentry/3|0459|Snover|type=Grass|type2=Ice|2|Monster|Grass||✔|−}}
 {{Moveentry/3|0460|Abomasnow|type=Grass|type2=Ice|2|Monster|Grass||✔|✔}}
 {{Moveentry/3|0464|Rhyperior|type=Ground|type2=Rock|2|Monster|Field||✔}}
 {{Moveentry/3|0467|Magmortar|type=Fire|1|Human-Like|Human-Like||✔}}
@@ -542,7 +548,7 @@ In [[Generation II]], Curse can be learned by every Pokémon capable of learning
 {{Moveentry/3|0479|Rotom|type=Electric|type2=Ghost|1|Amorphous|Amorphous|form=All forms||−|✔}}
 {{Moveentry/3|0487|Giratina|type=Ghost|type2=Dragon|1|No Eggs Discovered|No Eggs Discovered|form=All forms||✔}}
 {{Moveentry/3|0491|Darkrai|type=Dark|1|No Eggs Discovered|No Eggs Discovered||✔|✔}}
-{{Moveentry/3|0498|Tepig|type=Fire|1|Field|Field||✔|–}}
+{{Moveentry/3|0498|Tepig|type=Fire|1|Field|Field||✔|−}}
 {{Moveentry/3|0499|Pignite|type=Fire|type2=Fighting|1|Field|Field||✔|−}}
 {{Moveentry/3|0500|Emboar|type=Fire|type2=Fighting|1|Field|Field||✔|✔}}
 {{Moveentry/3|0517|Munna|type=Psychic|1|Field|Field|||✔}}
@@ -776,6 +782,148 @@ In [[Generation II]], Curse can be learned by every Pokémon capable of learning
 {{Moveentry/1|0446|Munchlax|type=Normal|1|No Eggs Discovered|No Eggs Discovered|[[List of local Korean event Pokémon distributions in Generation IV#Munchlax|Shinsegae Munchlax]]}}
 {{Movefoot|Unknown|1}}
 
+===In {{g|Champions}}===
+{{Movehead/Champions|Ghost}}
+{{Moveentry/Champions|0003|Venusaur|type=Grass|type2=Poison|✔}}
+{{Moveentry/Champions|0006|Charizard|type=Fire|type2=Flying|−}}
+{{Moveentry/Champions|0009|Blastoise|type=Water|−}}
+{{Moveentry/Champions|0015|Beedrill|type=Bug|type2=Poison|−}}
+{{Moveentry/Champions|0018|Pidgeot|type=Normal|type2=Flying|−}}
+{{Moveentry/Champions|0024|Arbok|type=Poison|−}}
+{{Moveentry/Champions|0025|Pikachu|type=Electric|−}}
+{{Moveentry/Champions|0026|Raichu|type=Electric|−}}
+{{Moveentry/Champions|0026|formsig=A|Raichu|type=Electric|type2=Psychic|form=Alolan Form|−}}
+{{Moveentry/Champions|0036|Clefable|type=Fairy|−}}
+{{Moveentry/Champions|0038|Ninetales|type=Fire|−}}
+{{Moveentry/Champions|0040|Wigglytuff|type=Normal|type2=Fairy|−}}
+{{Moveentry/Champions|0045|Vileplume|type=Grass|type2=Poison|−}}
+{{Moveentry/Champions|0053|Persian|type=Normal|−}}
+{{Moveentry/Champions|0053|formsig=A|Persian|form=Alolan Form|type=Dark|✔}}
+{{Moveentry/Champions|0059|Arcanine|type=Fire|✔}}
+{{Moveentry/Champions|0065|Alakazam|type=Psychic|−}}
+{{Moveentry/Champions|0068|Machamp|type=Fighting|−}}
+{{Moveentry/Champions|0071|Victreebel|type=Grass|type2=Poison|−}}
+{{Moveentry/Champions|0080|Slowbro|type=Water|type2=Psychic|✔}}
+{{Moveentry/Champions|0080|formsig=G|Slowbro|type=Poison|type2=Psychic|form=Galarian Form|✔}}
+{{Moveentry/Champions|0083|Farfetch'd|type=Normal|type2=Flying|✔}}
+{{Moveentry/Champions|0094|Gengar|type=Ghost|type2=Poison|✔}}
+{{Moveentry/Champions|0115|Kangaskhan|type=Normal|−}}
+{{Moveentry/Champions|0121|Starmie|type=Water|type2=Psychic|−}}
+{{Moveentry/Champions|0122|Mr. Mime|type=Psychic|type2=Fairy|−}}
+{{Moveentry/Champions|0127|Pinsir|type=Bug|−}}
+{{Moveentry/Champions|0128|Tauros|type=Normal|✔}}
+{{Moveentry/Champions|0128|formsig=PC|Tauros|type=Fighting|form=Paldean Form<br>(Combat Breed)|✔}}
+{{Moveentry/Champions|0128|formsig=PB|Tauros|type=Fighting|type2=Fire|form=Paldean Form<br>(Blaze Breed)|✔}}
+{{Moveentry/Champions|0128|formsig=PA|Tauros|type=Fighting|type2=Water|form=Paldean Form<br>(Aqua Breed)|✔}}
+{{Moveentry/Champions|0128|Tauros|type=Normal|✔}}
+{{Moveentry/Champions|0130|Gyarados|type=Water|type2=Flying|−}}
+{{Moveentry/Champions|0134|Vaporeon|type=Water|✔}}
+{{Moveentry/Champions|0135|Jolteon|type=Electric|✔}}
+{{Moveentry/Champions|0136|Flareon|type=Fire|✔}}
+{{Moveentry/Champions|0142|Aerodactyl|type=Rock|type2=Flying|✔}}
+{{Moveentry/Champions|0143|Snorlax|type=Normal|✔}}
+{{Moveentry/Champions|0149|Dragonite|type=Dragon|type2=Flying|−}}
+{{Moveentry/Champions|0154|Meganium|type=Grass|✔}}
+{{Moveentry/Champions|0157|Typhlosion|type=Fire|✔}}
+{{Moveentry/Champions|0157|formsig=H|Typhlosion|type=Fire|type2=Ghost|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0160|Feraligatr|type=Water|✔}}
+{{Moveentry/Champions|0168|Ariados|type=Bug|type2=Poison|−}}
+{{Moveentry/Champions|0181|Ampharos|type=Electric|−}}
+{{Moveentry/Champions|0184|Azumarill|type=Water|type2=Fairy|−}}
+{{Moveentry/Champions|0186|Politoed|type=Water|−}}
+{{Moveentry/Champions|0196|Espeon|type=Psychic|✔}}
+{{Moveentry/Champions|0197|Umbreon|type=Dark|✔}}
+{{Moveentry/Champions|0199|Slowking|type=Water|type2=Psychic|✔}}
+{{Moveentry/Champions|0199|formsig=G|Slowking|type=Poison|type2=Psychic|form=Galarian Form|✔}}
+{{Moveentry/Champions|0205|Forretress|type=Bug|type2=Steel|✔}}
+{{Moveentry/Champions|0208|Steelix|type=Steel|type2=Ground|✔}}
+{{Moveentry/Champions|0211|Qwilfish|type=Water|type2=Poison|✔}}
+{{Moveentry/Champions|0212|Scizor|type=Bug|type2=Steel|✔}}
+{{Moveentry/Champions|0214|Heracross|type=Bug|type2=Fighting|✔}}
+{{Moveentry/Champions|0227|Skarmory|type=Steel|type2=Flying|✔}}
+{{Moveentry/Champions|0229|Houndoom|type=Dark|type2=Fire|−}}
+{{Moveentry/Champions|0248|Tyranitar|type=Rock|type2=Dark|✔}}
+{{Moveentry/Champions|0257|Blaziken|type=Fire|type2=Fighting|✔}}
+{{Moveentry/Champions|0260|Swampert|type=Water|type2=Ground|✔}}
+{{Moveentry/Champions|0306|Aggron|type=Steel|type2=Rock|✔}}
+{{Moveentry/Champions|0310|Manectric|type=Electric|✔}}
+{{Moveentry/Champions|0317|Swalot|type=Poison|✔}}
+{{Moveentry/Champions|0323|Camerupt|type=Fire|type2=Ground|✔}}
+{{Moveentry/Champions|0324|Torkoal|type=Fire|✔}}
+{{Moveentry/Champions|0335|Zangoose|type=Normal|✔}}
+{{Moveentry/Champions|0336|Seviper|type=Poison|✔}}
+{{Moveentry/Champions|0354|Banette|type=Ghost|✔}}
+{{Moveentry/Champions|0358|Chimecho|type=Psychic|✔}}
+{{Moveentry/Champions|0359|Absol|type=Dark|✔}}
+{{Moveentry/Champions|0377|Regirock|type=Rock|✔}}
+{{Moveentry/Champions|0378|Regice|type=Ice|✔}}
+{{Moveentry/Champions|0379|Registeel|type=Steel|✔}}
+{{Moveentry/Champions|0389|Torterra|type=Grass|type2=Ground|✔}}
+{{Moveentry/Champions|0409|Rampardos|type=Rock|✔}}
+{{Moveentry/Champions|0411|Bastiodon|type=Rock|type2=Steel|✔}}
+{{Moveentry/Champions|0442|Spiritomb|type=Ghost|type2=Dark|✔}}
+{{Moveentry/Champions|0450|Hippowdon|type=Ground|✔}}
+{{Moveentry/Champions|0460|Abomasnow|type=Grass|type2=Ice|✔}}
+{{Moveentry/Champions|0461|Weavile|type=Dark|type2=Ice|−}}
+{{Moveentry/Champions|0464|Rhyperior|type=Ground|type2=Rock|✔}}
+{{Moveentry/Champions|0470|Leafeon|type=Grass|✔}}
+{{Moveentry/Champions|0471|Glaceon|type=Ice|✔}}
+{{Moveentry/Champions|0473|Mamoswine|type=Ice|type2=Ground|✔}}
+{{Moveentry/Champions|0472|Gliscor|type=Ground|type2=Flying|−}}
+{{Moveentry/Champions|0474|Porygon-Z|type=Normal|−}}
+{{Moveentry/Champions|0478|Froslass|type=Ice|type2=Ghost|✔}}
+{{Moveentry/Champions|0479|Rotom|type=Electric|type2=Ghost|form=All available forms|−}}
+{{Moveentry/Champions|0500|Emboar|type=Fire|type2=Fighting|✔}}
+{{Moveentry/Champions|0518|Musharna|type=Psychic|✔}}
+{{Moveentry/Champions|0530|Excadrill|type=Ground|type2=Steel|✔}}
+{{Moveentry/Champions|0534|Conkeldurr|type=Fighting|✔}}
+{{Moveentry/Champions|0553|Krookodile|type=Ground|type2=Dark|✔}}
+{{Moveentry/Champions|0560|Scrafty|type=Dark|type2=Fighting|✔}}
+{{Moveentry/Champions|0563|Cofagrigus|type=Ghost|✔}}
+{{Moveentry/Champions|0569|Garbodor|type=Poison|✔}}
+{{Moveentry/Champions|0571|formsig=H|Zoroark|type=Normal|type2=Ghost|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0609|Chandelure|type=Ghost|type2=Fire|✔}}
+{{Moveentry/Champions|0614|Beartic|type=Ice|✔}}
+{{Moveentry/Champions|0618|Stunfisk|type=Ground|type2=Electric|✔}}
+{{Moveentry/Champions|0618|formsig=G|Stunfisk|type=Ground|type2=Steel|form=Galarian Form|✔}}
+{{Moveentry/Champions|0623|Golurk|type=Ground|type2=Ghost|✔}}
+{{Moveentry/Champions|0652|Chesnaught|type=Grass|type2=Fighting|✔}}
+{{Moveentry/Champions|0697|Tyrantrum|type=Rock|type2=Dragon|✔}}
+{{Moveentry/Champions|0700|Sylveon|type=Fairy|✔}}
+{{Moveentry/Champions|0706|Goodra|type=Dragon|✔}}
+{{Moveentry/Champions|0706|formsig=H|Goodra|type=Steel|type2=Dragon|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0709|Trevenant|type=Ghost|type2=Grass|✔}}
+{{Moveentry/Champions|0711|Gourgeist|type=Ghost|type2=Grass|form=All forms|✔}}
+{{Moveentry/Champions|0713|Avalugg|type=Ice|✔}}
+{{Moveentry/Champions|0713|formsig=H|Avalugg|type=Ice|type2=Rock|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0724|Decidueye|type=Grass|type2=Ghost|✔}}
+{{Moveentry/Champions|0724|formsig=H|Decidueye|type=Grass|type2=Fighting|form=Hisuian Form|−}}
+{{Moveentry/Champions|0750|Mudsdale|type=Ground|✔}}
+{{Moveentry/Champions|0766|Passimian|type=Fighting|✔}}
+{{Moveentry/Champions|0778|Mimikyu|type=Ghost|type2=Fairy|✔}}
+{{Moveentry/Champions|0823|Corviknight|type=Flying|type2=Steel|✔}}
+{{Moveentry/Champions|0842|Appletun|type=Grass|type2=Dragon|✔}}
+{{Moveentry/Champions|0855|Polteageist|type=Ghost|form=All forms|✔}}
+{{Moveentry/Champions|0863|Perrserker|type=Steel|✔}}
+{{Moveentry/Champions|0865|Sirfetch'd|type=Fighting|✔}}
+{{Moveentry/Champions|0867|Runerigus|type=Ground|type2=Ghost|✔}}
+{{Moveentry/Champions|0871|Pincurchin|type=Electric|✔}}
+{{Moveentry/Champions|0887|Dragapult|type=Dragon|type2=Ghost|✔}}
+{{Moveentry/Champions|0899|Wyrdeer|type=Normal|type2=Psychic|✔}}
+{{Moveentry/Champions|0900|Kleavor|type=Bug|type2=Rock|−}}
+{{Moveentry/Champions|0904|Overqwil|type=Dark|type2=Poison|✔}}
+{{Moveentry/Champions|0911|Skeledirge|type=Fire|type2=Ghost|✔}}
+{{Moveentry/Champions|0934|Garganacl|type=Rock|✔}}
+{{Moveentry/Champions|0937|Ceruledge|type=Fire|type2=Ghost|✔}}
+{{Moveentry/Champions|0943|Mabosstiff|type=Dark|✔}}
+{{Moveentry/Champions|0968|Orthworm|type=Steel|✔}}
+{{Moveentry/Champions|0977|Dondozo|type=Water|✔}}
+{{Moveentry/Champions|0979|Annihilape|type=Fighting|type2=Ghost|✔}}
+{{Moveentry/Champions|0981|Farigiraf|type=Normal|type2=Psychic|✔}}
+{{Moveentry/Champions|1013|Sinistcha|type=Grass|type2=Ghost|form=All forms|✔}}
+{{Moveentry/Champions|1019|Hydrapple|type=Grass|type2=Dragon|✔}}
+{{Movefoot/Champions|Ghost}}
+
 ==In other games==
 ===[[Pokémon Mystery Dungeon series]]===
 When Curse is used by a Pokémon that is not a {{type|Ghost}}, the user's Attack and Defense is raised by one stage, and their [[Travel Speed]] is lowered by one stage. When used by a Ghost-type, Curse will inflict the {{DL|Status condition (Mystery Dungeon)|Cursed}} status condition on the target at the cost of half of the user's current HP. This status causes the inflicted Pokémon to lose 1/4 of its maximum HP at the end of the next turn and every 10 turns thereafter{{sup/md|RB}}{{sup/md|TDS}}, or at the end of every turn{{sup/md|GtI}}{{sup/md|SMD}}. This lasts for 4-5{{sup/md|RB}}{{sup/md|TDS}} / 2{{sup/md|GtI}}{{sup/md|SMD}} turns.
@@ -793,8 +941,8 @@ Curse is classified as a Ghost-type move starting from [[Pokémon Mystery Dungeo
 ===[[Pokémon Rumble Blast]]===
 When used by a non-Ghost-type Pokémon, Curse is the same as in Generation V. When used by a Ghost-type Pokémon, Curse deals damage and then drains the opponent's health over time.
 
-==={{g|Rumble Rush}}===
-In {{g|Rumble Rush}}, all [[status move]]s including Curse could only be used by opposing Pokémon and could not be obtained on any caught Pokémon. Curse could be seen as a move used by Boss {{p|Haunter}}.
+===[[Pokémon Rumble Rush]]===
+Curse, much like all other [[status move]]s, can only be used by opposing Pokémon and never by any caught Pokémon. Curse can be seen as a move used by Boss {{p|Haunter}}.
 
 {{RumbleRushOtherAttack|move=Curse|type=Ghost
 |charge=1.1
@@ -802,8 +950,10 @@ In {{g|Rumble Rush}}, all [[status move]]s including Curse could only be used by
 |target=Enemy
 |effect=Puts a curse on the foe}}
 
-==={{g|UNITE}}===
-In Pokémon UNITE, Curse is {{p|Trevenant}}'s first move. It is obtained by evolving at level 5 and upgrading {{m|Will-O-Wisp}} into it instead of {{m|Wood Hammer}}. The user creates a cursed zone in exchange for 4% max HP per second for 6 seconds, dealing damage over time to enemies in the area of effect every .5s for 6s and decreasing their movement speed. The lower the user's HP is, the greater the decrease in movement speed. While using this move, the user builds up curse power every time it deals or receives damage. Releasing this built-up power will deal additional damage to enemies in the area of effect. If the curse power is at maximum when it's released, the cooldowns of Branch Poke, Horn Leech, and Pain Split are reset. At level 11, the move's radius increases.
+===[[Pokémon UNITE]]===
+{{MoveUNITE/Header|move=Curse|type=Ghost}}
+{{MoveUNITE|move=Curse|pokemon=Trevenant|level=5|cooldown=6|description=Has the user create a cursed zone in exchange for some of its HP, dealing damage over time to opposing Pokémon in the area of effect and decreasing their movement speed. The lower the user’s remaining HP is, the greater the decrease in movement speed. While using this move, the user builds up curse power every time it deals or receives damage. Releasing this built-up power will deal additional damage to opposing Pokémon in the area of effect. If the curse power is at maximum when it’s released, the cooldowns of Branch Poke, Horn Leech, and Pain Split are reset.|upgradelevel=11|upgrade=Increases this move's area of effect.}}
+{{MoveUNITE/Footer}}
 
 ===Description===
 {{movedesc|Ghost}}
@@ -814,6 +964,14 @@ In Pokémon UNITE, Curse is {{p|Trevenant}}'s first move. It is obtained by evol
 {{movedescentry|{{gameabbrevmd|SMD}}|It boosts your Attack and Defense, but it lowers your Travel Speed. If this is used by a Ghost-type Pokémon, it makes the enemy cursed but halves your HP.}}
 |}
 |}{{left clear}}
+
+==In animation==
+===Pokémon animated series===
+{{moveanime|type=ghost|exp=yes|gen=The user cuts its own health in order to lay a curse on the opponent.|image1=Indi Rubina Cofagrigus Runerigus Curse.png|image1p=Runerigus and Cofagrigus|image2=Indi Rubina Cofagrigus Runerigus Curse effect.png|image2p=Effect}}
+{{movep|type=ghost|ms=0563|pkmn=Cofagrigus|method=A purple nail of energy appears over Cofagrigus's body and is hammered in. Then, the same thing happens to the opponent, causing them to be surrounded by a purple aura and damaging them over time. The damage increases as the Curse goes on, and the effect can be removed by switching out the affected Pokémon.}}
+{{movemid|type=ghost|user=Indi|user1=Indi's five Cofagrigus|startcode=HZ133|startname=The Final Battle Is Near|notes=Debut}}
+{{movep|type=ghost|ms=0867|pkmn=Runerigus|method=A purple nail of energy appears over Runerigus's body and is hammered in. Then, the same thing happens to the opponent, causing them to be surrounded by a purple aura and damaging them over time. The damage increases as the Curse goes on, and the effect can be removed by switching out the affected Pokémon.}}
+{{movebtm|type=ghost|user=Rubina|user1=Rubina's four Runerigus|startcode=HZ133|startname=The Final Battle Is Near|notes=Debut}}
 
 ==In the manga==
 ===Pokémon Adventures===
@@ -830,7 +988,6 @@ In Pokémon UNITE, Curse is {{p|Trevenant}}'s first move. It is obtained by evol
 |genIII=Curse III Ghost
 |genIV=Curse IV Ghost
 }}
-
 {{Movegen
 |type=Ghost
 |genV=Curse V Ghost
@@ -842,6 +999,7 @@ In Pokémon UNITE, Curse is {{p|Trevenant}}'s first move. It is obtained by evol
 |type=Ghost
 |ZA=Curse ZA Ghost
 }}
+
 ====Non-Ghost-type Pokémon====
 {{Movegen
 |type=???
@@ -849,7 +1007,6 @@ In Pokémon UNITE, Curse is {{p|Trevenant}}'s first move. It is obtained by evol
 |genIII=Curse III other
 |genIV=Curse IV other
 }}
-
 {{Movegen
 |type=Ghost
 |genV=Curse V other
@@ -857,7 +1014,6 @@ In Pokémon UNITE, Curse is {{p|Trevenant}}'s first move. It is obtained by evol
 |genVII=Curse VII other
 |genVIII=Curse VIII other
 }}
-
 {{Movegen
 |type=Ghost
 |ZA=Curse ZA other
@@ -872,6 +1028,7 @@ In Pokémon UNITE, Curse is {{p|Trevenant}}'s first move. It is obtained by evol
 |XD=Curse XD Ghost
 |PBR=Curse PBR Ghost
 }}
+
 ====Non-Ghost-type Pokémon====
 {{Movegen
 |type=???
@@ -880,6 +1037,7 @@ In Pokémon UNITE, Curse is {{p|Trevenant}}'s first move. It is obtained by evol
 |XD=Curse XD other
 |PBR=Curse PBR other
 }}
+
 ===Spin-off series games===
 ====Ghost-type Pokémon====
 {{Movegen
@@ -910,7 +1068,7 @@ In Pokémon UNITE, Curse is {{p|Trevenant}}'s first move. It is obtained by evol
 ** Curse's differing effects are a play on its Japanese name, のろい ''Noroi'', which can mean either "curse" (呪い) or "dull/slow" (鈍い), depending on the kanji used. This is why it bestows an actual curse when used by Ghost-type Pokémon but lowers Speed when used by non-Ghost-type Pokémon.
 * In [[Generation II]], three Pokémon could legitimately use both effects of the move by using {{m|Conversion}} or {{m|Conversion 2}} to alter its own type to and from the {{t|Ghost}} type: {{p|Porygon}}, {{p|Porygon2}}, and {{p|Smeargle}}. Technically speaking, any Pokémon that can change its type in battle (e.g. via {{a|Color Change}}, {{m|Reflect Type}} or {{m|Trick-or-Treat}}) can use of both of Curse's effects. Similarly, if a Ghost-type Pokémon uses Curse while under the effect of {{m|Soak}} or {{m|Magic Powder}}, the non-Ghost version will be used. In addition, any user of the move in [[Generation IX]] can use both effects due to [[Terastal phenomenon|Terastallization]].
 * Curse is one of the four moves from [[Generation II]] to have its {{DL|List of modified moves|Type changes|type changed}} in a later [[generation]], the others being {{m|Charm}}, {{m|Moonlight}}, and {{m|Sweet Kiss}}. Of these four, it is the only move of the four to not change in [[Generation VI]] making it the only move not to change into a {{type|Fairy}} move.
-** Of the eight moves that have changed their type (adding {{m|Gust}}, {{m|Sand Attack}}, {{m|Karate Chop}} and {{m|Bite}}), Curse is the only one that wasn't originally a {{type|Normal}} move.
+* Prior to [[Pokémon Champions]], Curse was the only move to have its type changed that was not originally {{type|Normal}}. Starting in Champions, {{m|Snap Trap}} shares this trait.
 * This move was {{TCG ID|Fossil|Gengar|5}}'s {{TCG|Pokémon Power}} in the {{TCG|Fossil}} set of the [[Pokémon Trading Card Game]], before it was introduced in the Generation II games.
 * In [[Generation II]], [[TM03]], which contains Curse, is given away only at night by a man telling the following story:
 ::''"Let me recount a terrifying tale... Once upon a time, there was a little boy who was given a new Bicycle... He wanted to try it right away... He was having so much fun that he didn't notice the sun had set... While riding home in the pitch-black night, the bike suddenly slowed! The pedals became heavy! When he stopped pedaling, the bike began slipping backwards! It was as if the bike were cursed and trying to drag him into oblivion! ... ... Shrieeeek! The boy had been riding uphill on Cycling Road! ... Ba-dum ba-dum! For listening so patiently, you may take this—TM03! TM03 is Curse. It's a terrifying move that slowly whittles down the victim's HP."''
@@ -928,11 +1086,15 @@ In Pokémon UNITE, Curse is {{p|Trevenant}}'s first move. It is obtained by evol
 |it=Maledizione
 |ko=저주 ''Jeoju''
 |nl=Vloek
+|pl=Klątwa
 |pt_br=Maldição
 |sr=Kletva
 |es=Maldición
 |vi=Nguyền Rủa
 }}
+
+==References==
+{{reflist}}
 {{Generation II TMs}}
 {{Generation IX TMs}}
 {{Project Moves and Abilities notice}}

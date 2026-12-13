@@ -1,4 +1,3 @@
-{{redirect|Encore|the bad status condition in the Mystery Dungeon series|Status condition (Mystery Dungeon)#Volatile status conditions|Status condition (Mystery Dungeon)}}
 {{MoveInfobox
 |n=227
 |name=Encore
@@ -78,7 +77,7 @@ Encore lasts for 3 to 7 turns. Its description in {{2v2|Diamond|Pearl}} uses the
 If a Pokémon is forced to use {{m|Acupressure}} on a turn it chose another move, it will randomly target either itself or an ally when executed.
 
 ===Generations V and VI===
-Encore now lasts exactly 3 turns. It can now be reflected by {{m|Magic Coat}}, but will then fail.
+Encore now lasts exactly 3 turns. It can now be reflected by {{m|Magic Coat}} and {{a|Magic Bounce}}, but will then fail.
 
 A Pokémon affected by Encore can now select the target of its moves.
 
@@ -86,7 +85,7 @@ If a Pokémon is forced to use {{m|Focus Punch}} on a turn it chose another move
 
 Encore can be used as a part of a [[Contest combination|Contest Spectacular combination]], causing certain moves ({{m|Counter}}, {{m|Destiny Bond}}, {{m|Grudge}}, {{m|King's Shield}}, {{m|Metal Burst}}, {{m|Mirror Coat}} and {{m|Spite}}) to give an extra three appeal points if any of them is used in the next turn.
 
-===Generation VII onwards===
+===Generations VII and VIII===
 Encore once again fails if the target's last move was a {{cat|Moves that call other moves|move that calls other moves}}, and additionally fails if it was {{m|Dynamax Cannon}} or a [[Z-Move]]. A Pokémon affected by Encore can use a Z-Move even if it is locked into another move (including on the same turn it became affected by Encore).
 
 If a Pokémon is forced to use a move at an increased [[priority]] due to selecting a priority move before being affected by an even faster Encore, Pokémon affected by {{m|Psychic Terrain}}, {{a|Queenly Majesty}}, {{a|Dazzling}}, or {{a|Armor Tail}} will block that move, even if the move that ends up being used does not normally have priority. Dark-type Pokémon will also block the move if the reason for the increased priority was {{a|Prankster}}, no matter if the replacement move is a status move or not.
@@ -94,6 +93,9 @@ If a Pokémon is forced to use a move at an increased [[priority]] due to select
 If powered up by a [[Normalium Z]] into Z-Encore, the user's {{stat|Speed}} stat is raised by one stage.
 
 Encore fails if it targets a [[Dynamax]] Pokémon. Dynamax Pokémon that are affected by Encore (due to being inflicted with it before Dynamaxing) can use moves regardless of Encore. If a Pokémon's Dynamax recently ended, and Encore is then used against it before it can make another move, it will be forced to use the base move that powered up into its most recent Max Move.
+===Generation IX===
+====Pokémon Champions====
+If a Pokémon is forced to use a move with different priority than the one it has selected, the move will now use its own priority rather than of the selected move.
 
 ==Description==
 {{movedesc|Normal}}
@@ -106,6 +108,7 @@ Encore fails if it targets a [[Dynamax]] Pokémon. Dynamax Pokémon that are aff
 {{movedescentry|{{gameabbrev4|PtHGSS}}|The user compels the foe to keep using only the move it last used for three to seven turns.}}
 {{movedescentry|{{gameabbrev5|BWB2W2}}<br>{{gameabbrev6|XYORAS}}|The user compels the target to keep using only the move it last used for three turns.}}
 {{movedescentry|{{gameabbrev7|SMUSUMPE}}<br>{{gameabbrev8|SwShBDSPLA}}<br>{{gameabbrev9|SV}}|The user compels the target to keep using the move it encored for three turns.}}
+{{movedescentry|{{gameabbrevss|CHP}}|Gives the target the Encore status.}}
 |}
 |}{{left clear}}
 
@@ -440,6 +443,68 @@ Encore fails if it targets a [[Dynamax]] Pokémon. Dynamax Pokémon that are aff
 {{Moveentry/1|0055|Golduck|type=Water|2|Water 1|Field|{{DL|List of local event Pokémon distributions in Pokémon Sun, Moon, Ultra Sun, and Ultra Moon|Ryota Otsubo's Golduck}}}}
 {{Movefoot|Normal|1}}
 
+===In {{g|Champions}}===
+{{Movehead/Champions|Normal}}
+{{Moveentry/Champions|0025|Pikachu|type=Electric|✔}}
+{{Moveentry/Champions|0026|Raichu|type=Electric|✔}}
+{{Moveentry/Champions|0026|formsig=A|Raichu|type=Electric|type2=Psychic|form=Alolan Form|✔}}
+{{Moveentry/Champions|0036|Clefable|type=Fairy|✔}}
+{{Moveentry/Champions|0038|Ninetales|type=Fire|✔}}
+{{Moveentry/Champions|0038|formsig=A|Ninetales|type=Ice|type2=Fairy|form=Alolan Form|✔}}
+{{Moveentry/Champions|0040|Wigglytuff|type=Normal|type2=Fairy|✔}}
+{{Moveentry/Champions|0065|Alakazam|type=Psychic|✔}}
+{{Moveentry/Champions|0068|Machamp|type=Fighting|✔}}
+{{Moveentry/Champions|0071|Victreebel|type=Grass|type2=Poison|✔}}
+{{Moveentry/Champions|0094|Gengar|type=Ghost|type2=Poison|−}}
+{{Moveentry/Champions|0122|Mr. Mime|type=Psychic|type2=Fairy|✔}}
+{{Moveentry/Champions|0143|Snorlax|type=Normal|✔}}
+{{Moveentry/Champions|0149|Dragonite|type=Dragon|type2=Flying|−}}
+{{Moveentry/Champions|0154|Meganium|type=Grass|✔}}
+{{Moveentry/Champions|0184|Azumarill|type=Water|type2=Fairy|✔}}
+{{Moveentry/Champions|0186|Politoed|type=Water|✔}}
+{{Moveentry/Champions|0282|Gardevoir|type=Psychic|type2=Fairy|✔}}
+{{Moveentry/Champions|0302|Sableye|type=Dark|type2=Ghost|✔}}
+{{Moveentry/Champions|0317|Swalot|type=Poison|✔}}
+{{Moveentry/Champions|0326|Grumpig|type=Psychic|✔}}
+{{Moveentry/Champions|0354|Banette|type=Ghost|✔}}
+{{Moveentry/Champions|0358|Chimecho|type=Psychic|✔}}
+{{Moveentry/Champions|0392|Infernape|type=Fire|type2=Fighting|✔}}
+{{Moveentry/Champions|0428|Lopunny|type=Normal|✔}}
+{{Moveentry/Champions|0454|Toxicroak|type=Poison|type2=Fighting|✔}}
+{{Moveentry/Champions|0475|Gallade|type=Psychic|type2=Fighting|✔}}
+{{Moveentry/Champions|0503|Samurott|type=Water|✔}}
+{{Moveentry/Champions|0503|formsig=H|Samurott|type=Water|type2=Dark|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0510|Liepard|type=Dark|✔}}
+{{Moveentry/Champions|0531|Audino|type=Normal|✔}}
+{{Moveentry/Champions|0547|Whimsicott|type=Grass|type2=Fairy|✔}}
+{{Moveentry/Champions|0560|Scrafty|type=Dark|type2=Fighting|✔}}
+{{Moveentry/Champions|0571|Zoroark|type=Dark|✔}}
+{{Moveentry/Champions|0579|Reuniclus|type=Psychic|✔}}
+{{Moveentry/Champions|0587|Emolga|type=Electric|type2=Flying|✔}}
+{{Moveentry/Champions|0614|Beartic|type=Ice|✔}}
+{{Moveentry/Champions|0655|Delphox|type=Fire|type2=Psychic|✔}}
+{{Moveentry/Champions|0683|Aromatisse|type=Fairy|✔}}
+{{Moveentry/Champions|0699|Aurorus|type=Rock|type2=Ice|✔}}
+{{Moveentry/Champions|0701|Hawlucha|type=Fighting|type2=Flying|✔}}
+{{Moveentry/Champions|0730|Primarina|type=Water|type2=Fairy|✔}}
+{{Moveentry/Champions|0733|Toucannon|type=Normal|type2=Flying|✔}}
+{{Moveentry/Champions|0758|Salazzle|type=Poison|type2=Fire|✔}}
+{{Moveentry/Champions|0765|Oranguru|type=Normal|type2=Psychic|✔}}
+{{Moveentry/Champions|0849|Toxtricity|form=All forms|type=Electric|type2=Poison|✔}}
+{{Moveentry/Champions|0866|Mr. Rime|type=Ice|type2=Psychic|✔}}
+{{Moveentry/Champions|0869|Alcremie|type=Fairy|form=All forms|✔}}
+{{Moveentry/Champions|0876|Indeedee|form=Male|type=Psychic|type2=Normal|✔}}
+{{Moveentry/Champions|0911|Skeledirge|type=Fire|type2=Ghost|✔}}
+{{Moveentry/Champions|0914|Quaquaval|type=Water|type2=Fighting|✔}}
+{{Moveentry/Champions|0923|Pawmot|type=Electric|type2=Fighting|✔}}
+{{Moveentry/Champions|0925|Maushold|type=Normal|form=All forms|✔}}
+{{Moveentry/Champions|0930|Arboliva|type=Grass|type2=Normal|✔}}
+{{Moveentry/Champions|0945|Grafaiai|type=Poison|type2=Normal|✔}}
+{{Moveentry/Champions|0959|Tinkaton|type=Fairy|type2=Steel|✔}}
+{{Moveentry/Champions|0964|Palafin|type=Water|✔}}
+{{Moveentry/Champions|0979|Annihilape|type=Fighting|type2=Ghost|✔}}
+{{Movefoot/Champions|Normal}}
+
 ==In other games==
 ===[[Pokémon Mystery Dungeon series]]===
 Encore inflicts the {{DL|Status condition (Mystery Dungeon)|Encore}} status condition on the enemy. The afflicted Pokémon will only be able to use the move it had most recently used. This status lasts for 6-11{{sup/md|RB}}{{sup/md|TDS}} / 11{{sup/md|GtI}}{{sup/md|SMD}} turns. From [[Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|Explorers of Time,  Darkness]] and [[Pokémon Mystery Dungeon: Explorers of Sky|Sky]], the move can be reflected by {{m|Magic Coat}}.
@@ -464,13 +529,15 @@ Encore inflicts the {{DL|Status condition (Mystery Dungeon)|Encore}} status cond
 
 ==In animation==
 ===Pokémon animated series===
-{{moveanime|type=normal|exp=yes|gen= The user compels the target to keep using only the move it last used.|image1=Ursula Plusle Minun Encore effect.png|image1p=Effect|image2=Master Mayonnaise Mega Hawlucha Encore.png|image2p=Mega Hawlucha|image3=Ursula Plusle Minun Encore.png|image3p=Plusle and Minun|image4=Master Mayonnaise Mega Hawlucha Encore effect.png|image4p=Effect}}
+{{moveanime|type=normal|exp=yes|gen= The user compels the target to keep using only the move it last used.|image1=Ursula Plusle Minun Encore effect.png|image1p=Plusle and Minun; effect|image2=Master Mayonnaise Mega Hawlucha Encore.png|image2p=Mega Hawlucha|image3=Ursula Plusle Minun Encore.png|image3p=Plusle and Minun|image4=Master Mayonnaise Mega Hawlucha Encore effect.png|image4p=Mega Hawlucha; effect}}
 {{movep|type=normal|ms=0311|pkmn=Plusle|method=Plusle's hands become surrounded by sparkles, and it brings them together. Then, the sparkles turn into an orb of white energy, and Plusle fires the orb at the opponent. When the orb hits, it expands and briefly surrounds the opponent, causing its body to sparkle. As long as the opponent is sparkling, it can use only the move it last used.}}
 {{movemid|type=normal|user=Ursula|user1=Ursula's Plusle|startcode=DP162|startname=Playing the Performance Encore!|notes=Debut}}
 {{movep|type=normal|ms=0312|pkmn=Minun|method=Minun's hands become surrounded by sparkles, and it brings them together. Then, the sparkles turn into an orb of white energy, and Minun fires the orb at the opponent. When the orb hits, it expands and briefly surrounds the opponent, causing its body to sparkle. As long as the opponent is sparkling, it can use only the move it last used.}}
 {{movemid|type=normal|user=Ursula|user1=Ursula's Minun|startcode=DP162|startname=Playing the Performance Encore!|notes=Debut}}
-{{movep|type=normal|ms=0701M|pkmn=Hawlucha|method=Mega Hawlucha claps its hands. Then, its body becomes outlined in white energy, and it waves beckoningly at the opponent. Several spotlights then shine down on the opponent, causing it to keep using only the move it last used.}}
-{{movebtm|type=normal|user=Master Mayonnaise|user1=Master Mayonnaise's Hawlucha|startcode=HZ131|startname=HZ131}}
+{{movep|type=normal|ms=0701M|pkmn=Hawlucha|method=Mega Hawlucha claps its hands. Then, its body becomes outlined in white energy, and it waves beckoningly at the opponent. Several spotlights then shine down on the opponent, causing it to keep using only the move it last used for a while.}}
+{{movemid|type=normal|user=Master Mayonnaise|user1=Master Mayonnaise's Hawlucha|startcode=HZ131|startname=A Surprise Reunion}}
+{{movep|type=normal|ms=0172|pkmn=Pichu|method=Pichu looks at the opponent in a cute way. Several spotlights then shine down on the opponent, causing it to keep using only the move it last used for a while.}}
+{{movebtm|type=normal|user=Fake Rising Volt Tacklers|user1=Baby's Pichu|startcode=HZ138|startname=HZ138}}
 
 ==In the manga==
 ===Pokémon Adventures===
@@ -503,6 +570,7 @@ Encore inflicts the {{DL|Status condition (Mystery Dungeon)|Encore}} status cond
 |XD=Encore XD
 |PBR=Encore PBR
 }}
+
 ===Spin-off series games===
 {{Movegen
 |type=Normal
@@ -528,7 +596,7 @@ Encore inflicts the {{DL|Status condition (Mystery Dungeon)|Encore}} status cond
 |it=Ripeti
 |ko=앙코르 {{tt|''Angkoleu''|Encore}}<sup>{{gen|IX}}+</sup><br>앵콜 {{tt|''Aengkol''|Encore}}<sup>{{gen|II}}, {{gen|IV}}–{{gen|VIII}}</sup>
 |pl=Bis
-|pt_br=Bis (TCG, manga)<br>Repetição (anime)
+|pt_br=Bis ([[HZ131]]–present, TCG, manga)<br>Repetição ([[DP161]])
 |pt_eu=Encore
 |sr=Bis
 |es=Otra Vez

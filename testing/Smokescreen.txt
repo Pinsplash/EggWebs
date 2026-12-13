@@ -150,8 +150,8 @@ From [[Pokémon Super Mystery Dungeon]] onward, Smokescreen instead decreases th
 {{MDMoveRow|game=SMD|pp=20|ppmax=40|acc=70%|accmax=98%|range=Front|target=Enemy|cuts=Yes}}
 {{MDMovefoot|type=normal|RB=yes|TDS=yes|BSL=yes|SMD=yes|RTDX=yes}}
 
-==={{g|Rumble Rush}}===
-In {{g|Rumble Rush}}, all [[status move]]s including Smokescreen could only be used by opposing Pokémon and could not be obtained on any caught Pokémon. Smokescreen could be seen as a move used by Boss {{p|Charmeleon}}.
+===[[Pokémon Rumble Rush]]===
+Smokescreen, much like all other [[status move]]s, can only be used by opposing Pokémon and never by any caught Pokémon. Smokescreen can be seen as a move used by Boss {{p|Charmeleon}}.
 
 {{RumbleRushOtherAttack|move=Smokescreen|type=Normal
 |charge=0.98
@@ -159,10 +159,10 @@ In {{g|Rumble Rush}}, all [[status move]]s including Smokescreen could only be u
 |target=Enemy
 |effect=None}}
 
-==={{g|UNITE}}===
+===[[Pokémon UNITE]]===
 {{MoveUNITE/Header|move=Smokescreen|type=Normal}}
 {{MoveUNITE|move=Smokescreen|pokemon=Greninja|level=5|cooldown=12|description=Creates a smokescreen and has the user roll away from its current location. Immediately afterward, the user enters stealth and has its movement speed increased for a short time. This also makes its next basic attack a boosted attack.|upgradelevel=13|upgrade=Increased Attack for a short time when the user exits stealth.}}
-|}</div></div>
+{{MoveUNITE/Footer}}
 
 ===[[Super Smash Bros. for Nintendo 3DS/Wii U|Super Smash Bros. For Wii U]]===
 [[File:Smokscreen Smash Tour.png|thumb|right|200px|Smokescreen in Smash Tour]]
@@ -290,6 +290,7 @@ In Smash Tour, occasionally a wild Koffing can appear. When it does, it will use
 |type=normal
 |PBR=SmokeScreen PBR
 }}
+
 ===Spin-off series games===
 {{Movegen
 |type=normal
@@ -314,8 +315,8 @@ In Smash Tour, occasionally a wild Koffing can appear. When it does, it will use
 |ko=연막 ''{{tt|Yeonmak|Smokescreen}}''
 |no=Røykteppe
 |pl=Ściana Dymu{{tt|*|<!--EP248,-->Galactic Battles onwards}}<br>Zasłona Dymna{{tt|*|<!--EP040, EP090, EP130, EP152, EP172-EP180, EP192-EP205, EP212-EP245, EP261-EP268, AG003, -->Battle Dimesnion}}<!--<br>Smog{{tt|*|EP117, EP153-EP165, EP182-EP188, EP207, EP224, EP257, EP273-EP274, AG006-AG010}}<br>Atak Dymem{{tt|*|EP086, EP097, EP124, EP148}}<br>Dymny Atak{{tt|*|EP086, EP102}}<br>Dymy{{tt|*|EP090}}<br>Gęsty Dym{{tt|*|EP088}}<br>Dymiąca Zasłona{{tt|*|EP061}}<br>Gryzący Dym{{tt|*|EP056}}<br>Gryząca Mgła{{tt|*|EP053}}<br>Ekran Smogu{{tt|*|EP006}}-->
-|pt_br=Cortina de Fumaça (games, animated series, TCG, manga, The Official Pokémon Handbook)<br>Tela de Fumaça (The Official Pokémon Handbook)
-|pt_eu=Cortina de Fumo
+|pt_br=Cortina de Fumaça<!-- (games, [[EP040]]–[[EP165]], [[EP175]]–[[EP180]], [[EP188]]–present, TCG, manga, The Official Pokémon Handbook)<br>Other names: Fumaça Negra ([[EP182]]), Nuvem de Fumaça ([[EP172]]), Tela de Fumaça ([[EP006]], The Official Pokémon Handbook)-->
+|pt_eu=Cortina de Fumo<!-- ([[EP040]], [[EP056]], [[DP144]]–present)<br>Ecrã de Fumo ([[EP006]], [[EP053]]–[[EP061]], [[EP268]]–[[AG010]]<br>Nevoeiro ([[EP097]]–[[EP102]], [[EP124]]–[[EP130]], [[EP182]], [[EP219]], [[EP230]]–[[EP261]]))<br>Ecrã Fumo ([[EP224]])<br>Ecrã de Nevoeiro ([[EP117]], [[EP145]]–[[EP180]], [[EP188]]–[[EP205]])-->
 |sr=Dimna zavesa
 |es_la=Pantalla de Humo<!-- (games, [[EP006]]–present)<br>Pantalla Humo ([[Pokémon: The Arceus Chronicles|Arceus Chronicles]])<br>Cortina de Humo{{tt|*|Replaces ''Pantalla de Humo'' in some episodes}} ([[EP040]], [[EP053]], [[EP182]]–[[EP243]])<br>Humo Negro ([[EP033]])-->
 |es_eu=Pantalla de Humo<sup>{{gen|VI}}+</sup><br>Pantallahumo<sup>{{gen|I}}–{{gen|V}}</sup>

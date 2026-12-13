@@ -14,9 +14,9 @@ const g_Tests =
 				"Gastly\nLevel 29", "Mismagius\nLevel 37\nLearned as Misdreavus"],
 			["Smeargle"]],
 		//tests understanding breeding with ditto
-		["Hitmontop", GAME_EMERALD, ["Hi Jump Kick", "Mach Punch"], ["Hitmonchan\nLevel 20", "Hitmonlee\nEgg move\nLearned as Tyrogue", "Hitmonlee\nLevel 26", "Hitmontop\nEgg move\nLearned as Tyrogue"], []],
+		["Hitmontop", GAME_EMERALD, ["High Jump Kick", "Mach Punch"], ["Hitmonchan\nLevel 20", "Hitmonlee\nEgg move\nLearned as Tyrogue", "Hitmonlee\nLevel 26", "Hitmontop\nEgg move\nLearned as Tyrogue"], []],
 		//tests that egg group redundancy check correctly identifies when not to apply
-		["Weezing", GAME_EMERALD, ["Pain Split", "Will O Wisp"], ["Misdreavus\nLevel 37", "Duskull\nEgg move", "Duskull\nLevel 38", "Weezing\nEgg move\nLearned as Koffing"], []],
+		["Weezing", GAME_EMERALD, ["Pain Split", "Will-O-Wisp"], ["Misdreavus\nLevel 37", "Duskull\nEgg move", "Duskull\nLevel 38", "Weezing\nEgg move\nLearned as Koffing"], []],
 		//tests understanding evolution to help with breeding (important part is "learned as Togepi")
 		["Chatot", GAME_HEARTGOLD_SOULSILVER, ["Nasty Plot", "Encore"], ["Plusle\nLevel 51", "Togetic\nEgg move\nLearned as Togepi", "Togetic\nLevel 19", "Chatot\nEgg move"], []],
 		//tests multiple moves coming from the same ancestor

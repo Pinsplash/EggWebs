@@ -185,42 +185,67 @@ Lunge inflicts damage and lowers the target's {{stat|Attack}} stat by one stage.
 {{Moveentry/1|0851|Centiskorch|type=Fire|type2=Bug|1|Bug|Bug|{{DL|Watchtower Lair|★Sgr6859}} [[Gigantamax]] Centiskorch|note=Lv.35|STAB='''}}
 {{Movefoot|Bug|1}}
 
+===In {{g|Champions}}===
+{{Movehead/Champions|Bug}}
+{{Moveentry/Champions|0015|Beedrill|type=Bug|type2=Poison|✔|STAB='''}}
+{{Moveentry/Champions|0071|Victreebel|type=Grass|type2=Poison|✔}}
+{{Moveentry/Champions|0127|Pinsir|type=Bug|✔|STAB='''}}
+{{Moveentry/Champions|0168|Ariados|type=Bug|type2=Poison|✔|STAB='''}}
+{{Moveentry/Champions|0205|Forretress|type=Bug|type2=Steel|✔|STAB='''}}
+{{Moveentry/Champions|0212|Scizor|type=Bug|type2=Steel|✔|STAB='''}}
+{{Moveentry/Champions|0214|Heracross|type=Bug|type2=Fighting|✔|STAB='''}}
+{{Moveentry/Champions|0326|Grumpig|type=Psychic|✔}}
+{{Moveentry/Champions|0472|Gliscor|type=Ground|type2=Flying|✔}}
+{{Moveentry/Champions|0485|Heatran|type=Fire|type2=Steel|✔}}
+{{Moveentry/Champions|0604|Eelektross|type=Electric|✔}}
+{{Moveentry/Champions|0637|Volcarona|type=Bug|type2=Fire|✔|STAB='''}}
+{{Moveentry/Champions|0687|Malamar|type=Dark|type2=Psychic|✔}}
+{{Moveentry/Champions|0701|Hawlucha|type=Fighting|type2=Flying|✔}}
+{{Moveentry/Champions|0748|Toxapex|type=Poison|type2=Water|✔}}
+{{Moveentry/Champions|0752|Araquanid|type=Water|type2=Bug|✔|STAB='''}}
+{{Moveentry/Champions|0870|Falinks|type=Fighting|✔}}
+{{Moveentry/Champions|0899|Wyrdeer|type=Normal|type2=Psychic|✔}}
+{{Moveentry/Champions|0900|Kleavor|type=Bug|type2=Rock|✔|STAB='''}}
+{{Moveentry/Champions|0931|Squawkabilly|form=All forms|type=Normal|type2=Flying|✔}}
+{{Moveentry/Champions|0943|Mabosstiff|type=Dark|−}}
+{{Moveentry/Champions|0973|Flamigo|type=Flying|type2=Fighting|✔}}
+{{Moveentry/Champions|0978|Tatsugiri|type=Dragon|type2=Water|form=All forms|✔}}
+{{Movefoot/Champions|Bug}}
+
 ==In other games==
-==={{g|GO}}===
-Lunge is a Charged Attack in {{g|GO}} that has been available since September 14, 2020.
+===[[Pokémon GO]]===
+Lunge is a Charged Attack that has been available since September 14, 2020.
 {{GoChargedAttack
 |id=306
 |move=Lunge
 |type=Bug
 |pow=55
 |energy=33
-|duration=2.9
-|damage_window=2.4 - 2.7
-|pow_trainer=60
+|duration=3
+|damage_window=2.5 - 2.8
+|pow_trainer=70
 |energy_trainer=45
-|effect=[[File:GO drop arrow.png|16px]] 1 Opponent Attack
+|effect=↓1 Opponent Attack
 |effect_chance=100
-|users={{MSP/GO|0168|Ariados}}{{MSP/GO|0284|Masquerain}}{{MSP/GO|0596|Galvantula}}{{MSP/GO|0794|Buzzwole}}{{MSP/GO|0795|Pheromosa}}{{MSP/GO|0851|Centiskorch}}
-{{MSP/GO|0918|Spidops}}
+|users={{MSP/GO|0168|Ariados}}{{MSP/GO|0284|Masquerain}}{{MSP/GO|0313|Volbeat}}{{MSP/GO|0596|Galvantula}}{{MSP/GO|0603|Eelektrik}}{{MSP/GO|0604|Eelektross}}{{MSP/GO|0794|Buzzwole}}{{MSP/GO|0795|Pheromosa}}{{MSP/GO|0851|Centiskorch}}{{MSP/GO|0917|Tarountula}}{{MSP/GO|0918|Spidops}}{{MSP/GO|0953|Rellor}}{{MSP/GO|0954|Rabsca}}
 |snapshot_users={{MSP/GO|0235|Smeargle}}
 }}
 
-==={{g|Rumble Rush}}===
-{{RumbleRushPhysicalAttack|move=Lunge|type=Bug
-|stars=4
-|pow=91.49512
-|charge=1.32
-|range=Dash
-|hits=1
-|projectiles=1
-|crit=1.5
-|effect=Lowers the foe's Attack}}
+====Updates====
+;Gyms & Raids
+* '''October 10, 2024'''<ref name="battle-systems-update">[https://pokemongo.com/news/battle-systems-update Pokémon GO Raid and Battle Systems Update]</ref>
+** '''Duration''': 2.9 → 3 seconds
+** '''Damage window''': 2.4 - 2.7 → 2.5 - 2.8 seconds
+
+;Trainer Battles
+* '''September 8, 2026'''<ref name="go-battle-league-twilight-trails">[https://pokemongo.com/news/go-battle-league-twilight-trails GO Battle League: Twilight Trails Update]</ref>
+** '''Power''': 60 → 70
 
 ===[[Pokémon Masters EX]]===
 {| class="roundy" style="margin:auto; background:#{{bug color}}; border:3px solid #{{bug color dark}}; text-align:center; width:80%"
 |- style="background: #{{bug color light}}"
 ! style="{{roundytl|5px}}" | Name
-! {{color2|000|Damage category|Category}}
+! {{color2|000|Move category|Category}}
 ! Move gauge cost
 ! MP<br>(uses)
 ! Base {{color2|000|power}}
@@ -241,15 +266,55 @@ Lunge is a Charged Attack in {{g|GO}} that has been available since September 14
 |An opponent
 |—
 |Lowers the target's Attack by one stat rank.
-|style="{{roundybr|5px}}"|{{sync|Lusamine|Pheromosa}}<hr>{{sync/player|Buzzwole}}
+|style="{{roundybr|5px}}"|{{sync|Lusamine|Pheromosa}}<hr>{{sync|Leaf|Beedrill}}<hr>{{sync/player|Buzzwole}}
+|- style="background:#{{bug color light}}"
+! colspan=12 | {{color2|000|Buddy move}}
+|- style="background:#fff"
+|Zipping Lunge
+{{statustable|Physical}}
+|2
+|—
+|240
+|288
+|100%
+|All opponents
+|—
+|'''Activation Condition:''' When your team's sync pair uses a sync move once.
+
+'''Deactivation Condition:''' When this move is used.
+
+Lowers the target's Attack by three stat ranks. The power of this move is not lowered even if there are multiple targets. Applies the Free Move Next effect to the user.
+|{{sync|Florian|Yanmega|Alt.}}
 |}
 * Description prior to Version 2.10.0 (from June 28, 2021): Lowers the target's Attack.
+
+===[[Pokémon Rumble Rush]]===
+{{RumbleRushPhysicalAttack|move=Lunge|type=Bug
+|stars=4
+|pow=91.49512
+|charge=1.32
+|range=Dash
+|hits=1
+|projectiles=1
+|crit=1.5
+|effect=Lowers the foe's Attack}}
+
+===[[Pokémon UNITE]]===
+{{MoveUNITE/Header|move=Lunge|type=Bug}}
+{{MoveUNITE|move=Lunge|pokemon=Buzzwole|level=7|cooldown=6.5|description=Has the user lunge in the designated direction, dealing damage to opposing Pokémon and decreasing their Attack for a short time. If this move hits Pokémon from the opposing team, the user's muscle gauge increases by 1 increment for each one that was hit. After this move is used, the user's basic attack speed increases for a short time. A maximum of 2 uses can be kept in reserve for this move.|upgradelevel=13|upgrade=Whenever this move hits Pokémon from the opposing team, the user's Attack increases for a short time. The more Pokémon from the opposing team are hit, the more the user's Attack increases.}}
+{{MoveUNITE/Footer}}
 
 ==In animation==
 ===Pokémon animated series===
 {{moveanime|type=bug|exp=yes|gen=The user makes a lunge at the target, attacking with full force.|image1=Katy Lokix Lunge.png|image1p=Lokix}}
-{{movep|type=bug|ms=920|pkmn=Lokix|method=Lokix's body become covered in green energy. It then lunges at the opponent and kicks them.}}
+{{movep|type=bug|ms=0920|pkmn=Lokix|method=Lokix's body become covered in green energy. It then lunges at the opponent and kicks them.}}
 {{movebtm|type=bug|user=Katy|user1=Katy's Lokix|startcode=HZ056|startname=Liko vs. Rika! Towards the Battle's End|notes=Debut}}
+
+==In the manga==
+===Movie adaptations===
+{{moveanime|type=bug|exp=yes|gen=The user makes a lunge at the target, attacking with full force.|image1=Centiskorch Lunge M23 manga.png|image1p=Centiskorch}}
+{{movep|type=bug|ms=0851|pkmn=Centiskorch|method=Centiskorch lunges at the opponent.}}
+{{movebtmManga|type=bug|user=Cenitskorch (Pokémon)|user1=Multiple wild Centiskorch|startcode=Pokémon the Movie: Secrets of the Jungle—Another Beginning|notes=Debut}}
 
 ==In other generations==
 ===Core series games===
@@ -292,6 +357,9 @@ Masters=Lunge Masters
 
 ===Notes===
 {{reflist|group=n}}
+
+==References==
+{{reflist}}
 
 {{Lunge|Bug}}
 {{Generation IX TMs}}

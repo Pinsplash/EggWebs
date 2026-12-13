@@ -37,7 +37,7 @@
 ==Effect==
 Belly Drum deducts half of the user's maximum [[HP]] (rounded down) from its current HP and, in return, it maximizes the user's {{stat|Attack}} stat by raising it to +6 stages, even if the user's temporary Attack bonus stages were below 0 prior to using Belly Drum.
 
-Belly Drum fails if the user's current HP is less than half its maximum, or if the user's Attack is already at +6 (even if the user has {{a|Contrary}}).
+Belly Drum fails if the user's current HP is not more than half its maximum, or if the user's Attack is already at +6 (even if the user has {{a|Contrary}}).
 
 If the user has Contrary, its Attack will be lowered to -6 stages (although the message will still say that the user maximized its Attack); even if the user's Attack is already at -6 stages, Belly Drum will deduct HP.
 
@@ -95,7 +95,7 @@ If powered up by a [[Normalium Z]] into Z-Belly Drum, the user restores all of i
 {{Moveentry/9|0183|Marill|type=Water|type2=Fairy|2|Water 1|Fairy|✔|✔|✔|✔|✔|✔|✔|✔|−}}
 {{Moveentry/9|0216|Teddiursa|type=Normal|1|Field|Field|−|−|✔{{sup/4|HGSS}}|✔|✔|✔||✔|✔}}
 {{Moveentry/9|0240|Magby|type=Fire|1|Human-Like|Human-Like|−|−|✔{{sup/4|HGSS}}|✔|✔|✔|−|✔|✔}}
-{{Moveentry/9|0298|Azurill|type=Normal|type2=Fairy|2|Water 1|Fairy|−|−|−|−|−|−|✔|✔|✔}}
+{{Moveentry/9|0298|Azurill|type=Normal|type2=Fairy|2|Water 1|Fairy||−|−|−|−|−|✔|✔|✔}}
 {{Moveentry/9|0335|Zangoose|type=Normal|1|Field|Field||−|−|−|−|✔{{sup/7|USUM}}||✔|−}}
 {{Moveentry/9|0363|Spheal|type=Ice|type2=Water|2|Water 1|Field||−|−|−|✔|✔|✔|✔}}
 {{Moveentry/9|0650|Chespin|type=Grass|1|Field|Field|||||✔|✔|||✔}}
@@ -127,6 +127,23 @@ If powered up by a [[Normalium Z]] into Z-Belly Drum, the user restores all of i
 {{Moveentry/1|0096|Drowzee|type=Psychic|1|Human-Like|Human-Like|[[List of PCNY event Pokémon distributions in Generation III#Drowzee|Wish Egg]]}}
 {{Movefoot|Normal|1}}
 
+===In {{g|Champions}}===
+{{Movehead/Champions|Normal}}
+{{Moveentry/Champions|0006|Charizard|type=Fire|type2=Flying|✔}}
+{{Moveentry/Champions|0036|Clefable|type=Fairy|−}}
+{{Moveentry/Champions|0080|Slowbro|type=Water|type2=Psychic|✔}}
+{{Moveentry/Champions|0080|formsig=G|Slowbro|type=Poison|type2=Psychic|form=Galarian Form|✔}}
+{{Moveentry/Champions|0143|Snorlax|type=Normal|✔}}
+{{Moveentry/Champions|0184|Azumarill|type=Water|type2=Fairy|✔}}
+{{Moveentry/Champions|0186|Politoed|type=Water|✔}}
+{{Moveentry/Champions|0199|Slowking|type=Water|type2=Psychic|✔}}
+{{Moveentry/Champions|0199|formsig=G|Slowking|type=Poison|type2=Psychic|form=Galarian Form|✔}}
+{{Moveentry/Champions|0335|Zangoose|type=Normal|✔}}
+{{Moveentry/Champions|0652|Chesnaught|type=Grass|type2=Fighting|✔}}
+{{Moveentry/Champions|0685|Slurpuff|type=Fairy|−}}
+{{Moveentry/Champions|0784|Kommo-o|type=Dragon|type2=Fighting|✔}}
+{{Movefoot/Champions|Normal}}
+
 ==In other games==
 ===[[Pokémon Mystery Dungeon series]]===
 Belly Drum maximizes the user's Attack. In the [[Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|Rescue Team]], [[Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|Explorers]] and [[Pokémon Mystery Dungeon (WiiWare)|Adventure Squad]] series, the move cuts the user's [[Stat (Mystery Dungeon)|Belly]] to 1, and will have no effect with a Belly of 1 or less. From {{pkmn|Super Mystery Dungeon}}, it instead reduces the user's Belly by 50. If it is used when the user's Belly is 50 or less, it fails.
@@ -138,6 +155,9 @@ Belly Drum maximizes the user's Attack. In the [[Pokémon Mystery Dungeon: Red R
 {{MDMoveRow|game=SMD|pp=10|ppmax=30|acc=—%|range=User|target=User}}
 {{MDMovefoot|type=normal|RB=yes|TDS=yes|BSL=yes|SMD=yes|RTDX=yes}}
 
+===[[Pokémon UNITE]]===
+{{UNITE|Azumarill}}'s Unite Move, [[Azumarill (UNITE)#Unite Move|Belly Bash]], is similar to Belly Drum.
+
 ===Description===
 {{movedesc|Normal}}
 {{movedescentry|{{gameabbrevmd|RB}}|Boosts the user's Attack to maximum, but empties its Belly to just one. It has no effect if the Belly is one or less.}}
@@ -148,12 +168,9 @@ Belly Drum maximizes the user's Attack. In the [[Pokémon Mystery Dungeon: Red R
 |}
 |}{{left clear}}
 
-==={{g|UNITE}}===
-In Pokémon UNITE, [[Azumarill]]'s Unite Move, [[Azumarill (UNITE)#Unite Move|Belly Bash]], is similar to Belly Drum.
-
 ==In animation==
 ===Pokémon animated series===
-{{moveanime|type=normal|exp=yes|gen=The user strikes its belly to maximize its attack power but loses stamina equal to half of its maximum stamina.|image1=Poliwag Belly Drum.png|image1p=Poliwag|image2=Hala Hariyama Belly Drum.png|image2p=Hariyama}}
+{{moveanime|type=normal|exp=yes|gen=The user strikes its belly to maximize its attack power but loses health equal to half of its maximum health.|image1=Poliwag Belly Drum.png|image1p=Poliwag|image2=Hala Hariyama Belly Drum.png|image2p=Hariyama}}
 {{movep|type=normal|ms=060|pkmn=Poliwag|method=Poliwag waves its body back and forth and taps its stomach with its tail three times. Its body then becomes outlined in red, raising its attack power, but cutting its stamina.}}
 {{movemid|type=normal|user=Max|user1=A Poliwag Max borrowed from the Pokémon Trainer's School|startcode=AG015|startname=Gonna Rule the School!|notes=Debut}}
 {{movep|type=normal|ms=297|pkmn=Hariyama|method=Hariyama repeatedly hits its stomach with its hands, creating vibrations with each hit and maximizing its attack power in exchange for half of its stamina.}}
@@ -166,13 +183,13 @@ In Pokémon UNITE, [[Azumarill]]'s Unite Move, [[Azumarill (UNITE)#Unite Move|Be
 {{movebtmManga|type=tcg water|user=Poliwhirl (Pokémon)|user1=A wild Poliwhirl|startcode=PW29|notes=Debut}}
 
 ===Pocket Monsters Platinum: Aim to Be Battle King!!===
-{{movemanga|type=normal|exp=yes|gen=The user strikes its belly to maximize its attack power but loses stamina equal to half of its maximum stamina.|image1=Snorlax Belly Drum PBK.png|image1p=Snorlax}}
+{{movemanga|type=normal|exp=yes|gen=The user strikes its belly to maximize its attack power but loses health equal to half of its maximum health.|image1=Snorlax Belly Drum PBK.png|image1p=Snorlax}}
 {{movep|type=normal|ms=143|pkmn=Snorlax|method=Snorlax hits its stomach with its hands, sacrificing some of its health to maximize its attack power.}}
 {{movebtmManga|type=normal|user=Pokémon Trainer|user1=A Trainer's Snorlax|startcode=PBK8|notes=Debut}}
 
 ===Pokémon Adventures===
-{{movemanga|type=normal|exp=yes|gen=The user repeatedly taps its stomach with its fists, turning its stamina into attack power.|image1=Snor Belly Drum.png|image1p=Snorlax}}
-{{movep|type=normal|ms=143|pkmn=Snorlax|method=Snorlax repeatedly taps its stomach with its fists, transforming its stamina into attack power.}}
+{{movemanga|type=normal|exp=yes|gen=The user repeatedly taps its stomach with its fists, turning its health into attack power.|image1=Snor Belly Drum.png|image1p=Snorlax}}
+{{movep|type=normal|ms=143|pkmn=Snorlax|method=Snorlax repeatedly taps its stomach with its fists, transforming its health into attack power.}}
 {{movebtmManga|type=normal|user=Snor|user1=Red's Snor|startcode=PS115|startname=Forretress of Solitude|notes=Debut}}
 
 ==In other generations==
@@ -190,6 +207,7 @@ In Pokémon UNITE, [[Azumarill]]'s Unite Move, [[Azumarill (UNITE)#Unite Move|Be
 |genVII=Belly Drum VII
 |genVIII=Belly Drum VIII
 }}
+
 ===Side series games===
 {{movegen
 |type=Normal
@@ -198,6 +216,7 @@ In Pokémon UNITE, [[Azumarill]]'s Unite Move, [[Azumarill (UNITE)#Unite Move|Be
 |XD=Belly Drum XD
 |PBR=Belly Drum PBR
 }}
+
 ===Spin-off series games===
 {{movegen
 |type=Normal
@@ -225,8 +244,8 @@ In Pokémon UNITE, [[Azumarill]]'s Unite Move, [[Azumarill (UNITE)#Unite Move|Be
 |ko=배북 ''{{tt|Baebuk|Belly Drum}}''
 |pl=Bęben
 |sr=Čeličenje
-|pt_br=Tambor Máximo ([[SM010]]–present, manga)<br>Tambor de Barriga
-|pt_eu=Tambor de Barriga
+|pt_br=Tambor Máximo
+|pt_eu=Defesa de Barriga
 |es=Tambor
 |es_la=<!--Tambor (games, [[SM010]]–present)<br>Lado Fuerte ([[AG015]])-->
 |vi=Bụng Trống

@@ -10,7 +10,7 @@
 |damagecategory=Physical
 |basepp=30
 |maxpp=48
-|power=40
+|power={{tt|40|30 in Legends: Z-A}}
 |accuracy=100
 |priority=+1
 |target=anyadjacent
@@ -76,6 +76,7 @@ Mach Punch inflicts damage. It has a [[priority]] of +1, so it is used before al
 {{movedescentry|{{gameabbrev6|XYORAS}}<br>{{gameabbrev7|SMUSUMPE}}<br>{{gameabbrev8|SwShBDSP}}<br>{{gameabbrev9|SV}}|The user throws a punch at blinding speed. This move always goes first.}}
 {{movedescentry|{{gameabbrev8|LA}}|The user throws a punch at blinding speed. This also raises the user's action speed.}}
 {{movedescentry|{{gameabbrev9|ZA}}|The user attacks by throwing a punch with blinding speed.}}
+{{movedescentry|{{gameabbrevss|CHP}}|—}}
 |}
 |}{{left clear}}
 
@@ -116,6 +117,18 @@ Mach Punch inflicts damage. It has a [[priority]] of +1, so it is used before al
 {{Moveentry/1|0533|Gurdurr|type=Fighting|1|Human-Like|Human-Like|{{pkmn|Dream World}} - {{dwa|Dream Park}}|STAB='''}}
 {{Movefoot|Fighting|1}}
 
+===In {{g|Champions}}===
+{{Movehead/Champions|Fighting}}
+{{Moveentry/Champions|0068|Machamp|type=Fighting|−|STAB='''}}
+{{Moveentry/Champions|0392|Infernape|type=Fire|type2=Fighting|✔|STAB='''}}
+{{Moveentry/Champions|0428|Lopunny|type=Normal|✔|STAB=''}}
+{{Moveentry/Champions|0448|Lucario|type=Fighting|type2=Steel|−|STAB='''}}
+{{Moveentry/Champions|0534|Conkeldurr|type=Fighting|✔|STAB='''}}
+{{Moveentry/Champions|0740|Crabominable|type=Fighting|type2=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0853|Grapploct|type=Fighting|✔|STAB='''}}
+{{Moveentry/Champions|0923|Pawmot|type=Electric|type2=Fighting|✔|STAB='''}}
+{{Movefoot/Champions|Fighting}}
+
 ==In other games==
 ===[[Pokémon Mystery Dungeon series]]===
 {{MDMoveheader|type=fighting}}
@@ -125,7 +138,7 @@ Mach Punch inflicts damage. It has a [[priority]] of +1, so it is used before al
 {{MDMoveRow|game=SMD|pow=2|powmax=50|pp=18|ppmax=30|acc=90%|accmax=98%|range=2 tiles away|target=Enemy|cuts=No}}
 {{MDMovefoot|type=fighting|RB=yes|TDS=yes|BSL=yes|SMD=yes|RTDX=yes}}
 
-==={{g|Rumble Rush}}===
+===[[Pokémon Rumble Rush]]===
 {{RumbleRushPhysicalAttack|move=Mach Punch|type=Fighting
 |stars=1
 |pow=17.37759
@@ -135,6 +148,11 @@ Mach Punch inflicts damage. It has a [[priority]] of +1, so it is used before al
 |projectiles=1
 |crit=1.5
 |effect=None}}
+
+===[[Pokémon UNITE]]===
+{{MoveUNITE/Header|move=Mach Punch|type=Fighting}}
+{{MoveUNITE|move=Mach Punch|pokemon=Pawmot|level=7|cooldown=7|description=Has the user throw a punch at blinding speed, dealing damage to opposing Pokémon, shoving them, and leaving them unable to act. This move's cooldown is reduced every time a basic attack hits.<br>Fighter Mode: This move no longer shoves or leaves opposing Pokémon unable to act, but the number of attacks for this move is increased.|upgradelevel=13|upgrade= Increases the length of time opposing Pokémon are left unable to act.<br>Fighter Mode: Increases damage dealt by this move.}}
+{{MoveUNITE/Footer}}
 
 ===Description===
 {{movedesc|Fighting}}
@@ -148,48 +166,53 @@ Mach Punch inflicts damage. It has a [[priority]] of +1, so it is used before al
 
 ==In animation==
 ===Pokémon animated series===
-{{moveanime|type=fighting|exp=yes|gen=The user throws a punch at blinding speed.|image1=Kenny Breloom Mach Punch.png|image1p=Breloom|image2=Ash Infernape Mach Punch.png|image2p=Infernape|image3=Kyle Hitmonchan Mach Punch.png|image3p=Hitmonchan|image4=Nemona Pawmot Mach Punch.png|image4p=Pawmot}}
-{{movep|type=fighting|ms=107|pkmn=Hitmonchan|method=Hitmonchan punches the opponent with great force, leaving behind a white trail of energy; or, Hitmonchan's fist glows light blue as he draws energy into it. He then punches the air, launching a big, transparent boxing glove from his fist and at the opponent.}}
+{{moveanime|type=fighting|exp=yes|gen=The user attacks by throwing a punch with blinding speed.|image1=Kenny Breloom Mach Punch.png|image1p=Breloom|image2=Ash Infernape Mach Punch.png|image2p=Infernape|image3=Kyle Hitmonchan Mach Punch.png|image3p=Hitmonchan|image4=Nemona Pawmot Mach Punch.png|image4p=Pawmot}}
+{{movep|type=fighting|ms=0107|pkmn=Hitmonchan|method=Hitmonchan punches the opponent with great force, leaving behind a white trail of energy; or, Hitmonchan's fist glows light blue as he draws energy into it. He then punches the air, launching a big, transparent boxing glove from his fist and at the opponent.}}
 {{movemid|type=fighting|user=Kiyo|user1=Kiyo's Hitmonchan|startcode=EP233|startname=A Tyrogue Full of Trouble|notes=Debut<br>Incorrectly referred to as {{mcolor|Mega Punch|000}} in the English dub}}
 {{movemid|type=fighting|user=Kyle Hamm|user1=Kyle Hamm's Hitmonchan|startcode=AG145|startname=Pasta La Vista!}}
-{{movep|type=fighting|ms=286|pkmn=Breloom|method=Breloom's fist becomes covered in a white orb of energy or glows white. It then punches the opponent.}}
+{{movep|type=fighting|ms=0286|pkmn=Breloom|method=Breloom's fist becomes covered in a white orb of energy or glows white. It then punches the opponent.}}
 {{movemid|type=fighting|user=Breloom (Pokémon)|user1=Multiple wild Breloom|startcode=AG082|startname=A Shroomish Skirmish|notes=English dub debut}}
 {{movemid|type=fighting|user=Kenny (Sinnoh)|user1=Kenny's Breloom|startcode=DP060|startname=Journey to the Unown!}}
-{{movep|type=fighting|ms=392|pkmn=Infernape|method=Infernape's fist glows light blue, and it punches the opponent, or both of Infernape's fists or whole arms glow light blue, and it repeatedly punches the opponent. Sometimes, its eyes flash yellow before it uses the attack.}}
+{{movep|type=fighting|ms=0392|pkmn=Infernape|method=Infernape's fist glows light blue, and it punches the opponent, or both of Infernape's fists or whole arms glow light blue, and it repeatedly punches the opponent. Sometimes, its eyes flash yellow before it uses the attack.}}
 {{movemid|type=fighting|user=Allegra|user1=Allegra's Infernape|startcode=M10|startname=The Rise of Darkrai}}
 {{movemid|type=fighting|user=Ash's Infernape|startcode=DP163|startname=Fighting Ire with Fire!}}
 {{movemid|type=fighting|user=Flint's Infernape|startcode=DP165|startname=Flint Sparks the Fire!}}
 {{movemid|type=fighting|user=Narissa|user1=Narissa's Ditto Two in the form of Infernape|startcode=DP173|startname=Dealing With a Fierce Double Ditto Drama!|notes=Used via {{mcolor|Transform|000}}}}
-{{movep|type=fighting|ms=391|pkmn=Monferno|method=One or both of Monferno's fists glow light blue, and it punches the opponent.}}
+{{movep|type=fighting|ms=0391|pkmn=Monferno|method=One or both of Monferno's fists glow light blue, and it punches the opponent.}}
 {{movemid|type=fighting|user=Angie|user1=A Monferno Angie used briefly|startcode=DP088|startname=Camping It Up!}}
 {{movemid|type=fighting|user=Ash's Monferno|startcode=DP132|startname=Evolving Strategies!}}
 {{movemid|type=fighting|user=Flint's Monferno|startcode=DP180|startname=Four Roads Diverged in a Pokémon Port!}}
-{{movep|type=fighting|ms=923|pkmn=Pawmot|method=Pawmot repeatedly punches the opponent at a great speed. Sometimes, its fist glows orange.}}
+{{movep|type=fighting|ms=0923|pkmn=Pawmot|method=Pawmot repeatedly punches the opponent at a great speed. Sometimes, its fist glows orange.}}
 {{movebtm|type=fighting|user=Nemona (anime)|user1=Nemona's Pawmot|startcode=HZ101|startname=Terastallization vs. Mega Evolution!|notes=Enhanceable by {{color2|000|Terastal phenomenon|Terastallization}}}}
 
 ==In the manga==
 ===Pocket Monsters Diamond and Pearl: Regigigas Major Capture Operation!!===
-{{movemanga|type=fighting|exp=yes|gen=The user rushes to the opponent and delivers a punch.|image1=Kaito Infernape Mach Punch.png|image1p=Infernape}}
-{{movep|type=fighting|ms=392|pkmn=Infernape|method=Infernape rushes to the opponent and delivers a punch at it.}}
+{{movemanga|type=fighting|exp=yes|gen=The user attacks by throwing a punch with blinding speed.|image1=Kaito Infernape Mach Punch.png|image1p=Infernape}}
+{{movep|type=fighting|ms=0392|pkmn=Infernape|method=Infernape rushes to the opponent and delivers a punch at it.}}
 {{movebtmManga|type=fighting|user=Kaito (RMCO)|user1=Kaito's Infernape|startcode=Pocket Monsters Diamond and Pearl: Regigigas Major Capture Operation!!|notes=Debut}}
 
 ===Pokémon Adventures===
-{{movemanga|type=fighting|exp=yes|gen=The user charges at the opponent at a high speed and punches the opponent.|image1=Monlee Mach Punch.png|image1p=Hitmonchan|image2=Chimler Mach Punch.png|image2p=Infernape|image3=Chimler Monferno Mach Punch.png|image3p=Monferno}}
-{{movep|type=fighting|ms=107|pkmn=Hitmonchan|method=Hitmonchan charges at the opponent at a high speed and punches the opponent, or Hitmonchan punches the air in front of him and fires an energy blast from his fist at the opponent, or Hitmonchan repeatedly punches the opponent at a fast speed with both of his fists.}}
+{{movemanga|type=fighting|exp=yes|gen=The user attacks by throwing a punch with blinding speed.|image1=Monlee Mach Punch.png|image1p=Hitmonchan|image2=Chimler Mach Punch.png|image2p=Infernape|image3=Chimler Monferno Mach Punch.png|image3p=Monferno}}
+{{movep|type=fighting|ms=0107|pkmn=Hitmonchan|method=Hitmonchan charges at the opponent at high speed and punches the opponent; or, Hitmonchan punches the air in front of him and fires an energy blast from his fist at the opponent; or, Hitmonchan repeatedly punches the opponent at a fast speed with both of his fists.}}
 {{movemid|type=fighting|user=Monlee|user1=Crystal's Monlee|startcode=PS117|startname=Slugging it Out with Slugma|notes=Debut}}
-{{movep|type=fighting|ms=391|pkmn=Monferno|method=Monferno rushes up to the opponent and punches it with a powerful blow.}}
+{{movep|type=fighting|ms=0391|pkmn=Monferno|method=Monferno rushes up to the opponent and punches it with a powerful blow.}}
 {{movemid|type=fighting|user=Chimler|user1=Pearl's Chimler|startcode=PS357|startname=Magnificent Meditite & Really Riolu II}}
-{{movep|type=fighting|ms=392|pkmn=Infernape|method=Infernape brings one of its fists forward and punches the opponent with incredible force.}}
+{{movep|type=fighting|ms=0392|pkmn=Infernape|method=Infernape brings one of its fists forward and punches the opponent with incredible force.}}
 {{movebtmManga|type=fighting|user=Chimler|user1=Pearl's Chimler|startcode=PS383|startname=Winning Over Wingull}}
 
 ===Pokémon Diamond and Pearl Adventure!===
-{{movemanga|type=fighting|exp=yes|gen=The user rapidly trades several punches in a row.|image1=Mitsumi Infernape Mach Punch.png|image1p=Infernape}}
-{{movep|type=fighting|ms=392|pkmn=Infernape|method=Infernape gives out several punches in a row.}}
+{{movemanga|type=fighting|exp=yes|gen=The user attacks by throwing a flurry of punches with blinding speed.|image1=Mitsumi Infernape Mach Punch.png|image1p=Infernape}}
+{{movep|type=fighting|ms=0392|pkmn=Infernape|method=Infernape throws a flurry of punches with blinding speed.}}
 {{movebtmManga|type=fighting|user=Mitsumi's Infernape|startcode=DPA06|startname=Beauty Contest: The Pokémon Super Contest!!|notes=Debut}}
 
+===Pokémon Journeys===
+{{movemanga|type=fighting|exp=yes|gen=The user attacks by throwing a punch with blinding speed.|image1=Ash Infernape Mach Punch JNM.png|image1p=Infernape}}
+{{movep|type=fighting|ms=0392|pkmn=Infernape|method=Infernape's fist becomes surrounded by an aura, and it punches the opponent.}}
+{{movebtmManga|type=fighting|user=Ash's Infernape|startcode=JNM20|startname=Advice to Goh!|notes=Debut}}
+
 ===Pokémon Pocket Monsters===
-{{movemanga|type=fighting|exp=yes|gen=The user quickly punches the foe.|image1=Red Tyrogue Mach Punch PMRS.png|image1p=Tyrogue}}
-{{movep|type=fighting|ms=236|pkmn=Tyrogue|method=Tyrogue quickly punches the foe.}}
+{{movemanga|type=fighting|exp=yes|gen=The user attacks by throwing a punch with blinding speed.|image1=Red Tyrogue Mach Punch PMRS.png|image1p=Tyrogue}}
+{{movep|type=fighting|ms=0236|pkmn=Tyrogue|method=Tyrogue punches the opponent with blinding speed.}}
 {{movebtm|type=fighting|user=Red's Tyrogue|startcode=PMRS44|startname=Clefairy Is Head-Hunted?!|notes=Debut}}
 
 ==In other generations==
@@ -211,6 +234,7 @@ Mach Punch inflicts damage. It has a [[priority]] of +1, so it is used before al
 {{Movegen
 |type=Fighting
 |LA=Mach Punch LA
+|ZA=Mach Punch ZA
 }}
 
 ===Side series games===
@@ -221,6 +245,7 @@ Mach Punch inflicts damage. It has a [[priority]] of +1, so it is used before al
 |XD=Mach Punch XD
 |PBR=Mach Punch PBR
 }}
+
 ===Spin-off series games===
 {{Movegen
 |type=Fighting
@@ -234,6 +259,7 @@ Mach Punch inflicts damage. It has a [[priority]] of +1, so it is used before al
 
 ==In other languages==
 {{Langtable|color={{fighting color}}|bordercolor={{fighting color dark}}
+|ca=Ultrapuny
 |zh_yue=音速拳 ''{{tt|Yāmchūk Kyùhn|Mach Punch}}''
 |zh_cmn=音速拳 ''{{tt|Yīnsù Quán|Mach Punch}}'' {{tt|*|Games, later animated series, Adventures}}{{specify|check tooltip: which animated episodes/seasons/series?}}<br>威力拳 ''{{tt|Wēilì Quán|Power Punch}}'' {{tt|*|Pokémon the Series: Ruby and Sapphire episode AG082}}
 |cs=Hbitá rána<br>Mach rána (Diamond and Pearl series)
@@ -247,12 +273,12 @@ Mach Punch inflicts damage. It has a [[priority]] of +1, so it is used before al
 |ko=마하펀치 ''{{tt|Mahapeonchi|Mach Punch}}''
 |nl=Machslag
 |pl=Cios Mach{{tt|*|Journeys onwards}}<br>Mach Cios{{tt|*|Diamond and Pearl series}}
-|pt_br=Soco Mach ([[AG082]], [[JN068]]–present, TCG, manga)<br>Soco Rápido ([[DP060]]–[[DP188]], [[M10]])<br>Mach Soco ([[AG145]])
-|pt_eu=Golpe Supersónico
+|pt_br=Soco Mach ({{pkmn|UNITE}},<!--[[AG082]],--> [[JN068]]–present, TCG, manga)<br>Soco Rápido ([[DP060]]–[[DP188]], [[M10]])<!--<br>Mach Soco ([[AG145]])-->
+|pt_eu=Golpe Supersónico<!--([[DP060]]–present)<br>Soco Mach ([[AG145]])<br>Punho/Murro Mach ([[AG082]])-->
 |ro=Pumnul Mach
 |sr=Probijanje zvučnog zida
 |es_la=Superpuño (games, [[JN145]]–present)<br>Supergolpe ([[AG145]]–[[JN068]])<!--<br>Ultrapuño ([[JN100]])<br>Golpe Veloz ([[DP088]])<br>Ataque Masivo ([[AG082]])-->
-|es_eu=Ultrapuño
+|es_eu=Ultrapuño<sup>{{gen|III}}+</sup><br>Ultra Puño<sup>{{gen|II}}</sup>
 |vi=Đục Lỗ Siêu Âm Thanh
 }}
 {{Quick Attack|Fighting}}

@@ -53,6 +53,9 @@ Seismic Toss is now affected by type immunities; therefore, it cannot usually af
 
 Seismic Toss can be used as the second move of a [[Contest combination|Pokémon Contest combination]], with the user gaining 2 bonus appeal points if {{m|Fake Out}} was used in the previous turn. It can also form part of a Contest Spectacular combination, with the user gaining an extra three appeal points if any of the moves {{m|Entrainment}}, {{m|Hold Hands}}, or {{m|Play Nice}} was used in the prior turn.
 
+===Pokemon Champions===
+Levels don't exist in [[Pokémon Champions]] and instead, all Pokémon are treated as if they are at level 50; because of this, Seismic Toss now always deals exactly 50 damage.
+
 ==Description==
 {{movedesc|Fighting}}
 {{movedescentry|{{gameabbrevss|Stad}}|A <sc>Fighting</sc>-type attack. Throws the target with enough force to flip the world upside down.}}
@@ -277,6 +280,51 @@ Seismic Toss can be used as the second move of a [[Contest combination|Pokémon 
 {{Moveentry/1|0242|Blissey|type=Normal|1|Fairy|Fairy|[[List of 5★ Tera Raid Battles (Paldea)#Blissey|5★ Tera Raid Battles]]{{sup/9|SV}}}}
 {{Movefoot|Fighting|1}}
 
+===In {{g|Champions}}===
+{{Movehead/Champions|Fighting}}
+{{Moveentry/Champions|0006|Charizard|type=Fire|type2=Flying|−}}
+{{Moveentry/Champions|0009|Blastoise|type=Water|−}}
+{{Moveentry/Champions|0025|Pikachu|type=Electric|−}}
+{{Moveentry/Champions|0026|Raichu|type=Electric|−}}
+{{Moveentry/Champions|0026|formsig=A|Raichu|type=Electric|type2=Psychic|form=Alolan Form|−}}
+{{Moveentry/Champions|0036|Clefable|type=Fairy|−}}
+{{Moveentry/Champions|0040|Wigglytuff|type=Normal|type2=Fairy|−}}
+{{Moveentry/Champions|0065|Alakazam|type=Psychic|−}}
+{{Moveentry/Champions|0068|Machamp|type=Fighting|✔}}
+{{Moveentry/Champions|0080|Slowbro|type=Water|type2=Psychic|−}}
+{{Moveentry/Champions|0094|Gengar|type=Ghost|type2=Poison|−}}
+{{Moveentry/Champions|0115|Kangaskhan|type=Normal|−}}
+{{Moveentry/Champions|0122|Mr. Mime|type=Psychic|type2=Fairy|−}}
+{{Moveentry/Champions|0127|Pinsir|type=Bug|✔}}
+{{Moveentry/Champions|0143|Snorlax|type=Normal|−}}
+{{Moveentry/Champions|0157|Typhlosion|type=Fire|−}}
+{{Moveentry/Champions|0160|Feraligatr|type=Water|−}}
+{{Moveentry/Champions|0181|Ampharos|type=Electric|−}}
+{{Moveentry/Champions|0184|Azumarill|type=Water|type2=Fairy|−}}
+{{Moveentry/Champions|0186|Politoed|type=Water|−}}
+{{Moveentry/Champions|0199|Slowking|type=Water|type2=Psychic|−}}
+{{Moveentry/Champions|0214|Heracross|type=Bug|type2=Fighting|✔}}
+{{Moveentry/Champions|0248|Tyranitar|type=Rock|type2=Dark|−}}
+{{Moveentry/Champions|0254|Sceptile|type=Grass|−}}
+{{Moveentry/Champions|0257|Blaziken|type=Fire|type2=Fighting|−}}
+{{Moveentry/Champions|0260|Swampert|type=Water|type2=Ground|−}}
+{{Moveentry/Champions|0302|Sableye|type=Dark|type2=Ghost|−}}
+{{Moveentry/Champions|0303|Mawile|type=Steel|type2=Fairy|✔}}
+{{Moveentry/Champions|0306|Aggron|type=Steel|type2=Rock|−}}
+{{Moveentry/Champions|0308|Medicham|type=Fighting|type2=Psychic|−}}
+{{Moveentry/Champions|0326|Grumpig|type=Psychic|−}}
+{{Moveentry/Champions|0335|Zangoose|type=Normal|−}}
+{{Moveentry/Champions|0352|Kecleon|type=Normal|−}}
+{{Moveentry/Champions|0377|Regirock|type=Rock|−}}
+{{Moveentry/Champions|0378|Regice|type=Ice|−}}
+{{Moveentry/Champions|0379|Registeel|type=Steel|−}}
+{{Moveentry/Champions|0464|Rhyperior|type=Ground|type2=Rock|−}}
+{{Moveentry/Champions|0675|Pangoro|type=Fighting|type2=Dark|✔}}
+{{Moveentry/Champions|0766|Passimian|type=Fighting|✔}}
+{{Moveentry/Champions|0853|Grapploct|type=Fighting|✔}}
+{{Moveentry/Champions|0979|Annihilape|type=Fighting|type2=Ghost|✔}}
+{{Movefoot/Champions|Fighting}}
+
 ==In other games==
 ===[[Pokémon Mystery Dungeon series]]===
 In the [[Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team|Rescue Team]] and [[Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|Explorers]] games, Seismic Toss deals damage equal to the user's level.
@@ -326,7 +374,7 @@ In Pokémon UNITE, {{UNITE|Charizard}}'s Unite Move, [[Charizard (UNITE)#Unite M
 {{movemid|type=fighting|user=Ash's Primeape|startcode=EP029|startname=The Punchy Pokémon}}
 {{movep|type=fighting|ms=006|pkmn=Charizard|method=Charizard grabs the opponent, flies into the sky, spins around, zooms back down, and tosses the opponent into the ground for more damage, using the momentum of the dive.}}
 {{movemid|type=fighting|user=Ash's Charizard|startcode=EP059|startname=Volcanic Panic}}
-{{movemid|type=fighting|user=Mewtwo (M01)|user1=Mewtwo's Charizardtwo|startcode=M01|startname=Mewtwo Strikes Back|notes=Japanese version only}}
+{{movemid|type=fighting|user=Mewtwo (M01)|user1=Mewtwo's Charizardtwo|startcode=M01|startname=Mewtwo Strikes Back|notes=Japanese version only<br>English dub debut in ''{{color2|000|M22|Mewtwo Strikes Back—Evolution}}''}}
 {{movep|type=fighting|ms=076|pkmn=Golem|method=Golem grabs the opponent, jumps into the air, points the opponent to the ground, and falls, having the opponent hit the ground first.}}
 {{movemid|type=fighting|user=Melissa|user1=Melissa's Golem|startcode=EP077|startname=The Fourth Round Rumble}}
 {{movep|type=fighting|ms=067|pkmn=Machoke|method=Machoke grabs the opponent, jumps into the air and spins around in a circle. After a bit, Machoke throws the opponent to the ground.}}
@@ -354,8 +402,13 @@ In Pokémon UNITE, {{UNITE|Charizard}}'s Unite Move, [[Charizard (UNITE)#Unite M
 ===The Electric Tale of Pikachu===
 * In ''[[ET18|Pikachu's Plan]]'', [[Ash Ketchum (EToP)|Ash]] told his {{AP|Charizard}} to use Seismic Toss, but the move was used off-panel.
 
+===Movie adaptations===
+{{movemanga|type=fighting|exp=yes|gen=The foe is thrown using the power of gravity.|image1=Charizard Clone Seismic Toss M22 manga.png|image1p=Charizard}}
+{{movep|type=fighting|ms=006|pkmn=Charizard|method=Charizard grabs the opponent, rises into the air, and then dives back down, smashing the opponent into the ground.}}
+{{movebtmManga|type=fighting|user=Mewtwo (M01)|user1=Mewtwo's Charizardtwo|startcode=Mewtwo Strikes Back—Evolution (manga)|startname=Mewtwo Strikes Back—Evolution|notes=Debut}}
+
 ===Pokémon Adventures===
-{{movemanga|type=fighting|exp=yes|gen=The foe is thrown using the power of gravity.|image1=Poli Seismic Toss.png|image1p=Poliwrath|image2=Blue Machamp Seismic Toss.png|image2p=Machamp|image3=Crystal Blissey Seismic Toss Adventures.png|image3p=Blissey}}
+{{movemanga|type=fighting|exp=yes|gen=The foe is thrown using the power of gravity.|image1=Blue Machamp Seismic Toss.png|image1p=Machamp|image2=Crystal Blissey Seismic Toss Adventures.png|image2p=Blissey|image3=Poli Seismic Toss.png|image3p=Poliwrath}}
 {{movep|type=fighting|ms=062|pkmn=Poliwrath|method=Poliwrath picks up the opponent and tosses them.}}
 {{movemid|type=fighting|user=Poli|user1=Red's Poli|startcode=PS011|startname=Buzz off, Electabuzz!|notes=Debut}}
 {{movep|type=fighting|ms=068|pkmn=Machamp|method=Machamp jumps into the air and falls onto the opponent, grabbing its legs with its lower two arms and its legs with its top two before it flips around and tosses the opponent away.}}
@@ -411,13 +464,13 @@ In Pokémon UNITE, {{UNITE|Charizard}}'s Unite Move, [[Charizard (UNITE)#Unite M
 [[File:Seismic Toss PBR globe.png|256px|thumb|right|The globe in Battle Revolution's animation.]]
 * In the {{pkmn|animated series}}, while using Seismic Toss, Pokémon using the move are commonly depicted circling the globe, and, in the [[Generation II]], Pokémon Battle Revolution, [[Generation VI]],  {{gen|VII}}, {{gen|VIII}}, and {{gen|IX}} games, a globe is shown as part of the animation. This is due to the Japanese name of the move being ''Earth Throw''.
 * In the first few seasons of the {{pmin|the Netherlands|Dutch}} dub, Seismic Toss was called '''aardbeving''', which is actually Dutch for {{m|Earthquake}}.
-** Similarly, in the [[S15|Pokémon BW: Rival Destinies]] season of Latin America dub, Seismic Toss was called '''Tiro Vital''', which is actually the Spanish name for {{m|Vital Throw}}.
+** Similarly, in the Latin American dub of [[S15|Pokémon BW: Rival Destinies]], Seismic Toss was called '''Tiro Vital''', which is actually the Spanish name for {{m|Vital Throw}}.
 
 ==In other languages==
 {{Langtable|color={{fighting color}}|bordercolor={{fighting color dark}}
 |ca=Sísmic<sup>{{tt|*|Pokémon the Movie: I Choose You!}}
 |zh_yue=地球上投 ''{{tt|Deihkàuh Seuhngtàuh|Earth Toss}}'' {{tt|*|Games}}<br>投擲地球 ''{{tt|Tàuhjaahk Deihkàuh|Throw Earth}}'' {{tt|*|Pre-Gen VII Media}}
-|zh_cmn=地球上投 ''{{tt|Dìqiú Shàngtóu|Earth Toss}}'' {{tt|*|Games, Animated series}}<br>地球拋投 ''{{tt|Dìqiú Pāotóu|Earth Throw}}'' {{tt|*|Guidebook (Jilin Publishing)}}<br>太空摔 ''{{tt|Tàikōng Shuāi|Space Flip}}'' {{tt|*|Manga (21st Century Publishing)}}
+|zh_cmn=地球上投 ''{{tt|Dìqiú Shàngtóu|Earth Toss}}'' {{tt|*|Games, Animated series}}<br>地球拋投 ''{{tt|Dìqiú Pāotóu|Earth Throw}}'' {{tt|*|Guidebook (Jilin Fine Arts Press)}}<br>太空摔 ''{{tt|Tàikōng Shuāi|Space Flip}}'' {{tt|*|Manga (21st Century Publishing)}}
 |cs=Seismický vrh
 |da=Seismisk Kast
 |nl=Seismische smak (see [[#Trivia|Trivia]])
@@ -431,7 +484,7 @@ In Pokémon UNITE, {{UNITE|Charizard}}'s Unite Move, [[Charizard (UNITE)#Unite M
 |ko=지구던지기 ''{{tt|Jigudeonjigi|Earth Throwing}}''
 |pl=Wstrząs Sejsmiczny{{tt|*|Animated series, TCG}}<!---{{tt|*|EP029-EP077, EP173-EP272, AG031, Diamond and Pearl series onwards, Diamond and Pearl (TCG)}}<br>Sejsmiczny Rzut{{tt|*|EP112-EP131, EP254, AG020}}<br>Atak Sejsmiczny{{tt|*|EP105, EP272}}---><br>Rzut Niebo-Ziemia{{tt|*|Manga}}
 |pt_br=Arremesso Sísmico (animated series, TCG, manga)<br>Abalo Sísmico (The Official Pokémon Handbook)
-|pt_eu=Tiro Sísmico
+|pt_eu=Tiro Sísmico<br>Arremesso Sísmico
 |sr=Seizmičko Bacanje
 |es_la=Sísmico (games)<br>Movimiento Sísmico ([[EP059]]–[[AG031]], [[BW116]], [[M22]])<br>Tiro Sísmico ([[AG136]]<!--, [[AG189]]-->–[[DP018]])<!--<br>Tiro Vital{{tt|*|Also used for Vital Throw}} ([[BW071]]–[[BW073]], [[M20]])<br>Golpe Sísmico ([[DP068]])<br>Aventada ([[AG176]])<br>Sacudida Sísmica ([[AG131]])<br>Lanzamiento Letal ([[EP029]])<br>Ataque Sísmico ([[EP028]])-->
 |es_eu=Sísmico<sup>{{gen|VIII}}+</sup><br>{{tt|Mov.|Movimiento}} Sísmico<sup>{{gen|I}}–{{gen|VII}}</sup>

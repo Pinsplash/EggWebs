@@ -128,6 +128,7 @@ Shadow Ball's PP has been reduced to 10, and it has a 20% chance of lowering the
 {{movedescentry|{{gameabbrev8|LA}}|The user hurls a shadowy blob at the target to deal damage. This may also lower the target’s defensive stats.}}
 {{movedescentry|{{gameabbrev9|SV}}|The user attacks by hurling a shadowy blob at the target. This may also lower the target’s Sp. Def stat.}}
 {{movedescentry|{{gameabbrev9|ZA}}|The user attacks by hurling a shadowy blob. This may also lower targets' Sp. Def stats.}}
+{{movedescentry|{{gameabbrevss|Champs}}|Has a 20% chance of lowering the target's Sp. Def stat by 1 stage.}}
 |}
 |}{{left clear}}
 
@@ -147,7 +148,7 @@ Shadow Ball's PP has been reduced to 10, and it has a 20% chance of lowering the
 {{Moveentry/11|0356|Dusclops|type=Ghost|1|Amorphous|Amorphous|−|−|−|45{{sup/6|ORAS}}|45||42|42|34|42|STAB='''}}
 {{Moveentry/11|0425|Drifloon|type=Ghost|type2=Flying|1|Amorphous|Amorphous||38|43{{sup/5|BW}}<br>36{{sup/5|B2W2}}|36|36||20|20|37|20|STAB='''}}
 {{Moveentry/11|0426|Drifblim|type=Ghost|type2=Flying|1|Amorphous|Amorphous||44|51{{sup/5|BW}}<br>40{{sup/5|B2W2}}|40|40||20|20|37|20|STAB='''}}
-{{Moveentry/11|0429|Mismagius|type=Ghost|1|Amorphous|Amorphous||−|−|−|−|||−|43|−|STAB='''}}
+{{Moveentry/11|0429|Mismagius|type=Ghost|1|Amorphous|Amorphous||−|−|−|−|||1|43|−|STAB='''}}
 {{Moveentry/11|0442|Spiritomb|type=Ghost|type2=Dark|1|Amorphous|Amorphous||−|−|−|−||45|45|43|45|STAB='''}}
 {{Moveentry/11|0477|Dusknoir|type=Ghost|1|Amorphous|Amorphous||||45{{sup/6|ORAS}}|45||42|42|34|42|STAB='''}}
 {{Moveentry/11|0478|Froslass|type=Ice|type2=Ghost|2|Fairy|Mineral||||42{{sup/6|ORAS}}|42||61|61|25|61|40|STAB='''}}
@@ -238,8 +239,8 @@ Shadow Ball's PP has been reduced to 10, and it has a 20% chance of lowering the
 {{Moveentry/12|0097|Hypno|type=Psychic|1|Human-Like|Human-Like|✔|✔|✔|✔|✔|✔|✔||✔||✔}}
 {{Moveentry/12|0105|formsig=A|Marowak|type=Fire|type2=Ghost|1|Monster|Monster|form=Alolan Form||||||✔|✔|✔||||✔|STAB='''}}
 {{Moveentry/12|0108|Lickitung|type=Normal|1|Monster|Monster|✔|✔|✔|✔|✔|✔|✔|✔|✔|−|}}
-{{Moveentry/12|0109|Koffing|type=Poison|1|Amorphous|Amorphous|✔|✔|✔|✔|✔|✔|✔|✔|✔||✔}}
-{{Moveentry/12|0110|Weezing|type=Poison|1|Amorphous|Amorphous|✔|✔|✔|✔|✔|✔|✔|✔|✔||✔}}
+{{Moveentry/12|0109|Koffing|type=Poison|1|Amorphous|Amorphous|−|✔|✔|✔|✔|✔|✔|✔|✔||✔}}
+{{Moveentry/12|0110|Weezing|type=Poison|1|Amorphous|Amorphous|−|✔|✔|✔|✔|✔|✔|✔|✔||✔}}
 {{Moveentry/12|0110|formsig=G|Weezing|type=Poison|type2=Fairy|1|Amorphous|Amorphous|form=Galarian Form||||||||✔|||✔}}
 {{Moveentry/12|0113|Chansey|type=Normal|1|Fairy|Fairy|✔|✔|✔|✔|✔|✔|✔|✔|✔|✔|✔}}
 {{Moveentry/12|0115|Kangaskhan|type=Normal|1|Monster|Monster|✔|✔|✔|✔|✔|✔|✔|✔|✔|||✔}}
@@ -555,26 +556,114 @@ Shadow Ball's PP has been reduced to 10, and it has a 20% chance of lowering the
 {{Moveentry/1|0700|Sylveon|type=Fairy|1|Field|Field|[[Terastal phenomenon|Wild Tera Pokémon]] - [[North Province (Area Three)]]{{sup/9|SV}}}}
 {{Movefoot|Ghost|1}}
 
+===In {{g|Champions}}===
+{{Movehead/Champions|Ghost}}
+{{Moveentry/Champions|0036|Clefable|type=Fairy|✔}}
+{{Moveentry/Champions|0038|Ninetales|type=Fire|✔}}
+{{Moveentry/Champions|0040|Wigglytuff|type=Normal|type2=Fairy|✔}}
+{{Moveentry/Champions|0053|Persian|type=Normal|✔}}
+{{Moveentry/Champions|0053|formsig=A|Persian|form=Alolan Form|type=Dark|✔}}
+{{Moveentry/Champions|0065|Alakazam|type=Psychic|✔}}
+{{Moveentry/Champions|0080|Slowbro|type=Water|type2=Psychic|✔}}
+{{Moveentry/Champions|0080|formsig=G|Slowbro|type=Poison|type2=Psychic|form=Galarian Form|✔}}
+{{Moveentry/Champions|0094|Gengar|type=Ghost|type2=Poison|✔|STAB='''}}
+{{Moveentry/Champions|0115|Kangaskhan|type=Normal|✔}}
+{{Moveentry/Champions|0122|Mr. Mime|type=Psychic|type2=Fairy|✔}}
+{{Moveentry/Champions|0128|Tauros|type=Normal|✔}}
+{{Moveentry/Champions|0134|Vaporeon|type=Water|✔}}
+{{Moveentry/Champions|0135|Jolteon|type=Electric|✔}}
+{{Moveentry/Champions|0136|Flareon|type=Fire|✔}}
+{{Moveentry/Champions|0143|Snorlax|type=Normal|✔}}
+{{Moveentry/Champions|0157|Typhlosion|type=Fire|✔}}
+{{Moveentry/Champions|0157|formsig=H|Typhlosion|type=Fire|type2=Ghost|form=Hisuian Form|✔|STAB='''}}
+{{Moveentry/Champions|0196|Espeon|type=Psychic|✔}}
+{{Moveentry/Champions|0197|Umbreon|type=Dark|✔}}
+{{Moveentry/Champions|0199|Slowking|type=Water|type2=Psychic|✔}}
+{{Moveentry/Champions|0199|formsig=G|Slowking|type=Poison|type2=Psychic|form=Galarian Form|✔}}
+{{Moveentry/Champions|0211|Qwilfish|type=Water|type2=Poison|✔}}
+{{Moveentry/Champions|0229|Houndoom|type=Dark|type2=Fire|✔}}
+{{Moveentry/Champions|0282|Gardevoir|type=Psychic|type2=Fairy|✔}}
+{{Moveentry/Champions|0302|Sableye|type=Dark|type2=Ghost|✔|STAB='''}}
+{{Moveentry/Champions|0303|Mawile|type=Steel|type2=Fairy|✔}}
+{{Moveentry/Champions|0308|Medicham|type=Fighting|type2=Psychic|✔}}
+{{Moveentry/Champions|0317|Swalot|type=Poison|✔}}
+{{Moveentry/Champions|0326|Grumpig|type=Psychic|✔}}
+{{Moveentry/Champions|0335|Zangoose|type=Normal|✔}}
+{{Moveentry/Champions|0351|Castform|type=Normal|✔}}
+{{Moveentry/Champions|0352|Kecleon|type=Normal|✔}}
+{{Moveentry/Champions|0354|Banette|type=Ghost|✔|STAB='''}}
+{{Moveentry/Champions|0358|Chimecho|type=Psychic|✔}}
+{{Moveentry/Champions|0359|Absol|type=Dark|✔|STAB=''}}
+{{Moveentry/Champions|0362|Glalie|type=Ice|✔}}
+{{Moveentry/Champions|0376|Metagross|type=Steel|type2=Psychic|✔}}
+{{Moveentry/Champions|0380|Latias|type=Dragon|type2=Psychic|✔}}
+{{Moveentry/Champions|0381|Latios|type=Dragon|type2=Psychic|✔}}
+{{Moveentry/Champions|0407|Roserade|type=Grass|type2=Poison|✔}}
+{{Moveentry/Champions|0428|Lopunny|type=Normal|✔}}
+{{Moveentry/Champions|0442|Spiritomb|type=Ghost|type2=Dark|✔|STAB='''}}
+{{Moveentry/Champions|0448|Lucario|type=Fighting|type2=Steel|✔}}
+{{Moveentry/Champions|0454|Toxicroak|type=Poison|type2=Fighting|✔}}
+{{Moveentry/Champions|0460|Abomasnow|type=Grass|type2=Ice|✔}}
+{{Moveentry/Champions|0461|Weavile|type=Dark|type2=Ice|✔}}
+{{Moveentry/Champions|0470|Leafeon|type=Grass|✔}}
+{{Moveentry/Champions|0471|Glaceon|type=Ice|✔}}
+{{Moveentry/Champions|0474|Porygon-Z|type=Normal|✔}}
+{{Moveentry/Champions|0475|Gallade|type=Psychic|type2=Fighting|✔}}
+{{Moveentry/Champions|0478|Froslass|type=Ice|type2=Ghost|✔|STAB='''}}
+{{Moveentry/Champions|0479|Rotom|type=Electric|type2=Ghost|form=All available forms|✔|STAB='''}}
+{{Moveentry/Champions|0505|Watchog|type=Normal|✔}}
+{{Moveentry/Champions|0510|Liepard|type=Dark|✔}}
+{{Moveentry/Champions|0518|Musharna|type=Psychic|✔}}
+{{Moveentry/Champions|0531|Audino|type=Normal|✔}}
+{{Moveentry/Champions|0547|Whimsicott|type=Grass|type2=Fairy|✔}}
+{{Moveentry/Champions|0563|Cofagrigus|type=Ghost|✔|STAB='''}}
+{{Moveentry/Champions|0571|Zoroark|type=Dark|✔}}
+{{Moveentry/Champions|0571|formsig=H|Zoroark|type=Normal|type2=Ghost|form=Hisuian Form|✔|STAB='''}}
+{{Moveentry/Champions|0579|Reuniclus|type=Psychic|✔}}
+{{Moveentry/Champions|0609|Chandelure|type=Ghost|type2=Fire|✔|STAB='''}}
+{{Moveentry/Champions|0623|Golurk|type=Ground|type2=Ghost|✔|STAB='''}}
+{{Moveentry/Champions|0655|Delphox|type=Fire|type2=Psychic|✔}}
+{{Moveentry/Champions|0678|Meowstic|type=Psychic|form=All forms|✔}}
+{{Moveentry/Champions|0681|Aegislash|type=Steel|type2=Ghost|✔|STAB='''}}
+{{Moveentry/Champions|0691|Dragalge|type=Poison|type2=Dragon|✔}}
+{{Moveentry/Champions|0693|Clawitzer|type=Water|✔}}
+{{Moveentry/Champions|0700|Sylveon|type=Fairy|✔}}
+{{Moveentry/Champions|0709|Trevenant|type=Ghost|type2=Grass|✔|STAB='''}}
+{{Moveentry/Champions|0711|Gourgeist|type=Ghost|type2=Grass|form=All forms|✔|STAB='''}}
+{{Moveentry/Champions|0715|Noivern|type=Flying|type2=Dragon|✔}}
+{{Moveentry/Champions|0724|Decidueye|type=Grass|type2=Ghost|✔|STAB='''}}
+{{Moveentry/Champions|0730|Primarina|type=Water|type2=Fairy|✔}}
+{{Moveentry/Champions|0765|Oranguru|type=Normal|type2=Psychic|✔}}
+{{Moveentry/Champions|0766|Passimian|type=Fighting|✔|STAB='''}}
+{{Moveentry/Champions|0778|Mimikyu|type=Ghost|type2=Fairy|✔|STAB='''}}
+{{Moveentry/Champions|0780|Drampa|type=Normal|type2=Dragon|✔}}
+{{Moveentry/Champions|0815|Cinderace|type=Fire|✔}}
+{{Moveentry/Champions|0818|Inteleon|type=Water|✔}}
+{{Moveentry/Champions|0828|Thievul|type=Dark|✔}}
+{{Moveentry/Champions|0855|Polteageist|type=Ghost|form=All forms|✔|STAB='''}}
+{{Moveentry/Champions|0858|Hatterene|type=Psychic|type2=Fairy|✔}}
+{{Moveentry/Champions|0863|Perrserker|type=Steel|✔}}
+{{Moveentry/Champions|0866|Mr. Rime|type=Ice|type2=Psychic|✔|STAB='''}}
+{{Moveentry/Champions|0867|Runerigus|type=Ground|type2=Ghost|✔|STAB='''}}
+{{Moveentry/Champions|0876|Indeedee|form=All forms|type=Psychic|type2=Normal|✔}}
+{{Moveentry/Champions|0887|Dragapult|type=Dragon|type2=Ghost|✔|STAB='''}}
+{{Moveentry/Champions|0899|Wyrdeer|type=Normal|type2=Psychic|✔}}
+{{Moveentry/Champions|0902|Basculegion|type=Water|type2=Ghost|form=All forms|✔|STAB='''}}
+{{Moveentry/Champions|0903|Sneasler|type=Fighting|type2=Poison|✔}}
+{{Moveentry/Champions|0904|Overqwil|type=Dark|type2=Poison|✔}}
+{{Moveentry/Champions|0908|Meowscarada|type=Grass|type2=Dark|✔}}
+{{Moveentry/Champions|0911|Skeledirge|type=Fire|type2=Ghost|✔|STAB='''}}
+{{Moveentry/Champions|0936|Armarouge|type=Fire|type2=Psychic|✔}}
+{{Moveentry/Champions|0937|Ceruledge|type=Fire|type2=Ghost|✔|STAB='''}}
+{{Moveentry/Champions|0956|Espathra|type=Psychic|✔}}
+{{Moveentry/Champions|0972|Houndstone|type=Ghost|✔|STAB='''}}
+{{Moveentry/Champions|0979|Annihilape|type=Fighting|type2=Ghost|✔|STAB='''}}
+{{Moveentry/Champions|0981|Farigiraf|type=Normal|type2=Psychic|✔}}
+{{Moveentry/Champions|1000|Gholdengo|type=Steel|type2=Ghost|✔|STAB='''}}
+{{Moveentry/Champions|1013|Sinistcha|type=Grass|type2=Ghost|form=All forms|✔|STAB='''}}
+{{Movefoot/Champions|Ghost}}
+
 ==In other games==
-===Pokémon Mystery Dungeon series===
-Shadow Ball inflicts damage and may lower the enemy's Special Defense by one stage.
-
-Erroneously, in Japanese version of Explorers of Time and Darkness, this move instead affected the target's Defense.
-
-{{MDMoveheader|type=ghost}}
-{{MDMoveRow|game=RB|pow=16|pp=10|acc=88%|range=10 tiles away|target=All|cuts=Yes}}
-{{MDMoveRow|game=TDS|pow=16|pp=10|acc=83.6%|range=10 tiles away|target=All|cuts=Yes}}
-{{MDMoveRow|game=BSL|pow=16|pp=10|acc=83.6%|range=10 tiles away|target=All|cuts=Yes}}
-{{MDMoveRow|game=GTI|pow=15|powmax=99|pp=15|ppmax=50|acc=85%|accmax=98%|range=10 tiles away|target=All|cuts=Yes}}
-{{MDMoveRow|game=SMD|pow=15|powmax=50|pp=12|ppmax=30|acc=85%|accmax=98%|range=4 tiles away|target=Enemy|cuts=Yes}}
-{{MDMoveRow|game=RTDX|pow=15|powmax=?|pp=12|ppmax=?|acc=85%|accmax=?%|range=4 tiles away|target=Enemy|cuts=Yes}}
-{{MDMovefoot|type=ghost|RB=yes|TDS=yes|BSL=yes|GTI=yes|SMD=yes|RTDX=yes}}
-
-===[[Super Smash Bros.]] series===
-{{sbw|Shadow Ball}} is {{SSB|Mewtwo}}'s standard special move. It is chargeable and moves in a zigzag fashion. Mewtwo holds its hands the same way it does in ''[[M01|Mewtwo Strikes Back]]'' when forming a Shadow Ball, but the ball itself has a unique design. The blue color of the ball resembles how it looks in {{game2|Gold|Silver|Crystal}}. In [[Super Smash Bros. Melee]], while Mewtwo charges, any enemy that touches the charging Shadow Ball gets damaged. This was changed in [[Super Smash Bros. for Nintendo 3DS/Wii U]], where it no longer can damage opponents while charging. Mewtwo also uses Shadow Ball on its opponents when {{sbw|throw}}ing them {{sbw|Forward throw|forwards}}.
-
-{{SSB|Lucario}}, who debuted in [[Super Smash Bros. Brawl]], uses {{sbw|Aura Sphere}}, which functions similarly.
-
 ===[[Pokémon Conquest]]===
 {{Conquestmove
 |type=Ghost
@@ -595,10 +684,10 @@ Erroneously, in Japanese version of Explorers of Time and Darkness, this move in
 |energy=50
 |duration=3
 |damage_window=2.4 - 2.8
-|pow_trainer=100
+|pow_trainer=90
 |energy_trainer=50
-|users={{MSP/GO|0019A|Rattata|Alolan Form}}{{MSP/GO|0042|Golbat}}{{MSP/GO|0063|Abra}}{{MSP/GO|0064|Kadabra}}{{MSP/GO|0065|Alakazam}}{{MSP/GO|0093|Haunter}}{{MSP/GO|0094|Gengar}}{{MSP/GO|0097|Hypno}}{{MSP/GO|0105A|Marowak|Alolan Form}}{{MSP/GO|0110|Weezing}}{{MSP/GO|0122|Mr. Mime}}{{MSP/GO|0157H|Typhlosion|Hisuian Form}}{{MSP/GO|0164|Noctowl}}{{MSP/GO|0169|Crobat}}{{MSP/GO|0174|Igglybuff}}{{MSP/GO|0199G|Slowking|Galarian Form}}{{MSP/GO|0211H|Qwilfish|Hisuian Form}}{{MSP/GO|0243|Raikou}}{{MSP/GO|0282|Gardevoir}}{{MSP/GO|0291|Ninjask}}{{MSP/GO|0325|Spoink}}{{MSP/GO|0326|Grumpig}}{{MSP/GO|0354|Banette}}{{MSP/GO|0358|Chimecho}}{{MSP/GO|0361|Snorunt}}{{MSP/GO|0362|Glalie}}{{MSP/GO|0425|Drifloon}}{{MSP/GO|0426|Drifblim}}{{MSP/GO|0429|Mismagius}}{{MSP/GO|0433|Chingling}}{{MSP/GO|0442|Spiritomb}}{{MSP/GO|0448|Lucario}}{{MSP/GO|0454|Toxicroak}}{{MSP/GO|0463|Lickilicky}}{{MSP/GO|0478|Froslass}}{{MSP/GO|0487O|Giratina|Origin Forme}}{{MSP/GO|0491|Darkrai}}{{MSP/GO|0562|Yamask}}{{MSP/GO|0563|Cofagrigus}}{{MSP/GO|0570H|Zorua}}{{MSP/GO|0571H|Zoroark}}{{MSP/GO|0579|Reuniclus}}{{MSP/GO|0593|Jellicent}}{{MSP/GO|0609|Chandelure}}{{MSP/GO|0630|Mandibuzz}}{{MSP/GO|0678 f|Meowstic|Female}}{{MSP/GO|0681|Aegislash}}{{MSP/GO|0708|Phantump}}{{MSP/GO|0709|Trevenant}}{{MSP/GO|0711|Gourgeist}}{{MSP/GO|0720|Hoopa|Confined}}{{MSP/GO|0720U|Hoopa|Unbound}}{{MSP/GO|0769|Sandygast}}{{MSP/GO|0770|Palossand}}{{MSP/GO|0781|Dhelmise}}{{MSP/GO|0792|Lunala}}{{MSP/GO|0806|Blacephalon}}{{MSP/GO|0818|Inteleon}}{{MSP/GO|0854|Sinistea}}{{MSP/GO|0855|Polteageist}}{{MSP/GO|0864|Cursola}}{{MSP/GO|0867|Runerigus}}{{MSP/GO|0876|Indeedee}}{{MSP/GO|0886|Drakloak}}{{MSP/GO|0887|Dragapult}}{{MSP/GO|904|Overqwil}}{{MSP/GO|0911|Skeledirge}}{{MSP/GO|0937|Ceruledge}}{{MSP/GO|0971|Greavard}}{{MSP/GO|0972|Houndstone}}{{MSP/GO|0979|Annihilape}}{{MSP/GO|0999|Gimmighoul}}{{MSP/GO|1000|Gholdengo}}{{MSP/GO|1012|Poltchageist}}{{MSP/GO|1013|Sinistcha}}
-|elite_users={{MSP/GO|0150|Mewtwo}}{{MSP/GO|0196|Espeon}}{{MSP/GO|0477|Dusknoir}}
+|users={{MSP/GO|0019A|Rattata|Alolan Form}}{{MSP/GO|0042|Golbat}}{{MSP/GO|0063|Abra}}{{MSP/GO|0064|Kadabra}}{{MSP/GO|0065|Alakazam}}{{MSP/GO|0093|Haunter}}{{MSP/GO|0094|Gengar}}{{MSP/GO|0097|Hypno}}{{MSP/GO|0105A|Marowak|Alolan Form}}{{MSP/GO|0110|Weezing}}{{MSP/GO|0122|Mr. Mime}}{{MSP/GO|0157H|Typhlosion|Hisuian Form}}{{MSP/GO|0164|Noctowl}}{{MSP/GO|0169|Crobat}}{{MSP/GO|0174|Igglybuff}}{{MSP/GO|0178|Xatu}}{{MSP/GO|0199G|Slowking|Galarian Form}}{{MSP/GO|0211|Qwilfish}}{{MSP/GO|0211H|Qwilfish|Hisuian Form}}{{MSP/GO|0243|Raikou}}{{MSP/GO|0282|Gardevoir}}{{MSP/GO|0291|Ninjask}}{{MSP/GO|0314|Illumise}}{{MSP/GO|0325|Spoink}}{{MSP/GO|0326|Grumpig}}{{MSP/GO|0344|Claydol}}{{MSP/GO|0354|Banette}}{{MSP/GO|0358|Chimecho}}{{MSP/GO|0361|Snorunt}}{{MSP/GO|0362|Glalie}}{{MSP/GO|0425|Drifloon}}{{MSP/GO|0426|Drifblim}}{{MSP/GO|0428|Lopunny}}{{MSP/GO|0429|Mismagius}}{{MSP/GO|0433|Chingling}}{{MSP/GO|0442|Spiritomb}}{{MSP/GO|0448|Lucario}}{{MSP/GO|0454|Toxicroak}}{{MSP/GO|0463|Lickilicky}}{{MSP/GO|0478|Froslass}}{{MSP/GO|0487O|Giratina|Origin Forme}}{{MSP/GO|0491|Darkrai}}{{MSP/GO|0562|Yamask}}{{MSP/GO|0563|Cofagrigus}}{{MSP/GO|0570H|Zorua}}{{MSP/GO|0571H|Zoroark}}{{MSP/GO|0579|Reuniclus}}{{MSP/GO|0593|Jellicent}}{{MSP/GO|0609|Chandelure}}{{MSP/GO|0630|Mandibuzz}}{{MSP/GO|0678 f|Meowstic|Female}}{{MSP/GO|0681|Aegislash}}{{MSP/GO|0700|Sylveon}}{{MSP/GO|0708|Phantump}}{{MSP/GO|0709|Trevenant}}{{MSP/GO|0711|Gourgeist}}{{MSP/GO|0720|Hoopa|Confined}}{{MSP/GO|0720U|Hoopa|Unbound}}{{MSP/GO|0769|Sandygast}}{{MSP/GO|0770|Palossand}}{{MSP/GO|0781|Dhelmise}}{{MSP/GO|0792|Lunala}}{{MSP/GO|0806|Blacephalon}}{{MSP/GO|0818|Inteleon}}{{MSP/GO|0854|Sinistea}}{{MSP/GO|0855|Polteageist}}{{MSP/GO|0867|Runerigus}}{{MSP/GO|0876|Indeedee}}{{MSP/GO|0886|Drakloak}}{{MSP/GO|0887|Dragapult}}{{MSP/GO|0897|Spectrier}}{{MSP/GO|0898S|Calyrex|Shadow Rider Form}}{{MSP/GO|904|Overqwil}}{{MSP/GO|0911|Skeledirge}}{{MSP/GO|0937|Ceruledge}}{{MSP/GO|0971|Greavard}}{{MSP/GO|0972|Houndstone}}{{MSP/GO|0979|Annihilape}}{{MSP/GO|0999|Gimmighoul}}{{MSP/GO|1000|Gholdengo}}{{MSP/GO|1012|Poltchageist}}{{MSP/GO|1013|Sinistcha}}{{MSP/GO|1025|Pecharunt}}
+|elite_users={{MSP/GO|0150|Mewtwo}}{{MSP/GO|0196|Espeon}}{{MSP/GO|0399|Bidoof}}{{MSP/GO|0477|Dusknoir}}
 |snapshot_users={{MSP/GO|0235|Smeargle}}
 }}
 
@@ -611,26 +700,18 @@ Erroneously, in Japanese version of Explorers of Time and Darkness, this move in
 ** '''Energy cost''': 33 → 50
 ** '''Duration''': 3.08 → 3 seconds
 ** '''Damage window''': 2.3 - 2.6 → 2.4 - 2.8 seconds
-;Trainer Battles
-* '''December 2, 2025'''
-'''Energy cost''': 55 → 50
 
-==={{g|Rumble Rush}}===
-{{RumbleRushPhysicalAttack|move=Shadow Ball|type=Ghost
-|stars=4
-|pow=47.13385
-|charge=0.68
-|range=Projectile
-|hits=1
-|projectiles=1
-|crit=1.5
-|effect=May lower foe's Defense}}
+;Trainer Battles
+* '''December 2, 2025'''<ref name="go-battle-league-precious-paths">[https://pokemongo.com/news/go-battle-league-precious-paths GO Battle League: Precious Paths Update]</ref>
+** '''Energy cost''': 55 → 50
+* '''September 8, 2026'''<ref name="go-battle-league-twilight-trails">[https://pokemongo.com/news/go-battle-league-twilight-trails GO Battle League: Twilight Trails Update]</ref>
+** '''Power''': 100 → 90
 
 ===[[Pokémon Masters EX]]===
 {| class="roundy" style="margin:auto; background:#{{ghost color}}; border:3px solid #{{ghost color dark}}; text-align:center; width:80%"
 |- style="background: #{{ghost color light}}"
 ! style="{{roundytl|5px}}" | Name
-! {{color2|000|Damage category|Category}}
+! {{color2|000|Move category|Category}}
 ! Move gauge cost
 ! MP<br>(uses)
 ! Base {{color2|000|power}}
@@ -651,7 +732,7 @@ Erroneously, in Japanese version of Explorers of Time and Darkness, this move in
 | rowspan=2 | An opponent
 | rowspan=2 | —
 | rowspan=2 | Has a chance (20%) of lowering the target's Sp. Def by one stat rank.
-|{{sync|Agatha|Gengar}}<hr>{{sync|Shauntal|Chandelure}}<hr>{{sync|Giovanni|Mewtwo}}<hr>{{sync|Fantina|Mismagius}}<hr>{{sync|Morty|Drifblim}}<hr>{{sync|Allister|Gengar}}<hr>{{sync|Cynthia|Giratina|Renegade|sygna=y}}<hr>{{sync|Helena|Haunter|Hex Maniac}}<hr>{{sync|Victor|Spectrier}}<hr>{{sync|Wallace|Blacephalon|New Year's 2024}}<hr>{{sync|Rachel|Gimmighoul}} <small>({{form|Gimmighoul|Roaming Form}})</small><hr>{{sync|Sawyer|Gimmighoul}} <small>({{form|Gimmighoul|Chest Form}})</small><hr>{{sync|Volo|Giratina|Alt.}}<hr>{{sync/player|egg|Gastly/Haunter/Gengar}} <small>(Strike/tech roles only)</small><hr>Users of {{m|Metronome}} <small>(small chance)</small>
+|{{sync|Agatha|Gengar}}<hr>{{sync|Shauntal|Chandelure}}<hr>{{sync|Giovanni|Mewtwo}}<hr>{{sync|Fantina|Mismagius}}<hr>{{sync|Morty|Drifblim}}<hr>{{sync|Allister|Gengar}}<hr>{{sync|Cynthia|Giratina|Renegade|sygna=y}}<hr>{{sync|Helena|Haunter|Hex Maniac}}<hr>{{sync|Victor|Spectrier}}<hr>{{sync|Wallace|Blacephalon|New Year's 2024}}<hr>{{sync|Rachel|Gimmighoul}} <small>({{form|Gimmighoul|Roaming Form}})</small><hr>{{sync|Sawyer|Gimmighoul}} <small>({{form|Gimmighoul|Chest Form}})</small><hr>{{sync|Volo|Giratina|Alt.}}<hr>{{sync|Arezu|Basculegion|Summer 2026}}<hr>{{sync/player|egg|Gastly/Haunter/Gengar}} <small>(Strike/tech roles only)</small><hr>Users of {{m|Metronome}} <small>(small chance)</small>
 |- style="background:#{{white color light}}"
 | 4
 | 148
@@ -711,7 +792,7 @@ Never misses. Reduces all of the MP for this move. The more MP reduced, the grea
 ! colspan=12 |{{color2|fff|Sync move|Sync moves}}
 |- style="background: #{{ghost color light}}"
 ! Name
-! {{color2|000|Damage category|Category}}
+! {{color2|000|Move category|Category}}
 ! colspan=2 | State
 ! Base {{color2|000|power}}
 ! Max {{color2|000|power}}
@@ -746,12 +827,42 @@ Notes:
 * '''Soulful Dancer Shadow Ball:'''
 ** Unlike some [[sync move]]s, this attack could not be raised to {{6EX}} since its release date (of March 19, 2020) until 1011 days later (on December 25, 2022).
 
-==={{g|UNITE}}===
-In Pokémon UNITE, Shadow Ball is {{p|Gengar}}'s and {{p|Hoopa}}'s first move.
+===[[Pokémon Mystery Dungeon series]]===
+Shadow Ball inflicts damage and may lower the enemy's Special Defense by one stage.
 
-Gengar can obtain the move by reaching level 7 as {{p|Haunter}} and upgrading {{m|Will-O-Wisp}} into it instead of {{m|Sludge Bomb}}. The user hurls a shadowy ball forward in a line – damaging, slowing, and reducing the Special Defense of enemies hit. This ball pierces through wild Pokémon. At level 13, its damage increases.
+Erroneously, in the Japanese version of [[Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness|Explorers of Time and Darkness]], this move instead lowers the target's Defense.
 
-Hoopa can obtain the move by upgrading {{m|Astonish}} at level 6 into it instead of {{m|Phantom Force}}. The move has the user unleash a shadowy blob in front of itself, dealing damage to opposing Pokémon it hits and decreasing their movement speed and Sp. Def for a short time. If the user then hits the same opposing Pokémon with a move or boosted attack within a set amount of time, it deals additional damage to the opposing Pokémon and leaves them unable to act for a short time. When using this move, if there is a nearby ally Pokémon linked by Trick, this move will also unleash a shadowy blob at the same target from that ally’s location. At level 12, the shadowy blob will now explode before it disappears. Opposing Pokémon hit by the explosion are affected as if they were hit by the shadowy blob itself. In Unbound form, this move is replaced by {{m|Hyperspace Fury}}.
+{{MDMoveheader|type=ghost}}
+{{MDMoveRow|game=RB|pow=16|pp=10|acc=88%|range=10 tiles away|target=All|cuts=Yes}}
+{{MDMoveRow|game=TDS|pow=16|pp=10|acc=83.6%|range=10 tiles away|target=All|cuts=Yes}}
+{{MDMoveRow|game=BSL|pow=16|pp=10|acc=83.6%|range=10 tiles away|target=All|cuts=Yes}}
+{{MDMoveRow|game=GTI|pow=15|powmax=99|pp=15|ppmax=50|acc=85%|accmax=98%|range=10 tiles away|target=All|cuts=Yes}}
+{{MDMoveRow|game=SMD|pow=15|powmax=50|pp=12|ppmax=30|acc=85%|accmax=98%|range=4 tiles away|target=Enemy|cuts=Yes}}
+{{MDMoveRow|game=RTDX|pow=15|powmax=?|pp=12|ppmax=?|acc=85%|accmax=?%|range=4 tiles away|target=Enemy|cuts=Yes}}
+{{MDMovefoot|type=ghost|RB=yes|TDS=yes|BSL=yes|GTI=yes|SMD=yes|RTDX=yes}}
+
+===[[Pokémon Rumble Rush]]===
+{{RumbleRushPhysicalAttack|move=Shadow Ball|type=Ghost
+|stars=4
+|pow=47.13385
+|charge=0.68
+|range=Projectile
+|hits=1
+|projectiles=1
+|crit=1.5
+|effect=May lower foe's Defense}}
+
+===[[Pokémon UNITE]]===
+{{MoveUNITE/Header|move=Shadow Ball|type=Ghost}}
+{{MoveUNITE|move=Shadow Ball|pokemon=Gengar|level=7|cooldown=4.5|description=Hurls a shadowy blob at the target, decreasing the movement speed and Sp. Def of opposing Pokémon for a short when it hits.|upgradelevel=13|upgrade=Increases damage dealt by this move.}}
+{{MoveUNITE|move=Shadow Ball|pokemon=Hoopa|level=6|cooldown=4.5|description=Has the user unleash a shadowy blob in a forward direction, dealing damage to opposing Pokémon it hits and decreasing their movement speed and Sp. Def for a short time. If the user then hits the same opposing Pokémon with a move or boosted attack within a set amount of time, it deals additional damage to the opposing Pokémon and leaves them unable to act for a short time. When using this move, if there is a nearby ally Pokémon linked by Trick, this move will also unleash a shadowy blob at the same target from that ally's location.|upgradelevel=12|upgrade=The shadowy blob will now explode before it disappears. Opposing Pokémon hit by the explosion are affected as if they were hit by the shadowy blob itself.}}
+{{MoveUNITE|move=Shadow Ball|pokemon=Dragapult|level=7|cooldown=7.5|description=Has the user hurl a shadowy blob in the designated direction, dealing damage to opposing Pokémon it touches and applying a mark to them. If the user attacks marked opposing Pokémon, it deals increased damage to them. The fourth time the user attacks marked opposing Pokémon, the mark is removed, but the damage dealt by the attack is further increased and the user recovers HP. After using this move, the user moves a short distance in a designated direction.|upgradelevel=13|upgrade=Increases the amount of base damage and additional damage dealt.}}
+{{MoveUNITE/Footer}}
+
+===[[Super Smash Bros. series]]===
+{{sbw|Shadow Ball}} is {{SSB|Mewtwo}}'s standard special move. It is chargeable and moves in a zigzag fashion. Mewtwo holds its hands the same way it does in ''[[M01|Mewtwo Strikes Back]]'' when forming a Shadow Ball, but the ball itself has a unique design. The blue color of the ball resembles how it looks in {{game2|Gold|Silver|Crystal}}. In [[Super Smash Bros. Melee]], while Mewtwo charges, any enemy that touches the charging Shadow Ball gets damaged. This was changed in [[Super Smash Bros. for Nintendo 3DS/Wii U]], where it no longer can damage opponents while charging. Mewtwo also uses Shadow Ball on its opponents when {{sbw|throw}}ing them {{sbw|Forward throw|forwards}}.
+
+{{SSB|Lucario}}, who debuted in [[Super Smash Bros. Brawl]], uses {{sbw|Aura Sphere}}, which functions similarly.
 
 ===Description===
 {{movedesc|ghost}}
@@ -766,7 +877,7 @@ Hoopa can obtain the move by upgrading {{m|Astonish}} at level 6 into it instead
 
 ==In animation==
 ===Pokémon animated series===
-{{moveanime|type=ghost|exp=yes|gen=The user forms a black ball out of energy and fires it at the opponent.|image1=Trip Lampent Shadow Ball.png|image1p=Lampent|image2=Ash Gengar Shadow Ball.png|image2p=Gengar|image3=Ursula Flareon Shadow Ball.png|image3p=Flareon|image4=Hamber Dusknoir Shadow Ball.png|image4p=Dusknoir}}
+{{moveanime|type=ghost|exp=yes|gen=The user hurls a shadowy orb at the target to deal damage.|image1=Trip Lampent Shadow Ball.png|image1p=Lampent|image2=Ash Gengar Shadow Ball.png|image2p=Gengar|image3=Ursula Flareon Shadow Ball.png|image3p=Flareon|image4=Hamber Dusknoir Shadow Ball.png|image4p=Dusknoir}}
 {{movep|type=ghost|ms=0150|pkmn=Mewtwo|method=Mewtwo forms a black ball of energy with blue static from between its hands or from only one hand. Mewtwo then shoots it at the opponent; or, two balls of purple and black energy form in each of Mewtwo's hands and it fires them at the opponent. It can also make the ball grow to enormous proportions before throwing it.}}
 {{movemid|type=ghost|user=Mewtwo (M01)|startcode=M01|startname=Mewtwo Strikes Back|notes=Debut}}
 {{movemid|type=ghost|user=Dr. Yung|user1=A mirage Mewtwo|startcode=The Mastermind of Mirage Pokémon}}
@@ -809,7 +920,7 @@ Hoopa can obtain the move by upgrading {{m|Astonish}} at level 6 into it instead
 {{movemid|type=ghost|user=Dominick|user1=Dominick's Swalot|startcode=AG127|startname=From Brags to Riches}}
 {{movep|type=ghost|ms=0275|pkmn=Shiftry|method=Shiftry puts its hands in front of it and a black or black and purple ball of energy forms in front of them. It separates its hands and the ball is launched at the opponent.}}
 {{movemid|type=ghost|user=Tyson (Hoenn)|user1=Tyson's Shiftry|startcode=AG131|startname=At the End of the Fray}}
-{{movemid|type=ghost|user=Spenser|user1=Spenser's Shiftry|startcode=AG164|startname=Ka Boom with a View!}}
+{{movemid|type=ghost|user=Spenser|user1=Spenser's Shiftry|startcode=AG164|startname=Ka Boom With a View!}}
 {{movep|type=ghost|ms=0461|pkmn=Weavile|method=Weavile puts its claws together and creates a dark purple ball of energy in between its hands. It then fires it at the opponent.}}
 {{movemid|type=ghost|user=Kidd Summers|user1=Kidd Summers's two Weavile|startcode=M08|startname=Lucario and the Mystery of Mew}}
 {{movemid|type=ghost|user=Weavile (Pokémon)|user1=Two wild Weavile|startcode=AG185|startname=Duels of the Jungle!}}
@@ -947,88 +1058,103 @@ Hoopa can obtain the move by upgrading {{m|Astonish}} at level 6 into it instead
 {{movemid|type=ghost|user=Sandygast (Pokémon)|user1=A wild Sandygast|startcode=SM022|startname=A Shivering Shovel Search!}}
 {{movep|type=ghost|ms=0770|pkmn=Palossand|method=Palossand forms a ball of black and purple energy with black static around it. It then fires the ball at the opponent.}}
 {{movemid|type=ghost|user=Palossand (Pokémon)|user1=A wild Palossand|startcode=SM022|startname=A Shivering Shovel Search!}}
-{{movep|type=ghost|ms=0802|pkmn=Marshadow|method=Marshadow puts its hands together and forms a black and purple ball of energy with purple static around it. Marshadow then shoots it at the opponent.}}
+{{movep|type=ghost|ms=0802|pkmn=Marshadow|method=Marshadow forms a ball of black and purple energy with purple static around it. It then punches the ball at the opponent.}}
 {{movemid|type=ghost|user=Marshadow (M20)|startcode=M20|startname=I Choose You!}}
 {{movep|type=ghost|ms=0354|pkmn=Banette|method=Banette forms a ball of black and purple energy with black static around it between its hands. It then throws the ball at the opponent.}}
 {{movemid|type=ghost|user=Pokémon Trainer|user1=A Trainer's Banette|startcode=JN110|startname=Narrowing the Chaser Chase!}}
 {{movep|type=ghost|ms=0151|pkmn=Mew|method=Mew forms a ball of black and purple energy with black static around it between its hands. It then throws the ball at the opponent.}}
 {{movemid|type=ghost|user=Mew (anime)|startcode=JN134|startname=In the Palms of our Hands!}}
-{{movep|type=ghost|ms=0979|pkmn=Annihilape|method=Annihilape forms a black orb around one or both of its fists. It then punches the air, firing the orbs at the opponent.}}
-{{movebtm|type=ghost|user=Annihilape (Pokémon)|user1=Three wild Annihilape|startcode=HZ053|startname=Hatenna and the Otherworldly|notes=Debut}}
+{{movep|type=ghost|ms=0979|pkmn=Annihilape|method=Annihilape forms a black and purple orb of energy around one or both of its fists. It then punches the air, firing the orbs at the opponent.}}
+{{movemid|type=ghost|user=Annihilape (Pokémon)|user1=Three wild Annihilape|startcode=HZ053|startname=Hatenna and the Otherworldly}}
+{{movep|type=poison|ms=1025|pkmn=Pecharunt|method=Pecharunt fires a black and purple orb of energy at the opponent.}}
+{{movebtm|type=ghost|user=Pecharunt (game)|user1=Diana's Pecharunt|startcode=HZ136|startname=Stellar Finale}}
 
 ===Pokémon Generations===
-{{moveanime|type=ghost|exp=yes|gen=The user forms a black ball out of energy and fires it at the opponent.|image1=Deoxys Shadow Ball PG.png|image1p=Deoxys|image2=Giratina Altered Forme Shadow Ball PG.png|image2p=Altered Forme Giratina}}
-{{movep|type=ghost|ms=0386A|pkmn=Deoxys|method=Deoxys creates a black and purple ball out of energy in between its tentacles and fires it at the opponent.}}
+{{moveanime|type=ghost|exp=yes|gen=The user hurls a shadowy orb at the target to deal damage.|image1=Deoxys Shadow Ball PG.png|image1p=Attack Forme Deoxys|image2=Giratina Altered Forme Shadow Ball PG.png|image2p=Altered Forme Giratina}}
+{{movep|type=ghost|ms=0386A|pkmn=Deoxys|method=Attack Forme Deoxys creates a black and purple ball of energy in between its tentacles and fires it at the opponent.}}
 {{movemid|type=ghost|user=Player character|user1=Trainer's Deoxys|startcode=PG09|startname=The Scoop|notes=Debut}}
-{{movep|type=ghost|ms=0487|pkmn=Giratina|method=Giratina creates two black and purple balls out of energy in front of its body and fires them at the opponent.}}
+{{movep|type=ghost|ms=0487|pkmn=Giratina|method=Giratina creates two black and purple balls of energy in front of its body and fires them at the opponent.}}
 {{movebtm|type=ghost|user=Giratina (Pokémon)|user1=A wild Giratina|startcode=PG11|startname=The New World}}
 
 ===POKÉTOON===
-{{moveanime|type=ghost|exp=yes|gen=The user forms a black ball out of energy and fires it at the opponent.|image1=Gengar Shadow Ball PT.png|image1p=Gengar}}
-{{movep|type=ghost|ms=0094|pkmn=Gengar|method=Gengar forms a orb of black and purple energy in one of its hands. It then throws the orb at the opponent.}}
-{{movebtm|type=ghost|user=Gengar (Pokémon)|user1=A wild Gengar|startcode=PT16|startname=PT16|notes=Debut}}
+{{moveanime|type=ghost|exp=yes|gen=The user hurls a shadowy orb at the target to deal damage.|image1=Gengar Shadow Ball PT.png|image1p=Gengar}}
+{{movep|type=ghost|ms=0094|pkmn=Gengar|method=Gengar forms an orb of black and purple energy in one of its hands. It then throws the orb at the opponent.}}
+{{movebtm|type=ghost|user=Gengar (Pokémon)|user1=A wild Gengar|startcode=PT16|startname=A Tale of Two Charcadet|notes=Debut}}
 
 ==In the manga==
 ===Ash & Pikachu===
-{{Movemanga|type=ghost|exp=yes|gen=The user fires a dark-colored ball.|image1=Norman Slakoth Shadow Ball AP.png|image1p=Slakoth}}
-{{movep|type=ghost|ms=287|pkmn=Slakoth|method=Slakoth fires a dark-colored ball.}}
+{{Movemanga|type=ghost|exp=yes|gen=The user hurls a shadowy orb at the target to deal damage.|image1=Norman Slakoth Shadow Ball AP.png|image1p=Slakoth}}
+{{movep|type=ghost|ms=0287|pkmn=Slakoth|method=Slakoth fires a shadowy ball of energy from its hands at the opponent.}}
 {{MovebtmManga|type=ghost|user=Norman|user1=Norman's Slakoth|startcode=SP25|startname=I'll Win With My Own Battle Style!!|notes=Debut}}
 
 ===Be the Best! Pokémon B+W===
-{{movemanga|type=ghost|exp=yes|gen=The user fires some shadowy blobs.|image1=Monta Litwick Shadow Ball.png|image1p=Litwick}}
-{{movep|type=ghost|ms=607|pkmn=Litwick|method=Litwick fires shadowy blobs at the opponent.}}
+{{movemanga|type=ghost|exp=yes|gen=The user hurls a shadowy orb at the target to deal damage.|image1=Monta Litwick Shadow Ball.png|image1p=Litwick}}
+{{movep|type=ghost|ms=0607|pkmn=Litwick|method=Litwick fires shadowy blobs at the opponent.}}
 {{movebtmManga|type=ghost|user=Monta|user1=Monta's Litwick|startcode=PBW6|startname=Pokédex Complete!|notes=Debut}}
 
 ===Movie adaptations===
-{{movemanga|type=ghost|exp=yes|gen=The user fires a dark-colored ball.|image1=Giratina Shadow Ball M18 manga.png|image1p=Giratina}}
-{{movep|type=ghost|ms=487|pkmn=Giratina|method=Giratina fires a dark-colored ball.}}
-{{movebtmManga|type=ghost|user=Giratina (Pokémon)|user1=A wild Giratina|startcode=Hoopa and the Clash of Ages (manga)|startname=Hoopa and the Clash of Ages|notes=Debut}}
+{{movemanga|type=ghost|exp=yes|gen=The user hurls a shadowy orb at the target to deal damage.|image1=Houndoom Shadow Ball M16 manga.png|image1p=Houndoom|image2=Giratina Shadow Ball M18 manga.png|image2p=Giratina|image3=Grings Kodai Mismagius Shadow Ball M13 manga.png|image3p=Mismagius|image4=Mewtwo Shadow Ball M22 manga.png|image4p=Mewtwo}}
+{{movep|type=ghost|ms=0429|pkmn=Mismagius|method=Mismagius fires a dark orb of energy from its body at the opponent.}}
+{{movemid|type=ghost|user=Grings Kodai|user1=Grings Kodai's Mismagius|startcode=Zoroark: Master of Illusions (manga)|startname=Zoroark: Master of Illusions|notes=Debut}}
+{{movep|type=ghost|ms=0229|pkmn=Houndoom|method=Houndoom fires a dark orb of energy from its mouth at the opponent.}}
+{{movemid|type=ghost|user=Houndoom (Pokémon)|user1=A wild Houndoom|startcode=Genesect and the Legend Awakened (manga)|startname=Genesect and the Legend Awakened}}
+{{movep|type=ghost|ms=0717|pkmn=Yveltal|method=Yveltal fires a dark orb of energy from its body at the opponent.}}
+{{movemid|type=ghost|user=Yveltal (M17)|startcode=Diancie and the Cocoon of Destruction (manga)|startname=Diancie and the Cocoon of Destruction}}
+{{movep|type=ghost|ms=0487|pkmn=Giratina|method=Giratina fires a dark orb of energy from its mouth at the opponent.}}
+{{movemid|type=ghost|user=Hoopa (anime)|user1=A Giratina summoned by Hoopa|startcode=Hoopa and the Clash of Ages (manga)|startname=Hoopa and the Clash of Ages}}
+{{movep|type=ghost|ms=0150|pkmn=Mewtwo|method=Mewtwo fires multiple dark orbs of energy from its hands at the opponent.}}
+{{movebtmManga|type=ghost|user=Mewtwo (M01)|startcode=Mewtwo Strikes Back—Evolution (manga)|startname=Mewtwo Strikes Back—Evolution}}
 
 ===Phantom Thief Pokémon 7===
-{{Movemanga|type=ghost|exp=yes|gen=The user fires several spheres of energy at the opponent.|image1=Lily Mismagius Shadow Ball P7.png|image1p=Mismagius}}
-{{movep|type=ghost|ms=429|pkmn=Mismagius|method=Mismagius fires several spheres of energy at the opponent.}}
+{{Movemanga|type=ghost|exp=yes|gen=The user hurls shadowy orbs at the target to deal damage.|image1=Lily Mismagius Shadow Ball P7.png|image1p=Mismagius}}
+{{movep|type=ghost|ms=0429|pkmn=Mismagius|method=Mismagius fires several shadowy balls of energy at the opponent.}}
 {{MovebtmManga|type=ghost|user=Lily (Pokémon 7)|user1=Lily's Mismagius|startcode=P7-08|startname=Lily Regains Her Memories!|notes=Debut}}
 
 ===Pocket Monsters Platinum: Aim to Be Battle King!!===
-{{Movemanga|type=ghost|exp=yes|gen=The user fires a spherical dark ball at the opponent.|image1=Drifblim Shadow Ball PBK.png|image1p=Drifblim}}
-{{movep|type=ghost|ms=426|pkmn=Drifblim|method=Drifblim fires a spherical dark ball at the opponent.}}
+{{Movemanga|type=ghost|exp=yes|gen=The user hurls a shadowy orb at the target to deal damage.|image1=Drifblim Shadow Ball PBK.png|image1p=Drifblim}}
+{{movep|type=ghost|ms=0426|pkmn=Drifblim|method=Drifblim fires a shadowy ball of energy at the opponent.}}
 {{MovebtmManga|type=ghost|user=Drifblim (Pokémon)|user1=An Unknown Trainer's Drifblim|startcode=PBK6|startname=The Road to Becoming Battle King!!|notes=Debut}}
 
 ===Pokémon Adventures===
-{{movemanga|type=ghost|exp=yes|gen=The user fires a ball of dark colored energy at the opponent.|image1=Fofo Shadow Ball.png|image1p=Castform|image2=Sird Banette Shadow Ball.png|image2p=Banette|image3=Crystal Shedinja Shadow Ball.png|image3p=Shedinja|image4=Colress Beheeyem Shadow Ball Adventures.png|image4p=Beheeyem}}
-{{movep|type=ghost|ms=092|pkmn=Gastly|method=Gastly releases a dark ball of energy from the front of its mouth at the opponent.}}
+{{movemanga|type=ghost|exp=yes|gen=The user hurls a shadowy orb at the target to deal damage.|image1=Fofo Shadow Ball.png|image1p=Castform|image2=Sird Banette Shadow Ball.png|image2p=Banette|image3=Crystal Shedinja Shadow Ball.png|image3p=Shedinja|image4=Colress Beheeyem Shadow Ball Adventures.png|image4p=Beheeyem}}
+{{movep|type=ghost|ms=0092|pkmn=Gastly|method=Gastly releases a dark ball of energy from the front of its mouth at the opponent.}}
 {{movemid|type=ghost|user=Masked Man|user1=The Masked Man's Gastly|startcode=PS104|startname=The Ariados up There|notes=Debut}}
-{{movep|type=ghost|ms=351|pkmn=Castform|method=Castform releases a dark ball of energy from the front of its body at the opponent.}}
+{{movep|type=ghost|ms=0351|pkmn=Castform|method=Castform releases a dark ball of energy from the front of its body at the opponent.}}
 {{movemid|type=ghost|user=Fofo|user1=Ruby's Fofo|startcode=PS223|startname=I More Than Like You, Luvdisc I}}
-{{movep|type=ghost|ms=354|pkmn=Banette|method=Banette jumps into the air and holds its hands above its head. A black ball of energy then appears in between its hands and Banette slams the ball into the opponent.}}
+{{movep|type=ghost|ms=0354|pkmn=Banette|method=Banette jumps into the air and holds its hands above its head. A black ball of energy then appears in between its hands and Banette slams the ball into the opponent.}}
 {{movemid|type=ghost|user=Sird|user1=Sird's Banette|startcode=PS289|startname=Surprised by Sneasel}}
-{{movep|type=ghost|ms=292|pkmn=Shedinja|method=Shedinja fires a black ball of energy from the front of its body at the opponent.}}
+{{movep|type=ghost|ms=0292|pkmn=Shedinja|method=Shedinja fires a black ball of energy from the front of its body at the opponent.}}
 {{movemid|type=ghost|user=Crystal (Adventures)|user1=Crystal's Shedinja|startcode=PS312|startname=Chipping Away at Regirock}}
-{{movep|type=ghost|ms=302|pkmn=Sableye|method=Sableye extends one of its arms and releases a black ball of energy from it at the opponent.}}
+{{movep|type=ghost|ms=0302|pkmn=Sableye|method=Sableye extends one of its arms and releases a black ball of energy from it at the opponent.}}
 {{movemid|type=ghost|user=Hex Maniac (Trainer class)|user1=Valerie's Sableye|startcode=PS319|startname=Verily Vanquishing Vileplume I}}
-{{movep|type=ghost|ms=356|pkmn=Dusclops|method=Dusclops swings one of its hands to the side, releasing a black orb of energy from the hand at the opponent.}}
+{{movep|type=ghost|ms=0356|pkmn=Dusclops|method=Dusclops swings one of its hands to the side, releasing a black orb of energy from the hand at the opponent.}}
 {{movemid|type=ghost|user=Emerald's Dusclops|startcode=PS321|startname=Cunning Kirlia}}
-{{movep|type=ghost|ms=593F|pkmn=Jellicent|method=Jellicent forms a black orb of energy on the tip of its tentacle and fires it at the opponent.}}
+{{movep|type=ghost|ms=0593F|pkmn=Jellicent|method=Jellicent forms a black orb of energy on the tip of its tentacle and fires it at the opponent.}}
 {{movemid|type=ghost|user=Shauntal|user1=Shauntal's Jellicent|startcode=PS490|startname=A Stormy Time in the Battle Subway}}
-{{movep|type=ghost|ms=606|pkmn=Beheeyem|method=Beheeyem points its hand at its shadow, causing it to extend. A dark orb of energy then fires out of the shadow and strikes the opponent.}}
+{{movep|type=ghost|ms=0606|pkmn=Beheeyem|method=Beheeyem points its hand at its shadow, causing it to extend. A dark orb of energy then fires out of the shadow and strikes the opponent.}}
 {{movebtmManga|type=ghost|user=Colress|user1=Colress's Beheeyem|startcode=PS514|startname=The Tournament Continues}}
 
-* In ''[[PS321|Cunning Kirlia]]'', {{adv|Ruby}}'s {{p|Kirlia}}, [[Rara]], was revealed to know Shadow Ball when she used {{m|Imprison}} to prevent {{adv|Emerald}}'s {{TP|Emerald|Dusclops}} from using the move against her.
+* In ''[[PS321|Cunning Kirlia]]'', {{adv|Ruby}}'s {{p|Kirlia}}, [[Rara]], was revealed to know Shadow Ball when she used {{m|Imprison}} to prevent [[Emerald's Dusclops]] from using the move against her.
 * [[Bruno]]'s {{p|Hitmonlee}} was revealed to know Shadow Ball on the official website, but it has never been shown using the move. Moreover, Hitmonlee is [[Manga move errors|unable to learn Shadow Ball]].
 
 ===Pokémon Diamond and Pearl Adventure!===
-{{movemanga|type=ghost|exp=yes|gen=The user hurls a shadowy ball of energy at the target.|image1=Hareta Misdreavus Shadow Ball.png|image1p=Misdreavus}}
-{{movep|type=ghost|ms=200|pkmn=Misdreavus|method= Misdreavus hurls a shadowy ball of energy from its mouth at the opponent.}}
+{{movemanga|type=ghost|exp=yes|gen=The user hurls a shadowy orb at the target to deal damage.|image1=Hareta Misdreavus Shadow Ball.png|image1p=Misdreavus}}
+{{movep|type=ghost|ms=0200|pkmn=Misdreavus|method= Misdreavus hurls a shadowy ball of energy from its mouth at the opponent.}}
 {{movebtmManga|type=ghost|user=Hareta|user1=Hareta's Misdreavus|startcode=DPA12|startname=A Battle of Wills|notes=Debut}}
 
+===Pokémon Journeys===
+{{movemanga|type=ghost|exp=yes|gen=The user hurls a shadowy orb at the target to deal damage.|image1=Mewtwo Shadow Ball JNM.png|image1p=Mewtwo}}
+{{movep|type=ghost|ms=0150|pkmn=Mewtwo|method=Mewtwo creates an orb of dark energy before its hand fires it at the opponent. It can also alter the size of the orb and make it giant.}}
+{{movebtmManga|type=ghost|user=Mewtwo (M01)|startcode=JNM15|startname=Getting More than You Battled For!|notes=Debut}}
+
 ===Pokémon Mystery Dungeon: Blazing Exploration Team===
-{{movemanga|type=ghost|exp=yes|gen=The user hurls a shadowy ball of energy at the target.|image1=Dusknoir Shadow Ball BET.png|image1p=Dusknoir}}
-{{movep|type=ghost|ms=477|pkmn=Dusknoir|method=Dusknoir forms a shadowy ball of energy in its hands.}}
+{{movemanga|type=ghost|exp=yes|gen=The user hurls a shadowy orb at the target to deal damage.|image1=Dusknoir Shadow Ball BET.png|image1p=Dusknoir}}
+{{movep|type=ghost|ms=0477|pkmn=Dusknoir|method=Dusknoir forms a shadowy ball of energy in its hands.}}
 {{movebtmManga|type=ghost|user=Dusknoir (Explorers of Time, Darkness, and Sky)|user1=A wild Dusknoir|startcode=BET2|startname=Take Back the Time Gears!|notes=Debut}}
 
 ===Pokémon Try Adventure===
-{{Movemanga|type=ghost|exp=yes|gen=The user fires a dark-colored ball.|image1=Cofagrigus Shadow Ball TA.png|image1p=Cofagrigus}}
-{{movep|type=ghost|ms=563|pkmn=Cofagrigus|method=Cofagrigus fires a dark-colored ball.}}
+{{Movemanga|type=ghost|exp=yes|gen=The user hurls a shadowy orb at the target to deal damage.|image1=Cofagrigus Shadow Ball TA.png|image1p=Cofagrigus}}
+{{movep|type=ghost|ms=0563|pkmn=Cofagrigus|method=Cofagrigus fires a shadowy ball of energy from in front of its body at the opponent.}}
 {{MovebtmManga|type=ghost|user=Cofagrigus (Pokémon)|user1=A wild Cofagrigus|startcode=TA42|notes=Debut}}
 
 ==In other generations==
@@ -1081,13 +1207,13 @@ Hoopa can obtain the move by upgrading {{m|Astonish}} at level 6 into it instead
 
 ==Trivia==
 [[File:Cruik Muk Shadow Ball Colo.png|thumb|250px|Muk using Shadow Ball in Colosseum]]
-* Due to Shadow Ball being a [[physical move]] prior to [[Generation IV]], Shadow Ball is the only damaging move to have ever dealt damage in a different [[Damage category|category]] from {{DL|Statistic|Special Defense|the target's defensive stat it lowers}}, excluding [[Max Move]]s.
-* Shadow Ball was [[M01|introduced]] in the {{pkmn|animated series}} prior to the {{pkmn|games}}.
+* Due to Shadow Ball being a [[physical move]] prior to [[Generation IV]], Shadow Ball is the only damaging move to have ever dealt damage in a different [[Move category|category]] from {{DL|Statistic|Special Defense|the target's defensive stat it lowers}}, excluding [[Max Move]]s.
+* Shadow Ball was one of the first [[Generation II]] moves introduced. It was seen being used by {{OBP|Mewtwo|M01}} in ''[[M01|Mewtwo Strikes Back]]'', prior to the release of {{2v2|Gold|Silver}}.
 * In {{g|Colosseum}}, in [[Mt. Battle Area 10]] in Battle Mode Singles as well as in [[Battle Now (Colosseum)|Battle Now]], {{tc|Cooltrainer}} Cruik's {{p|Muk}} knows Shadow Ball, although Muk cannot learn this move until Generation IV.
 * In [[Generation III]] and {{LGPE}}, Shadow Ball was the only Ghost-type move that could be taught via [[TM]].
 ** In [[Generation VIII]], Shadow Ball is the only Ghost-type move that can be taught via [[TR]].
-* Shadow Ball is the only Ghost-type move to change damage categories in the transition from [[Generation III]] to [[Generation IV]].
-** While {{m|Night Shade}} also became a special attack, it is a fixed damage attack and is therefore not affected  by the change in damage category.
+* Shadow Ball is the only Ghost-type move to change categories in the transition from [[Generation III]] to [[Generation IV]].
+** While {{m|Night Shade}} also became a special move, it is a fixed damage attack and was therefore not affected by the change in category.
 
 ==In other languages==
 {{Langtable|color={{ghost color}}|bordercolor={{ghost color dark}}
@@ -1106,8 +1232,8 @@ Hoopa can obtain the move by upgrading {{m|Astonish}} at level 6 into it instead
 |ko=섀도볼 {{tt|''Syaedobol''|Shadow Ball}}
 |no=Skyggeball
 |pl=Kula Cienia{{tt|*|AG036, DP051, DP085-present}}<br>Cień Kuli{{tt|*|DP027, DP079}}<!--<br>Cień Kulisty{{tt|*|EP181, AG027}}<br>Cienista Piłka{{tt|*|EP182}}-->
-|pt_br=Bola Sombria (games, [[XY019]]–present, TCG, manga)<br>Bola das Sombras ([[AG190]], [[DP027]]–[[XY013]])<br>'''Other names:''' <small>Bola Negra{{tt|*|EP183}}, Esfera das Sombras{{tt|*|AG027–AG036}}, Esfera<br>Obscura{{tt|*|HS11, AG044–AG076}}, Bola de Sombra{{tt|*|AG098–AG132}}, Bola das Trevas{{tt|*|AG163–AG167}}</small>
-|pt_eu=Bola Sombra
+|pt_br=Bola Sombria (games, [[XY019]]–present, TCG, manga)<br>Bola das Sombras ([[AG190]]–[[XY013]])<!--<br>Other names: Bola das Trevas ([[AG163]]–[[AG167]]), Bola de Sombra ([[AG098]]–[[AG132]]), Esfera Obscura ([[HS11]], [[AG044]]–[[AG076]]), Esfera das Sombras ([[AG027]]–[[AG036]]), Bola Negra ([[EP181]]–[[EP182]])-->
+|pt_eu=Bola Sombra (<!--[[AG070]], [[AG190]], -->[[DP079]]–present)<br>Bola de Sombra ([[AG027]]<!--–[[AG036]], [[HS11]], [[AG163]]–[[AG167]], [[DP027]]-->–[[DP051]])<!--<br>Other names: Balão Sombra ([[AG044]], [[AG073]]–[[AG132]]), Bola Sombria ([[EP181]]–[[EP182]])-->
 |ro=Bulgărele Umbră
 |ru=Шар Тьмы ''{{tt|Shar T'my|Ball of Darkness}} {{tt|*|Pokémon GO}}''<br>Тёмный Шар ''{{tt|Tëmnyy Shar|Dark Ball}}''
 |sr=Lopta Senke
@@ -1118,6 +1244,9 @@ Hoopa can obtain the move by upgrading {{m|Astonish}} at level 6 into it instead
 |vi=Quả Cầu Bóng Đêm{{tt|*|animated series}}<br>Quả Bóng Bóng Đêm{{tt|*|Adventures}}
 |ca=Bola d'Ombra
 }}
+
+==References==
+{{reflist}}
 {{crunch|ghost}}
 {{Generation II TMs}}
 {{Generation III TMs}}

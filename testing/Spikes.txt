@@ -57,10 +57,11 @@ In [[Pokémon Stadium 2]], if both players are forced to switch-in their last re
 ====Spikes glitch====
 In this generation only, Pokémon fainting from Spikes will not run the regular faint checks until later, meaning that player can potentially end up with a Pokémon with 0HP on the field which hasn't fainted if the game loop doesn't do any further unrelated faint checks later. The easiest way to reproduce this is to have a Pokémon faint to {{m|Perish Song}}, then switch into a Pokémon who immediately faints from Spikes.
 
-===Generations III and IV===
-Spikes can now be set up to three times, each increasing the damage done to the opponent upon switching in. One layer of Spikes will damage the opponent Pokémon by 1/8 (12.5%) of its maximum HP, two layers will deal 1/6 (16.67%), and three layers will deal 1/4 (25%). Any Pokémon with {{a|Levitate}} will also be immune to the damage.
+===Generation III===
+Spikes can now be set up to three times, each increasing the damage done to the opponent upon switching in. One layer of Spikes will damage the opponent Pokémon by {{frac|1|8}} (12.5%) of its maximum HP, two layers will deal {{frac|1|6}} (16.67%), and three layers will deal {{frac|1|4}} (25%). Any Pokémon with {{a|Levitate}} will also be immune to the damage.
 
-The move {{m|Defog}} will remove Spikes around its target. Any Pokémon under the effect of {{m|Magnet Rise}} (if [[Baton Pass (move)|Baton Passed]]) or the {{a|Magic Guard}} Ability are unaffected by the damage. However, Flying and Levitating Pokémon are affected under {{m|Gravity}}, while holding an [[Iron Ball]], or if Baton Passed an {{m|Ingrain}}.
+===Generation IV===
+The move {{m|Defog}} will remove Spikes around its target. Any Pokémon under the effect of {{m|Magnet Rise}} (if {{m|Baton Pass}}ed) or the {{a|Magic Guard}} Ability are unaffected by the damage. However, Flying and [[grounded|ungrounded]] Pokémon are affected under {{m|Gravity}}, while holding an [[Iron Ball]], or if Baton Passed an {{m|Ingrain}}.
 
 ===Generation V===
 Spikes can now be reflected with {{m|Magic Coat}} and the Ability {{a|Magic Bounce}}. Any Pokémon holding an [[Air Balloon]] will be immune to the damage.
@@ -75,6 +76,7 @@ If powered up by a [[Groundium Z]] into Z-Spikes, the user's {{stat|Defense}} st
 ===Generation VIII===
 ====Pokemon Sword and Shield====
 If a Pokémon is holding [[Heavy-Duty Boots]], they are immune to Spikes when entering battle. 
+
 ====Pokémon Legends: Arceus====
 In [[Pokémon Legends: Arceus]], Spikes is a [[physical move]] that deals direct damage with a base power of 40. It also leaves the target with {{status|splinters}} for 4 turns ([[Move mastery|Strong Style]]), 2 turns ([[Move mastery|Agile Style]]), or 3 turns (otherwise).
 
@@ -101,8 +103,11 @@ In [[Pokémon Legends: Arceus]], Spikes is a [[physical move]] that deals direct
 ===Generation IX===
 Using {{m|Ceaseless Edge}} will set up one layer of spikes on the target's side of the field.
 
+Any Pokémon with {{a|Eelevate}} will be immune to the damage.
+
 ====Pokémon Legends: Z-A====
-Like all entry hazard moves reimagined for Z-A, Spikes deploys its projectiles in a fan-shaped area in front of the user. Enemies take damage upon making contact with the caltrops and repeatedly if they stay inside the hazard for an extended period of time. Flying-types, even if they make visible contact, will not take damage from Spikes.{{LegendsZAMove
+Like all entry hazard moves reimagined for Z-A, Spikes deploys its projectiles in a fan-shaped area in front of the user. Enemies take damage upon making contact with the caltrops and repeatedly if they stay inside the hazard for an extended period of time. Flying-types, even if they make visible contact, will not take damage from Spikes.
+{{LegendsZAMove
 |type=Ground
 |damagecategory=Status
 |cooldown=7
@@ -121,6 +126,7 @@ Like all entry hazard moves reimagined for Z-A, Spikes deploys its projectiles i
 {{movedescentry|{{gameabbrev8|LA}}|The user lays a trap of spikes at the target's feet. The spikes left behind by this attack continue to damage the target for several turns.}}
 {{movedescentry|{{gameabbrev9|SV}}|The user lays a trap of spikes at the feet of the opposing team. The spikes will damage opposing Pokémon that switch into battle.}}
 {{movedescentry|{{gameabbrev9|ZA}}|The user lays a trap of sharp spikes in front of itself. The spikes will damage susceptible opposing Pokémon that make contact with them.}}
+{{movedescentry|{{gameabbrevss|CHP}}|Gives the opponent's side the Spikes status.}}
 |}
 |}{{left clear}}
 
@@ -278,6 +284,36 @@ In [[Pokémon Legends: Arceus]], Spikes is a damage-dealing move, so {{p|Gliscor
 {{Moveentry/1|0225|Delibird|type=Ice|type2=Flying|2|Water 1|Field|[[List of PCNY event Pokémon distributions in Generation II#Spikes Delibird|New York City Pokémon Center]]}}
 {{Movefoot|Ground|1}}
 
+===In {{g|Champions}}===
+{{Movehead/Champions|Ground}}
+{{Moveentry/Champions|0053|Persian|type=Normal|−}}
+{{Moveentry/Champions|0053|formsig=A|Persian|form=Alolan Form|type=Dark|−}}
+{{Moveentry/Champions|0205|Forretress|type=Bug|type2=Steel|✔}}
+{{Moveentry/Champions|0211|Qwilfish|type=Water|type2=Poison|✔}}
+{{Moveentry/Champions|0214|Heracross|type=Bug|type2=Fighting|✔}}
+{{Moveentry/Champions|0227|Skarmory|type=Steel|type2=Flying|✔}}
+{{Moveentry/Champions|0362|Glalie|type=Ice|✔}}
+{{Moveentry/Champions|0407|Roserade|type=Grass|type2=Poison|✔}}
+{{Moveentry/Champions|0445|Garchomp|type=Dragon|type2=Ground|✔}}
+{{Moveentry/Champions|0472|Gliscor|type=Ground|type2=Flying|✔}}
+{{Moveentry/Champions|0478|Froslass|type=Ice|type2=Ghost|✔}}
+{{Moveentry/Champions|0545|Scolipede|type=Bug|type2=Poison|✔}}
+{{Moveentry/Champions|0569|Garbodor|type=Poison|✔}}
+{{Moveentry/Champions|0652|Chesnaught|type=Grass|type2=Fighting|✔}}
+{{Moveentry/Champions|0658|Greninja|type=Water|type2=Dark|form=All forms|✔}}
+{{Moveentry/Champions|0660|Diggersby|type=Normal|type2=Ground|✔}}
+{{Moveentry/Champions|0678|Meowstic|type=Psychic|form=Male|−}}
+{{Moveentry/Champions|0707|Klefki|type=Steel|type2=Fairy|✔}}
+{{Moveentry/Champions|0724|formsig=H|Decidueye|type=Grass|type2=Fighting|form=Hisuian Form|−}}
+{{Moveentry/Champions|0768|Golisopod|type=Bug|type2=Water|✔}}
+{{Moveentry/Champions|0863|Perrserker|type=Steel|✔}}
+{{Moveentry/Champions|0871|Pincurchin|type=Electric|✔}}
+{{Moveentry/Champions|0904|Overqwil|type=Dark|type2=Poison|✔}}
+{{Moveentry/Champions|0908|Meowscarada|type=Grass|type2=Dark|✔}}
+{{Moveentry/Champions|0968|Orthworm|type=Steel|✔}}
+{{Moveentry/Champions|0970|Glimmora|type=Rock|type2=Poison|✔}}
+{{Movefoot/Champions|Ground}}
+
 ==In other games==
 ===[[Pokémon Mystery Dungeon series]]===
 Spikes causes the user to create a [[dungeon tile|Spikes]] trap (Spiked Tile prior to {{pkmn|Super Mystery Dungeon}}) underneath them, as long as it is a land tile that is neither stairs nor [[Kecleon Shop]] carpet. The trap also cannot be laid in hallways and the entrance of a room. Any Pokémon that triggers a Spikes trap will lose 15{{sup/md|RB}} / 20{{sup/md|TDS}} / 30{{sup/md|SMD}} HP. 
@@ -289,7 +325,7 @@ Spikes causes the user to create a [[dungeon tile|Spikes]] trap (Spiked Tile pri
 {{MDMoveRow|game=SMD|pp=17|ppmax=40|acc=—%|range=Tile below user|target=Floor}}
 {{MDMovefoot|type=ground|RB=yes|TDS=yes|BSL=yes|SMD=yes|RTDX=yes}}
 
-==={{g|Rumble Rush}}===
+===[[Pokémon Rumble Rush]]===
 {{RumbleRushPhysicalAttack|move=Spikes|type=Ground
 |stars=3
 |pow=47.82716
@@ -363,6 +399,7 @@ Spikes causes the user to create a [[dungeon tile|Spikes]] trap (Spiked Tile pri
 |XD=Spikes XD
 |PBR=Spikes PBR
 }}
+
 ===Spin-off series games===
 {{Movegen
 |type=Ground
@@ -385,8 +422,8 @@ Spikes causes the user to create a [[dungeon tile|Spikes]] trap (Spiked Tile pri
 |it=Punte
 |ko=압정뿌리기 ''{{tt|Apjeong Ppurigi|Set Tacks}}''
 |pl=Kolce<!--{{tt|*|Original series, Diamond and Pearl series onwards}}<br>Atak Ukłucia{{tt|*|Advanced}}-->
-|pt_br=Tachinhas ([[PS136]]–present)<br>Espinhos (early animated series{{specify|which episodes/seasons/series?}}, [[PS115]])
-|pt_eu=Farpas
+|pt_br=Tachinhas ([[PS136]]–present)<br>Espinhos ([[DP184]], [[PS115]])<!--<br>Other names: Pontas de Ferro ([[AG156]]), Ferrões ([[AG008]]), Ferroada ([[EP176]])-->
+|pt_eu=Farpas ([[DP184]])<br>Picos ([[AG156]])<br>Espigão ([[EP176]]–[[AG008]])
 |sr=Šiljci
 |es=Púas
 |es_la=<!--Púas (games, [[DP184]]–present)<br>Agujas ([[AG156]])<br>Espinas ([[AG008]])<br>Picos ([[EP176]])-->

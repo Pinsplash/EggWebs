@@ -64,6 +64,7 @@ If powered up by a [[Grassium Z]] into Z-Leech Seed, all of the user's lowered s
 {{movedescentry|{{gameabbrev4|DPPtHGSS}}{{gameabbrevss|PBR}}|A seed is planted on the foe. It steals some HP from the foe to heal the user on every turn.}}
 {{movedescentry|{{gameabbrev5|BWB2W2}}<br>{{gameabbrev6|XYORAS}}<br>{{gameabbrev7|SMUSUMPE}}<br>{{gameabbrev8|SwShBDSPLA}}<br>{{gameabbrev9|SV}}|A seed is planted on the target. It steals some HP from the target every turn.}}
 {{movedescentry|{{gameabbrev9|ZA}}|The user plants seeds that will slowly but continually absorb HP from targets and restore the user's HP.}}
+{{movedescentry|{{gameabbrevss|Champs}}|Gives the target the Leech Seeded status.}}
 |}
 |}{{left clear}}
 
@@ -201,6 +202,31 @@ If powered up by a [[Grassium Z]] into Z-Leech Seed, all of the user's lowered s
 {{Moveentry/1|0043|Oddish|type=Grass|type2=Poison|1|Grass|Grass|{{DL|List of Japanese event Pokémon distributions in Generation III|Oddish|Egg Pokémon Present}}}}
 {{Movefoot|Grass|1}}
 
+===In {{g|Champions}}===
+{{Movehead/Champions|Grass}}
+{{Moveentry/Champions|0003|Venusaur|type=Grass|type2=Poison|✔}}
+{{Moveentry/Champions|0045|Vileplume|type=Grass|type2=Poison|✔}}
+{{Moveentry/Champions|0154|Meganium|type=Grass|✔}}
+{{Moveentry/Champions|0254|Sceptile|type=Grass|✔}}
+{{Moveentry/Champions|0389|Torterra|type=Grass|type2=Ground|✔}}
+{{Moveentry/Champions|0407|Roserade|type=Grass|type2=Poison|✔}}
+{{Moveentry/Champions|0460|Abomasnow|type=Grass|type2=Ice|✔}}
+{{Moveentry/Champions|0470|Leafeon|type=Grass|✔}}
+{{Moveentry/Champions|0497|Serperior|type=Grass|✔}}
+{{Moveentry/Champions|0512|Simisage|type=Grass|✔}}
+{{Moveentry/Champions|0547|Whimsicott|type=Grass|type2=Fairy|✔}}
+{{Moveentry/Champions|0652|Chesnaught|type=Grass|type2=Fighting|✔}}
+{{Moveentry/Champions|0673|Gogoat|type=Grass|✔}}
+{{Moveentry/Champions|0709|Trevenant|type=Ghost|type2=Grass|✔}}
+{{Moveentry/Champions|0711|Gourgeist|type=Ghost|type2=Grass|form=All forms|✔}}
+{{Moveentry/Champions|0812|Rillaboom|type=Grass|✔}}
+{{Moveentry/Champions|0841|Flapple|type=Grass|type2=Dragon|✔}}
+{{Moveentry/Champions|0842|Appletun|type=Grass|type2=Dragon|✔}}
+{{Moveentry/Champions|0908|Meowscarada|type=Grass|type2=Dark|✔}}
+{{Moveentry/Champions|0930|Arboliva|type=Grass|type2=Normal|✔}}
+{{Moveentry/Champions|0952|Scovillain|type=Grass|type2=Fire|✔}}
+{{Movefoot/Champions|Grass}}
+
 ==In other games==
 ==={{g|Mystery Dungeon series}}===
 Leech Seed targets the enemy in front, inflicting them with {{DL|Status condition (Mystery Dungeon)|Leech Seed}} status condition. The afflicted Pokémon loses 10 HP{{sup/md|RB}}{{sup/md|TDS}} / 5 HP{{sup/md|GTI}}{{sup/md|SMD}} at the end of every second turn, and 10 HP{{sup/md|RB}}{{sup/md|TDS}} or 5 HP{{sup/md|GTI}}{{sup/md|SMD}} will be returned to the Pokémon that inflicted the move. The status lasts for 11-12{{sup/md|RB}}{{sup/md|TDS}} / 6{{sup/md|GTI}}{{sup/md|SMD}} turns, or if the Pokémon that used Leech Seed is defeated. {{type|Grass}} Pokémon cannot become affected by Leech Seed. This move is affected by {{m|Magic Coat}}.
@@ -291,7 +317,7 @@ In {{g|Rumble Rush}}, all [[status move]]s including Leech Seed could only be us
 ===Pokémon: Yeah! I Got Pokémon!===
 {{movemanga|type=grass|exp=yes|gen=The user shots out vines.|image1=Celebi Leech Seed GDZ.png|image1p=Celebi}}
 {{movep|type=grass|ms=251|pkmn=Celebi|method=Vines sprout out of Celebi's back and wrap around the opponent.}}
-{{movebtmManga|type=grass|user=Celebi (Pokémon)|user1=A wild Celebi|startcode=GDZ75|notes=Debut}}
+{{movebtmManga|type=grass|user=Shu|user1=Shu's Celebi|startcode=GDZ75|notes=Debut}}
 
 ==In other generations==
 ===Core series games===

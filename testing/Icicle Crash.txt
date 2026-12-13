@@ -1,35 +1,34 @@
-{{MoveInfobox|
-n=556|
-name=Icicle Crash|
-jname=つららおとし|
-jtrans=Icicle Drop|
-jtranslit=Tsurara Otoshi|
-gameimage=Icicle Crash IX.png{{!}}300px|
-gameimage2=Icicle Crash IX 2.png{{!}}300px|
-type=Ice|
-damagecategory=Physical |
-basepp=10 |
-maxpp=16 |
-power=85 |
-accuracy=90 |
-gen=V|
-bdesc= 30% chance of flinching the opponent.|
-category6=Beautiful |
-appeal6=3 |
-cdesc6=Excites the audience a lot if used last. |
-pokefordex=Icicle%20Crash|
-touches=no |
-protect=yes |
-magiccoat=no |
-snatch=no |
-mirrormove=yes |
-kingsrock=no |
-flag7=no |
-flag8=no |
-sound=no |
-target=anyadjacent |
-footnotes= 
-}}
+{{MoveInfobox
+|n=556
+|name=Icicle Crash
+|jname=つららおとし
+|jtrans=Icicle Drop
+|jtranslit=Tsurara Otoshi
+|gameimage=Icicle Crash IX.png{{!}}300px
+|gameimage2=Icicle Crash IX 2.png{{!}}300px
+|type=Ice
+|damagecategory=Physical
+|basepp=10
+|maxpp=16
+|power=85
+|accuracy=90
+|gen=V
+|bdesc= 30% chance of flinching the opponent.
+|category6=Beautiful
+|appeal6=3
+|cdesc6=Excites the audience a lot if used last.
+|pokefordex=Icicle%20Crash
+|touches=no
+|protect=yes
+|magiccoat=no
+|snatch=no
+|mirrormove=yes
+|kingsrock=no
+|flag7=no
+|flag8=no
+|sound=no
+|target=anyadjacent
+|footnotes=}}
 '''Icicle Crash''' (Japanese: '''つららおとし''' ''Icicle Drop'') is a damage-dealing {{type|Ice}} [[move]] introduced in [[Generation V]].
 
 ==Effect==
@@ -136,15 +135,20 @@ Icicle Crash's base power has been lowered to 80. Instead of causing flinching, 
 {{Moveentry/1|0473|Mamoswine|type=Ice|type2=Ground|1|Field|Field|{{DL|List of local event Pokémon distributions in Generation VI|Arash Ommati's Mamoswine}}|STAB='''}}
 {{Movefoot|Ice|1}}
 
+===In {{g|Champions}}===
+{{Movehead/Champions|Ice}}
+{{Moveentry/Champions|0362|Glalie|type=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0460|Abomasnow|type=Grass|type2=Ice|−|STAB='''}}
+{{Moveentry/Champions|0461|Weavile|type=Dark|type2=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0473|Mamoswine|type=Ice|type2=Ground|✔|STAB='''}}
+{{Moveentry/Champions|0478|Froslass|type=Ice|type2=Ghost|✔|STAB='''}}
+{{Moveentry/Champions|0584|Vanilluxe|type=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0614|Beartic|type=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0713|Avalugg|type=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0998|Baxcalibur|type=Dragon|type2=Ice|✔|STAB='''}}
+{{Movefoot/Champions|Ice}}
+
 ==In other games==
-==={{g|Mystery Dungeon series}}===
-Icicle Crash deals damage and may make the enemy {{DL|Status condition (Mystery Dungeon)|flinch}}. 
-
-{{MDMoveheader|type=ice}}
-{{MDMoveRow|game=GTI|pow=17|powmax=99|pp=13|ppmax=50|acc=85%|accmax=98%|range=Front|target=Enemy|cuts=No}}
-{{MDMoveRow|game=SMD|pow=17|powmax=99|pp=13|ppmax=30|acc=85%|accmax=98%|range=Front|target=Enemy|cuts=No}}
-{{MDMovefoot|type=ice|GTI=yes|SMD=yes|RTDX=yes}}
-
 ===[[Pokémon Conquest]]===
 {{Conquestmove
 |type=Ice
@@ -156,22 +160,11 @@ Icicle Crash deals damage and may make the enemy {{DL|Status condition (Mystery 
 |users={{CSP|614|Beartic}}
 }}
 
-==={{g|Rumble Rush}}===
-{{RumbleRushPhysicalAttack|move=Icicle Crash|type=Ice
-|stars=4
-|pow=53.19283
-|charge=0.74
-|range=Circular (ranged)
-|hits=1
-|projectiles=1
-|crit=1.5
-|effect=May flinch the foe}}
-
 ===[[Pokémon Masters EX]]===
 {| class="roundy" style="margin:auto; background:#{{ice color}}; border:3px solid #{{ice color dark}}; text-align:center; width:80%"
 |- style="background: #{{ice color light}}"
 ! style="{{roundytl|5px}}" | Name
-! {{color2|000|Damage category|Category}}
+! {{color2|000|Move category|Category}}
 ! Move gauge cost
 ! MP<br>(uses)
 ! Base {{color2|000|power}}
@@ -192,7 +185,7 @@ Icicle Crash deals damage and may make the enemy {{DL|Status condition (Mystery 
 | rowspan=2 |An opponent
 | rowspan=2 |—
 | rowspan=2 |Has a chance (30%) of making the target flinch. 
-|{{sync|Steven|Sandslash|Summer 2020}}<hr>{{sync|Nessa|Eiscue|Holiday 2021}}
+|{{sync|Steven|Sandslash|Summer 2020}}<hr>{{sync|Nessa|Eiscue|Holiday 2021}}<hr>{{sync|Cyrus|Weavile}}
 |- style="background:#{{white color light}}"
 |4
 |157
@@ -216,11 +209,27 @@ Icicle Crash deals damage and may make the enemy {{DL|Status condition (Mystery 
 
 The more times Icicle Crash is used before this move is used (up to a maximum of four times), the greater the power of this attack. (This attack powers up by 50% every time the user's Icicle Crash is used. The maximum power-up is 200%.) After using this attack, its power returns to normal. Makes the target flinch.
 |{{sync|Candice|Darmanitan|Palentine's 2024}}
+|- style="background:#{{white color light}}"
+|Icerend Icicle Crash
+{{statustable|Physical}}
+|2
+|—
+|270
+|324
+|—%
+|All opponents
+|Sure Hit
+|'''Activation Condition:''' When your team's sync pair uses a sync move once.
+
+'''Deactivation Condition:''' When this move is used.
+
+Never misses. Makes the target flinch. The power of this move is not lowered even if there are multiple targets.
+|{{sync|Ghetsis|Chien-Pao|sygna=y}}
 |- style="background:#{{ice color dark}}"
 ! colspan=12 |{{color2|fff|Sync move|Sync move}}
 |- style="background: #{{ice color light}}"
 !Name
-!{{color2|000|Damage category|Category}}
+!{{color2|000|Move category|Category}}
 !colspan="2" |State
 !Base {{color2|000|power}}
 !Max {{color2|000|power}}
@@ -229,22 +238,50 @@ The more times Icicle Crash is used before this move is used (up to a maximum of
 !Description
 !Playable {{color2|000|sync pair}}
 |- style="background:#fff"
-| style="{{roundybl|5px}}" rowspan=3 | Too Cool Icicle Crash
-{{statustable|Physical}}
-| colspan=2 | Default<hr>'''6★ EX'''
-| 250
-| 300
-| colspan=2 | An opponent<hr>'''All opponents'''
-| —
-| No additional effect.
-| style="{{roundybr|5px}}" rowspan=3 | {{sync|Steven|Sandslash|Summer 2020}}
+| rowspan=3 | Too Cool Icicle Crash
+| rowspan=3 align="center" style="background:#{{physical color}}"|{{color2|{{physical textcolor}}|Physical move|Physical}}
+| colspan=2 | Default
+| rowspan=3 | 250
+| rowspan=3 | 300
+| colspan=2 | An opponent
+| rowspan=3 | —
+| rowspan=2 | No additional effect.
+| rowspan=3 | {{sync|Steven|Sandslash|Summer 2020}}
+|- style="background:#fff"
+| colspan=2 | '''6★ EX'''
+| colspan=2 rowspan=2 | '''All opponents'''
+|- style="background:#fff"
+| colspan=2 | '''6★ EX with EX role'''
+| '''The first time the user's sync move is used each battle, the sync move countdown is reduced by three.'''
 |}
 Notes:
 * '''Icicle Crash:'''
 ** Description prior to Version 2.10.0 (from June 28, 2021): Has a moderate chance of making the target flinch.
 
-==={{g|UNITE}}===
-In Pokémon UNITE, Icicle Crash is {{p|Mamoswine}}'s first move. It is obtained by evolving into {{p|Piloswine}} at level 5 and upgrading {{m|Ice Shard}} into it instead of {{m|Ice Fang}}. The user drops icicles on the designated location, dealing damage to enemies in the area of effect and decreasing their movement speed for a short time. The final icicle shatters after a set amount of time or when hit by the user's other moves or boosted attacks, dealing damage to enemies in the area of effect and leaving them frozen. If the icicle is shattered by Tackle or High Horsepower, the ground is covered in ice, which increases the movement speed of allies that run over it. At level 11, the final icicle leaves enemies hit unable to act for a short time. 
+===[[Pokémon Mystery Dungeon series]]===
+Icicle Crash deals damage and may make the enemy {{DL|Status condition (Mystery Dungeon)|flinch}}. 
+
+{{MDMoveheader|type=ice}}
+{{MDMoveRow|game=GTI|pow=17|powmax=99|pp=13|ppmax=50|acc=85%|accmax=98%|range=Front|target=Enemy|cuts=No}}
+{{MDMoveRow|game=SMD|pow=17|powmax=99|pp=13|ppmax=30|acc=85%|accmax=98%|range=Front|target=Enemy|cuts=No}}
+{{MDMovefoot|type=ice|GTI=yes|SMD=yes|RTDX=yes}}
+
+===[[Pokémon Rumble Rush]]===
+{{RumbleRushPhysicalAttack|move=Icicle Crash|type=Ice
+|stars=4
+|pow=53.19283
+|charge=0.74
+|range=Circular (ranged)
+|hits=1
+|projectiles=1
+|crit=1.5
+|effect=May flinch the foe}}
+
+===[[Pokémon UNITE]]===
+{{MoveUNITE/Header|move=Icicle Crash|type=Ice}}
+{{MoveUNITE|move=Icicle Crash|pokemon=Mamoswine|level=5|cooldown=8|description=Drops icicles on the designated location, dealing damage to opposing Pokémon in the area of effect and decreasing their movement speed for a short time. The final icicle shatters after a set amount of time or when hit by the user's other moves or boosted attacks, dealing damage to opposing Pokémon in the area of effect and leaving them frozen. If the icicle is shattered by Tackle or High Horsepower, the ground is covered in ice, which increases the movement speed of ally Pokémon that run over it.|upgradelevel=11|upgrade=The final icicle leaves the opposing Pokémon it hits unable to act for a short time.}}
+{{MoveUNITE/Footer}}
+
 ===Description===
 {{movedesc|ice}}
 {{movedescentry|{{gameabbrevss|Conq}}|The user attacks by harshly dropping an icicle onto the target. It may also make the target flinch.}}
@@ -256,22 +293,24 @@ In Pokémon UNITE, Icicle Crash is {{p|Mamoswine}}'s first move. It is obtained 
 ==In animation==
 ===Pokémon animated series===
 {{moveanime|type=ice|exp=yes|gen=The user attacks by crashing large icicles onto the target.|image3=Georgia Beartic Icicle Crash 1.png|image3p=Beartic|image1=Georgia Beartic Icicle Crash 2.png|image1p=Striking the opponent|image2=Indi Darmanitan Icicle Crash 1.png|image2p=Galarian Darmanitan|image4=Indi Darmanitan Icicle Crash 2.png|image4p=Firing}}
-{{movep|ms=614|type=ice|pkmn=Beartic|method=Beartic takes in a deep breath and releases a wind with light blue sparkles from its mouth into the air. Then, small clumps of ice form in the wind and grow longer and larger, forming into sharp icicles. The icicles then rain down onto the opponent.}}
+{{movep|type=ice|ms=0614|pkmn=Beartic|method=Beartic takes in a deep breath and releases a wind with light blue sparkles from its mouth into the air. Then, small clumps of ice form in the wind and grow longer and larger, forming into sharp icicles. The icicles then rain down onto the opponent.}}
 {{movemid|type=ice|user=Georgia's Beartic|startcode=BW033|startname=Iris and Excadrill Against the Dragon Buster!|notes=Debut}}
 {{movemid|type=ice|user=Brycen|user1=Brycen's Beartic|startcode=BW079|startname=Caution: Icy Battle Conditions!}}
 {{movemid|type=ice|user=Rocket Prize Master|user1=Team Rocket's Beartic|startcode=JN008|startname=The Sinnoh Iceberg Race!}}
-{{movep|ms=025Be|type=ice|pkmn=Pikachu|method=Pikachu Belle releases a wind with light blue sparkles from its mouth into the air. Then, small clumps of ice form in the wind and grow longer and larger, forming into sharp icicles. The icicles then rain down onto the opponent.}}
+{{movep|type=ice|ms=025Be|pkmn=Pikachu|method=Pikachu Belle releases a wind with light blue sparkles from its mouth into the air. Then, small clumps of ice form in the wind and grow longer and larger, forming into sharp icicles. The icicles then rain down onto the opponent.}}
 {{movemid|type=ice|user=Cosplay Pikachu|user1=Pikachu Belle|startcode=XY105|notes={{color2|000|Poké TV}} segment}}
-{{movep|type=ice|ms=555G|pkmn=Darmanitan|method=Galarian Darmanitan creates a pink ball of cold air in front of its mouth, causing multiple sharp blue or pink icicles to appear over the opponent and rain down on them.}}
+{{movep|type=ice|ms=0555G|pkmn=Darmanitan|method=Galarian Darmanitan creates a pink ball of cold air in front of its mouth, causing multiple sharp blue or pink icicles to appear over the opponent and rain down on them.}}
 {{movemid|type=ice|user=Sterling|user1=Sterling's Darmanitan|startcode=JN113|startname=Chasing to the Finish!}}
 {{movemid|type=ice|user=Indi|user1=Indi's Darmanitan|startcode=HZ106|startname=The Dusk Ball That Wouldn't Open|notes=Affected by {{color2|000|Laquium}}}}
-{{movep|type=ice|ms=555GZ|pkmn=Darmanitan|method=Zen Mode Galarian Darmanitan causes multiple sharp pink icicles to appear over the opponent and rain down on them.}}
-{{movebtm|type=ice|user=Indi|user1=Indi's Darmanitan|startcode=HZ107|startname=Friends as Two, Me and You|notes=Affected by {{color2|000|Laquium}}}}
+{{movep|type=ice|ms=0555GZ|pkmn=Darmanitan|method=Zen Mode Galarian Darmanitan causes multiple sharp pink icicles to appear over the opponent and rain down on them.}}
+{{movemid|type=ice|user=Indi|user1=Indi's Darmanitan|startcode=HZ107|startname=Friends as Two, Me and You|notes=Affected by {{color2|000|Laquium}}}}
+{{movep|type=ice|ms=1002|pkmn=Chien-Pao|method=Chien-Pao jumps up and causes multiple sharp blue icicles to appear around itself. Then, it fires the icicles at the opponent from above.}}
+{{movebtm|type=ice|user=Chien-Pao (recurring)|user1=A wild Chien-Pao|startcode=HZ155|startname=HZ155}}
 
 ===Animated Pokédex===
-{{moveanime|type=ice|exp=yes|gen=The user attacks by crashing large icicles onto the target.}}
-{{movep|ms=614|type=ice|pkmn=Beartic|method=Beartic takes in a deep breath and releases a wind with light blue sparkles from its mouth into the air. Then, small clumps of ice form in the wind and grow longer and larger, forming into sharp icicles. The icicles then rain down on the opponent.}}
-{{movebtm|type=ice|user=Wild Pokémon|user1=A wild Beartic|startcode=Animated Pokédex|startname=Eiscue|notes=Debut}}
+{{moveanime|type=ice|exp=yes|gen=The user attacks by crashing large icicles onto the target.|image1=Beartic Icicle Crash 1 Animated Pokédex.png|image1p=Beartic|image2=Beartic Icicle Crash 2 Animated Pokédex.png|image2p=Firing}}
+{{movep|ms=0614|type=ice|pkmn=Beartic|method=Beartic takes in a deep breath as icy blue energy gathers in front of its mouth, forming an orb. It then causes icicles to rain down on the opponent.}}
+{{movebtm|type=ice|user=Beartic (Pokémon)|user1=A wild Beartic|startcode=Animated Pokédex|startname=Eiscue|notes=Debut}}
 
 ==In the manga==
 ===Pokémon Adventures===
@@ -281,16 +320,16 @@ In Pokémon UNITE, Icicle Crash is {{p|Mamoswine}}'s first move. It is obtained 
 
 ==In other generations==
 ===Core series games===
-{{Movegen|
-type=Ice|
-genV=Icicle Crash V|
-genVI=Icicle Crash VI|
-genVI2=Icicle Crash VI 2|
-genVII=Icicle Crash VII|
-genVII2=Icicle Crash VII 2
+{{Movegen
+|type=Ice
+|genV=Icicle Crash V
+|genVI=Icicle Crash VI
+|genVI2=Icicle Crash VI 2
+|genVII=Icicle Crash VII
+|genVII2=Icicle Crash VII 2
 }}
-{{Movegen|
-type=Ice|
+{{Movegen
+|type=Ice
 |genVIII=Icicle Crash VIII
 |genVIII2=Icicle Crash VIII 2
 |LA=Icicle Crash LA
@@ -299,15 +338,17 @@ type=Ice|
 }}
 
 ===Spin-off series games===
-{{Movegen|
-type=Ice|
-PMDGTI=Icicle Crash PMD GTI|
-PSMD=Icicle Crash PSMD
+{{Movegen
+|type=Ice
+|PMDGTI=Icicle Crash PMD GTI
+|PSMD=Icicle Crash PSMD
 }}
+
 ==In other languages==
 {{Langtable|color={{ice color}}|bordercolor={{ice color light}}
 |zh_yue=冰柱墜擊 ''{{tt|Bīngchyúh Jeuihgīk|Icicle Crash}}'' {{tt|*|Games}}<br>掉落冰柱 ''{{tt|Diuhlohk Bīngchyúh|Icicle Drop}}'' {{tt|*|Pre-Gen VII Media}}
 |zh_cmn=冰柱墜擊 / 冰柱坠击 ''{{tt|Bīngzhù Zhuìjí / Bīngzhù Zhuìjī|Icicle Crash}}'' {{tt|*|Games}}<br>掉落冰柱 ''{{tt|Diàoluò Bīngzhù|Icicle Drop}}'' {{tt|*|Pre-Gen VII Media}}
+|ca=Atac de Caramells
 |nl=IJspegelkogel
 |fr=Chute Glace
 |de=Eiszapfhagel
@@ -319,7 +360,6 @@ PSMD=Icicle Crash PSMD
 |es_la=Carámbano
 |es_eu=Chuzos
 |vi=Giáng Trụ Đá
-|ca=Caramells
 }}
 
 {{Project Moves and Abilities notice}}

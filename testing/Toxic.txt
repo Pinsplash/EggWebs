@@ -127,6 +127,7 @@ Starting in version 1.3.1 of Pokémon Sword and Shield, the Toxic sure-hit glitc
 {{movedescentry|{{gameabbrev4|DPPtHGSS}}|A move that leaves the target badly poisoned. Its poison damage worsens every turn. <small>(move)</small><br>A move that leaves the foe badly poisoned. This poison damage worsens every turn. <small>(TM)</small>}}
 {{movedescentry|{{gameabbrevss|PBR}}<br>{{gameabbrev5|BWB2W2}}<br>{{gameabbrev6|XYORAS}}<br>{{gameabbrev7|SMUSUMPE}}<br>{{gameabbrev8|SwShBDSPLA}}<br>{{gameabbrev9|SV}}|A move that leaves the target badly poisoned. Its poison damage worsens every turn.}}
 {{movedescentry|{{gameabbrev9|ZA}}|The user badly poisons targets. The poison's damage worsens over time.}}
+{{movedescentry|{{gameabbrevss|Champs}}|Badly poisons the target. If the user is a Poison type, this move will never miss.}}
 |}
 |}{{left clear}}
 
@@ -381,6 +382,43 @@ Starting in version 1.3.1 of Pokémon Sword and Shield, the Toxic sure-hit glitc
 {{Moveentry/2|0969|Glimmet|type=Rock|type2=Poison|1|Mineral|Mineral||✔}}
 {{Movefoot|Poison|2}}
 
+===In {{g|Champions}}===
+{{Movehead/Champions|Poison}}
+| colspan=6 style="text-align: center; background-color: #{{Red color light}}" | '''This move was a near-universal TM until {{color2|000|Sword and Shield}}.<br>Pokémon that were introduced before those games<br>and are not listed here have lost access to this move.'''
+{{Moveentry/Champions|0003|Venusaur|type=Grass|type2=Poison|✔}}
+{{Moveentry/Champions|0015|Beedrill|type=Bug|type2=Poison|✔}}
+{{Moveentry/Champions|0024|Arbok|type=Poison|✔}}
+{{Moveentry/Champions|0045|Vileplume|type=Grass|type2=Poison|✔}}
+{{Moveentry/Champions|0071|Victreebel|type=Grass|type2=Poison|✔}}
+{{Moveentry/Champions|0080|formsig=G|Slowbro|type=Poison|type2=Psychic|form=Galarian Form|✔}}
+{{Moveentry/Champions|0094|Gengar|type=Ghost|type2=Poison|✔}}
+{{Moveentry/Champions|0168|Ariados|type=Bug|type2=Poison|✔}}
+{{Moveentry/Champions|0197|Umbreon|type=Dark|✔}}
+{{Moveentry/Champions|0199|formsig=G|Slowking|type=Poison|type2=Psychic|form=Galarian Form|✔}}
+{{Moveentry/Champions|0211|Qwilfish|type=Water|type2=Poison|✔}}
+{{Moveentry/Champions|0229|Houndoom|type=Dark|type2=Fire|✔}}
+{{Moveentry/Champions|0317|Swalot|type=Poison|✔}}
+{{Moveentry/Champions|0336|Seviper|type=Poison|✔}}
+{{Moveentry/Champions|0407|Roserade|type=Grass|type2=Poison|✔}}
+{{Moveentry/Champions|0442|Spiritomb|type=Ghost|type2=Dark|✔}}
+{{Moveentry/Champions|0454|Toxicroak|type=Poison|type2=Fighting|✔}}
+{{Moveentry/Champions|0472|Gliscor|type=Ground|type2=Flying|✔}}
+{{Moveentry/Champions|0545|Scolipede|type=Bug|type2=Poison|✔}}
+{{Moveentry/Champions|0569|Garbodor|type=Poison|✔}}
+{{Moveentry/Champions|0571|Zoroark|type=Dark|✔}}
+{{Moveentry/Champions|0691|Dragalge|type=Poison|type2=Dragon|✔}}
+{{Moveentry/Champions|0706|Goodra|type=Dragon|✔}}
+{{Moveentry/Champions|0709|Trevenant|type=Ghost|type2=Grass|✔}}
+{{Moveentry/Champions|0748|Toxapex|type=Poison|type2=Water|✔}}
+{{Moveentry/Champions|0758|Salazzle|type=Poison|type2=Fire|✔}}
+{{Moveentry/Champions|0849|Toxtricity|form=All forms|type=Electric|type2=Poison|✔}}
+{{Moveentry/Champions|0903|Sneasler|type=Fighting|type2=Poison|✔}}
+{{Moveentry/Champions|0904|Overqwil|type=Dark|type2=Poison|✔}}
+{{Moveentry/Champions|0939|Bellibolt|type=Electric|✔}}
+{{Moveentry/Champions|0945|Grafaiai|type=Poison|type2=Normal|✔}}
+{{Moveentry/Champions|0970|Glimmora|type=Rock|type2=Poison|✔}}
+{{Movefoot/Champions|Poison}}
+
 ===Special move===
 ====[[Generation IX]]====
 {{Movehead/Special|Poison}}
@@ -414,7 +452,7 @@ In {{g|Rumble Rush}}, all [[status move]]s including Toxic could only be used by
 {| class="roundy" style="margin:auto; background:#{{poison color}}; border:3px solid #{{poison color dark}}; text-align:center; width:80%"
 |- style="background: #{{poison color light}}"
 ! style="{{roundytl|5px}}" | Name
-! {{color2|000|Damage category|Category}}
+! {{color2|000|Move category|Category}}
 ! Move gauge cost
 ! MP<br>(uses)
 ! Base {{color2|000|power}}
@@ -435,7 +473,7 @@ In {{g|Rumble Rush}}, all [[status move]]s including Toxic could only be used by
 |An opponent
 |—
 |Leaves the target badly poisoned.
-|style="{{roundybr|5px}}"|{{sync|Erika|Tangela}}<hr>{{sync|Drasna|Dragalge}}<hr>{{sync|Plumeria|Gengar}}<hr>{{sync|Hilbert|Glaceon}}<hr>{{sync|Lacey|Whimsicott|Fall 2025}}<hr>{{sync|Cress|Simipour}}<hr>{{sync|Rika|Quagsire|Palentine's 2026}} {{shinystar}}<hr>{{sync/player|egg|Tentacool/Tentacruel}} <small>(Tech role only)</small>
+|style="{{roundybr|5px}}"|{{sync|Erika|Tangela}}<hr>{{sync|Drasna|Dragalge}}<hr>{{sync|Plumeria|Gengar}}<hr>{{sync|Hilbert|Glaceon}}<hr>{{sync|Lacey|Whimsicott|Fall 2025}}<hr>{{sync|Cress|Simipour}}<hr>{{sync|Rika|Quagsire|Palentine's 2026}} {{shinystar}}<hr>{{sync|Raifort|Gengar}}<hr>{{sync|Aaron|Dustox}}<hr>{{sync|Mars|Purugly}}<hr>{{sync|Jupiter|Skuntank}}<hr>{{sync|Saturn|Toxicroak}}<hr>{{sync/player|egg|Tentacool/Tentacruel}} <small>(Tech role only)</small><hr>{{sync/player|Poipole}}
 |}
 
 ===Description===
@@ -565,11 +603,13 @@ In {{g|Rumble Rush}}, all [[status move]]s including Toxic could only be used by
 * Toxic is the first move to lose its status as a near-universal TM, with many Pokémon no longer being compatible with the move's returning [[TM06]] in {{g|Brilliant Diamond and Shining Pearl}}.
 ** Also, in Pokémon Brilliant Diamond and Shining Pearl, {{p|Shroomish}} is able to learn Toxic by TM, but its Evolution, {{p|Breloom}} is not. However, Breloom can learn Toxic via [[Move Reminder]].
 ** {{p|Ekans}}, {{p|Arbok}}, {{p|Zubat}}, {{p|Golbat}}, {{p|Grimer}}, and {{p|Muk}} cannot learn Toxic by TM in Pokémon Brilliant Diamond and Shining Pearl, despite learning it by leveling up in Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!.
+** In Brilliand Diamond and Shining Pearl, {{p|Breloom}} and {{p|Vespiquen}} are able to learn Toxic by level-up, but not by TM.
 
 ==In other languages==
 {{Langtable|color={{poison color}}|bordercolor={{poison color dark}}
+|ca=Tòxic{{tt|*|Pokémon Master Journeys: The Series}}
 |zh_yue=劇毒 ''{{tt|Kehkduhk|Acute Poison}}''  {{tt|*|Games}}<br>猛毒素 ''{{tt|Máahngduhksou|Ferocious Poison}}'' {{tt|*|Pre-Gen VII Media}}
-|zh_cmn=劇毒 / 剧毒 ''{{tt|Jùdú|Acute Poison}}'' {{tt|*|Games, Adventures (Jilin Publishing)}}<br>猛毒素 ''{{tt|Měngdúsù|Ferocious Poison}}'' {{tt|*|Pre-Gen VII Media (Taiwan)}}
+|zh_cmn=劇毒 / 剧毒 ''{{tt|Jùdú|Acute Poison}}'' {{tt|*|Games, Adventures (Jilin Fine Arts Press)}}<br>猛毒素 ''{{tt|Měngdúsù|Ferocious Poison}}'' {{tt|*|Pre-Gen VII Media (Taiwan)}}
 |cs=Toxický útok
 |da=Gift
 |nl=Vergiftig

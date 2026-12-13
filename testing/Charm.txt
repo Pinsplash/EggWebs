@@ -292,12 +292,16 @@ If powered up by a [[Fairium Z]] into Z-Charm, the user's {{stat|Defense}} stat 
 {{Moveentry/2|0210|Granbull|type=Fairy|2|Field|Fairy||✔}}
 {{Moveentry/2|0216|Teddiursa|type=Normal|1|Field|Field||✔}}
 {{Moveentry/2|0217|Ursaring|type=Normal|1|Field|Field||✔}}
+{{Moveentry/2|0220|Swinub|type=Ice|type2=Ground|1|Field|Field|−|✔}}
+{{Moveentry/2|0221|Piloswine|type=Ice|type2=Ground|1|Field|Field|−|✔}}
 {{Moveentry/2|0231|Phanpy|type=Ground|1|Field|Field||✔}}
 {{Moveentry/2|0232|Donphan|type=Ground|1|Field|Field||✔}}
 {{Moveentry/2|0238|Smoochum|type=Ice|type2=Psychic|1|No Eggs Discovered|No Eggs Discovered|✔|}}
 {{Moveentry/2|0241|Miltank|type=Normal|1|Field|Field|✔|}}
 {{Moveentry/2|0242|Blissey|type=Normal|1|Fairy|Fairy|✔|✔}}
-{{Moveentry/2|0263|Zigzagoon|type=Normal|1|Field|Field|✔|}}	
+{{Moveentry/2|0261|Poochyena|type=Dark|1|Field|Field||✔}}
+{{Moveentry/2|0262|Mightyena|type=Dark|1|Field|Field||✔}}
+{{Moveentry/2|0263|Zigzagoon|type=Normal|1|Field|Field|✔|}}
 {{Moveentry/2|0264|Linoone|type=Normal|1|Field|Field|✔|}}
 {{Moveentry/2|0280|Ralts|type=Psychic|type2=Fairy|2|Human-Like|Amorphous|✔|✔}}
 {{Moveentry/2|0281|Kirlia|type=Psychic|type2=Fairy|2|Human-Like|Amorphous|✔|✔}}
@@ -330,6 +334,7 @@ If powered up by a [[Fairium Z]] into Z-Charm, the user's {{stat|Defense}} stat 
 {{Moveentry/2|0468|Togekiss|type=Fairy|type2=Flying|2|Flying|Fairy|✔|}}
 {{Moveentry/2|0470|Leafeon|type=Grass|1|Field|Field|✔|✔}}
 {{Moveentry/2|0471|Glaceon|type=Ice|1|Field|Field|✔|✔}}
+{{Moveentry/2|0473|Mamoswine|type=Ice|type2=Ground|1|Field|Field|−|✔}}
 {{Moveentry/2|0475|Gallade|type=Psychic|type2=Fighting|2|Human-Like|Amorphous|✔|✔}}
 {{Moveentry/2|0478|Froslass|type=Ice|type2=Ghost|2|Fairy|Mineral|✔|✔}}
 {{Moveentry/2|0481|Mesprit|type=Psychic|1|No Eggs Discovered|No Eggs Discovered|✔|✔}}
@@ -520,22 +525,88 @@ If powered up by a [[Fairium Z]] into Z-Charm, the user's {{stat|Defense}} stat 
 {{Moveentry/1|0025|Pikachu|type=Electric|2|Field|Fairy|{{DL|List of local event Pokémon distributions in Generation VI|Pokémon Cafe Pikachu}}<br>{{DL|List of Taiwanese region serial code event Pokémon distributions in Generation VI|Satay King Pikachu}}}}
 {{Movefoot|Fairy|1}}
 
+===In {{g|Champions}}===
+{{Movehead/Champions|Fairy}}
+{{Moveentry/Champions|0003|Venusaur|type=Grass|type2=Poison|✔}}
+{{Moveentry/Champions|0025|Pikachu|type=Electric|✔}}
+{{Moveentry/Champions|0026|Raichu|type=Electric|✔}}
+{{Moveentry/Champions|0026|formsig=A|Raichu|type=Electric|type2=Psychic|form=Alolan Form|✔}}
+{{Moveentry/Champions|0036|Clefable|type=Fairy|✔}}
+{{Moveentry/Champions|0038|Ninetales|type=Fire|✔}}
+{{Moveentry/Champions|0038|formsig=A|Ninetales|type=Ice|type2=Fairy|form=Alolan Form|✔}}
+{{Moveentry/Champions|0040|Wigglytuff|type=Normal|type2=Fairy|✔}}
+{{Moveentry/Champions|0045|Vileplume|type=Grass|type2=Poison|✔}}
+{{Moveentry/Champions|0053|Persian|type=Normal|✔}}
+{{Moveentry/Champions|0053|formsig=A|Persian|form=Alolan Form|type=Dark|✔}}
+{{Moveentry/Champions|0059|Arcanine|type=Fire|✔}}
+{{Moveentry/Champions|0122|Mr. Mime|type=Psychic|type2=Fairy|✔}}
+{{Moveentry/Champions|0134|Vaporeon|type=Water|✔}}
+{{Moveentry/Champions|0135|Jolteon|type=Electric|✔}}
+{{Moveentry/Champions|0136|Flareon|type=Fire|✔}}
+{{Moveentry/Champions|0143|Snorlax|type=Normal|✔}}
+{{Moveentry/Champions|0154|Meganium|type=Grass|✔}}
+{{Moveentry/Champions|0184|Azumarill|type=Water|type2=Fairy|✔}}
+{{Moveentry/Champions|0196|Espeon|type=Psychic|✔}}
+{{Moveentry/Champions|0197|Umbreon|type=Dark|✔}}
+{{Moveentry/Champions|0229|Houndoom|type=Dark|type2=Fire|−}}
+{{Moveentry/Champions|0282|Gardevoir|type=Psychic|type2=Fairy|✔}}
+{{Moveentry/Champions|0303|Mawile|type=Steel|type2=Fairy|✔}}
+{{Moveentry/Champions|0323|Camerupt|type=Fire|type2=Ground|✔}}
+{{Moveentry/Champions|0358|Chimecho|type=Psychic|✔}}
+{{Moveentry/Champions|0380|Latias|type=Dragon|type2=Psychic|✔}}
+{{Moveentry/Champions|0395|Empoleon|type=Water|type2=Steel|✔}}
+{{Moveentry/Champions|0407|Roserade|type=Grass|type2=Poison|✔}}
+{{Moveentry/Champions|0428|Lopunny|type=Normal|✔}}
+{{Moveentry/Champions|0470|Leafeon|type=Grass|✔}}
+{{Moveentry/Champions|0471|Glaceon|type=Ice|✔}}
+{{Moveentry/Champions|0473|Mamoswine|type=Ice|type2=Ground|✔}}
+{{Moveentry/Champions|0475|Gallade|type=Psychic|type2=Fighting|✔}}
+{{Moveentry/Champions|0478|Froslass|type=Ice|type2=Ghost|✔}}
+{{Moveentry/Champions|0510|Liepard|type=Dark|✔}}
+{{Moveentry/Champions|0518|Musharna|type=Psychic|✔}}
+{{Moveentry/Champions|0547|Whimsicott|type=Grass|type2=Fairy|✔}}
+{{Moveentry/Champions|0579|Reuniclus|type=Psychic|✔}}
+{{Moveentry/Champions|0587|Emolga|type=Electric|type2=Flying|✔}}
+{{Moveentry/Champions|0614|Beartic|type=Ice|✔}}
+{{Moveentry/Champions|0655|Delphox|type=Fire|type2=Psychic|✔}}
+{{Moveentry/Champions|0670|formsig=E|Floette|type=Fairy|form=Eternal Flower|✔}}
+{{Moveentry/Champions|0671|Florges|type=Fairy|form=All forms|✔}}
+{{Moveentry/Champions|0676|Furfrou|type=Normal|form=All forms|✔}}
+{{Moveentry/Champions|0678|Meowstic|type=Psychic|form=All forms|✔}}
+{{Moveentry/Champions|0683|Aromatisse|type=Fairy|✔}}
+{{Moveentry/Champions|0685|Slurpuff|type=Fairy|✔}}
+{{Moveentry/Champions|0697|Tyrantrum|type=Rock|type2=Dragon|✔}}
+{{Moveentry/Champions|0700|Sylveon|type=Fairy|✔}}
+{{Moveentry/Champions|0702|Dedenne|type=Electric|type2=Fairy|✔}}
+{{Moveentry/Champions|0706|Goodra|type=Dragon|✔}}
+{{Moveentry/Champions|0706|formsig=H|Goodra|type=Steel|type2=Dragon|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0730|Primarina|type=Water|type2=Fairy|✔}}
+{{Moveentry/Champions|0745|Lycanroc|type=Rock|form=Midday Form|✔}}
+{{Moveentry/Champions|0745|formsig=Mn|Lycanroc|type=Rock|form=Midnight Form|✔}}
+{{Moveentry/Champions|0745|formsig=D|Lycanroc|type=Rock|form=Dusk Form|✔}}
+{{Moveentry/Champions|0763|Tsareena|type=Grass|✔}}
+{{Moveentry/Champions|0778|Mimikyu|type=Ghost|type2=Fairy|✔}}
+{{Moveentry/Champions|0849|Toxtricity|form=All forms|type=Electric|type2=Poison|✔}}
+{{Moveentry/Champions|0858|Hatterene|type=Psychic|type2=Fairy|✔}}
+{{Moveentry/Champions|0863|Perrserker|type=Steel|✔}}
+{{Moveentry/Champions|0866|Mr. Rime|type=Ice|type2=Psychic|✔}}
+{{Moveentry/Champions|0869|Alcremie|type=Fairy|form=All forms|✔}}
+{{Moveentry/Champions|0876|formsig=F|Indeedee|form=Female|type=Psychic|type2=Normal|✔}}
+{{Moveentry/Champions|0908|Meowscarada|type=Grass|type2=Dark|✔}}
+{{Moveentry/Champions|0923|Pawmot|type=Electric|type2=Fighting|✔}}
+{{Moveentry/Champions|0925|Maushold|type=Normal|form=All forms|✔}}
+{{Moveentry/Champions|0930|Arboliva|type=Grass|type2=Normal|✔}}
+{{Moveentry/Champions|0943|Mabosstiff|type=Dark|−}}
+{{Moveentry/Champions|0964|Palafin|type=Water|✔}}
+{{Moveentry/Champions|0972|Houndstone|type=Ghost|✔}}
+{{Movefoot/Champions|Fairy}}
+
 ==In other games==
-===[[Pokémon Mystery Dungeon series]]===
-Charm reduces the enemy's Attack. This cuts the Attack stat by ½, stacking up to 1/128, with this reduction being separate from stat stages. This characteristic is only shared with {{m|Aurora Beam}} and {{m|Memento}}.
-
-In {{g|Super Mystery Dungeon}}, Charm is still classified as a {{t|Normal}} move, despite having been changed to a {{type|Fairy}} move in the [[core series]] games.
-
-{{MDMoveheader|type=fairy}}
-{{MDMoveRow|game=RB|pp=22|acc=75%|range=Front|target=Enemy|cuts=No}}
-{{MDMoveRow|game=TDS|pp=22|acc=75%|range=Front|target=Enemy|cuts=No}}
-{{MDMoveRow|game=BSL|pp=22|acc=75%|range=Front|target=Enemy|cuts=No}}
-{{MDMoveRow|game=GTI|pp=17|ppmax=50|acc=95%|accmax=98%|range=Front|target=Enemy|cuts=No}}
-{{MDMoveRow|game=SMD|pp=17|ppmax=40|acc=95%|accmax=98%|range=Front|target=Enemy|cuts=No}}
-{{MDMovefoot|type=fairy|RB=yes|TDS=yes|BSL=yes|GTI=yes|SMD=yes|RTDX=yes}}
+===[[Monopoly: Pokémon Kanto Edition]]===
+In the Exclusive edition, Charm is the [[Monopoly: Pokémon Kanto Edition#Power Cards|Power Card]] belonging to {{p|Eevee}}. Once per game, during their turn, the player using Eevee may forcibly trade their lowest-valued property for an opponent's highest-valued property. If the opponent complains about the trade, the player using Eevee may take {{PDollar}}100 from them in addition to their property. If either property involved in the trade has [[Poké Mart]]s or a [[Pokémon Center]] built on them, the original owner of the property sells them back to the bank, receiving half the price of building them.
 
 ===[[Pokémon GO]]===
-Charm is a Fast Attack in {{g|GO}} that has been available since July 9, 2019.
+Charm is a Fast Attack that has been available since July 9, 2019.
 
 {{GoFastAttack
 |id=320
@@ -545,7 +616,7 @@ Charm is a Fast Attack in {{g|GO}} that has been available since July 9, 2019.
 |energy=11
 |duration=1.5
 |damage_window=0.9 - 1.2
-|pow_trainer=13
+|pow_trainer=12
 |energy_trainer=8
 |turns=3
 |users={{MSP/GO|025Li|Pikachu|Pikachu Libre}}{{MSP/GO|025Po|Pikachu|Pikachu Pop Star}}{{MSP/GO|025Ro|Pikachu|Pikachu Rock Star}}{{MSP/GO|026|Raichu}}{{MSP/GO|036|Clefable}}{{MSP/GO|038A|Ninetales|Alolan Form}}{{MSP/GO|040|Wigglytuff}}{{MSP/GO|202|Wobbuffet}}{{MSP/GO|210|Granbull}}{{MSP/GO|232|Donphan}}{{MSP/GO|282|Gardevoir}}{{MSP/GO|301|Delcatty}}{{MSP/GO|380|Latias}}{{MSP/GO|468|Togekiss}}{{MSP/GO|475|Gallade}}{{MSP/GO|510|Liepard}}{{MSP/GO|546|Cottonee}}{{MSP/GO|547|Whimsicott}}{{MSP/GO|548|Petilil}}{{MSP/GO|549|Lilligant}}{{MSP/GO|572|Minccino}}{{MSP/GO|573|Cinccino}}{{MSP/GO|576|Gothitelle}}{{MSP/GO|613|Cubchoo}}{{MSP/GO|614|Beartic}}{{MSP/GO|0678 f|Meowstic|Female}}{{MSP/GO|682|Spritzee}}{{MSP/GO|683|Aromatisse}}{{MSP/GO|685|Slurpuff}}{{MSP/GO|697|Tyrantrum}}{{MSP/GO|700|Sylveon}}{{MSP/GO|729|Brionne}}{{MSP/GO|730|Primarina}}{{MSP/GO|0743|Ribombee}}{{MSP/GO|0761|Bounsweet}}{{MSP/GO|0762|Steenee}}{{MSP/GO|0763|Tsareena}}{{MSP/GO|0856|Hatenna}}{{MSP/GO|0857|Hattrem}}{{MSP/GO|0858|Hatterene}}{{MSP/GO|0906|Sprigatito}}{{MSP/GO|0907|Floragato}}{{MSP/GO|0908|Meowscarada}}{{MSP/GO|0926|Fidough}}{{MSP/GO|0927|Dachsbun}}
@@ -560,21 +631,14 @@ Charm is a Fast Attack in {{g|GO}} that has been available since July 9, 2019.
 * '''September 2, 2025'''
 ** '''Power''': 15 → 13
 ** '''Energy boost''': 6 → 8
-
-==={{g|Rumble Rush}}===
-In {{g|Rumble Rush}}, all [[status move]]s including Charm could only be used by opposing Pokémon and could not be obtained on any caught Pokémon. Charm could be seen as a move used by opposing {{p|Togepi}} and {{p|Wynaut}}.
-
-{{RumbleRushOtherAttack|move=Charm|type=Fairy
-|charge=0.98
-|range=Arc (wide)
-|target=Enemy
-|effect=Lowers the foe's Attack}}
+* '''June 2, 2026'''
+** '''Power''': 13 → 12
 
 ===[[Pokémon Masters EX]]===
 {| class="roundy" style="margin:auto; background:#{{fairy color}}; border:3px solid #{{fairy color dark}}; text-align:center; width:80%"
 |- style="background: #{{fairy color light}}"
 ! style="{{roundytl|5px}}" | Name
-! {{color2|000|Damage category|Category}}
+! {{color2|000|Move category|Category}}
 ! Move gauge cost
 ! MP<br>(uses)
 ! Base {{color2|000|power}}
@@ -595,11 +659,11 @@ In {{g|Rumble Rush}}, all [[status move]]s including Charm could only be used by
 |An opponent
 |—
 |Lowers the target's Attack by two stat ranks.
-|{{sync|Mina|Granbull}}<hr>{{sync|Dawn|Alcremie|Palentine's 2021}}<hr>{{sync|Tate|Jirachi|Summer 2023}}<hr>{{sync|Tina|Flareon}}<hr>{{sync|Katherine|Slurpuff|Furisode Girl}}<hr>{{sync|Calem|Sylveon}}<hr>{{sync|Blossom|Kirlia|Furisode Girl}}<hr>{{sync/player|egg|Meowth/Persian}} <small>(Tech role only)</small><hr>{{sync/player|egg|Togepi}} <small>(Tech role only)</small>
+|{{sync|Mina|Granbull}}<hr>{{sync|Dawn|Alcremie|Palentine's 2021}}<hr>{{sync|Tate|Jirachi|Summer 2023}}<hr>{{sync|Tina|Flareon}}<hr>{{sync|Katherine|Slurpuff|Furisode Girl}}<hr>{{sync|Calem|Sylveon}}<hr>{{sync|Blossom|Kirlia|Furisode Girl}}<hr>{{sync|Juliana|Chimecho}}<hr>{{sync|Lyra|Marill|Special Costume}}<hr>{{sync/player|egg|Meowth/Persian}} <small>(Tech role only)</small><hr>{{sync/player|egg|Togepi}} <small>(Tech role only)</small>
 |- style="background:#{{fairy color light}}"
 ! colspan=12 | {{color2|000|Buddy move}}
 |- style="background:#fff"
-|style="{{roundybl|5px}}"|Tasty-Sweet Charm
+|Tasty-Sweet Charm
 {{statustable|Status}}
 |2
 |3
@@ -613,19 +677,54 @@ In {{g|Rumble Rush}}, all [[status move]]s including Charm could only be used by
 '''Deactivation Condition:''' When this move is used.
 
 Never misses. Lowers the Attack of all opposing sync pairs by two stat ranks. Applies the Critical-Hit Defense effect to the allied field of play. Applies the Physical Damage Reduction effect to the allied field of play. Increases the Physical Moves ↑ Next effect and Special Moves ↑ Next effect of all allied sync pairs by one rank.
-|style="{{roundybr|5px}}"|{{sync|Ortega|Dachsbun}}
+|{{sync|Ortega|Dachsbun}}
+|- style="background:#{{white color light}}"
+|style="{{roundybl|5px}}"|Relaxed Charm
+{{statustable|Status}}
+|—
+|2
+|—
+|—
+|—%
+|All opponents
+|Sure Hit
+|'''Activation Condition:''' When the user is asleep.
+
+'''Deactivation Condition:''' When the user is not asleep.
+
+Never misses. Lowers the Attack of all opposing sync pairs by three stat ranks. Increases the Special Moves ↑ Next effect of all allied sync pairs by two ranks. Applies Paldea Circle (Special) to the allied field of play. Paldea Circle (Special) grants all of the following effects: Powers up the special attack moves and special sync moves of all allied sync pairs by 10%. Reduces special attack move and special sync move damage taken by all allied sync pairs by 5%. The more sync pairs with the Paldea theme that are on the allied field of play, the higher these percentages are. (Each additional sync pair powers up moves and sync moves by 10% and reduces damage by 3%. The maximum power-up is 40%, and the maximum damage reduction is 14%.)
+|style="{{roundybr|5px}}"|{{sync|Larry|Komala|Special Costume 2}}
 |}
 Notes:
 *'''Charm''':
 ** Description prior to Version 2.10.0 (from June 28, 2021): Sharply lowers the target's Attack.
 
-==={{g|UNITE}}===
+===[[Pokémon Mystery Dungeon series]]===
+Charm reduces the enemy's Attack. This cuts the Attack stat by ½, stacking up to 1/128, with this reduction being separate from stat stages. This characteristic is only shared with {{m|Aurora Beam}} and {{m|Memento}}.
+
+In {{g|Super Mystery Dungeon}}, Charm is still classified as a {{t|Normal}} move, despite having been changed to a {{type|Fairy}} move in the [[core series]] games.
+
+{{MDMoveheader|type=fairy}}
+{{MDMoveRow|game=RB|pp=22|acc=75%|range=Front|target=Enemy|cuts=No}}
+{{MDMoveRow|game=TDS|pp=22|acc=75%|range=Front|target=Enemy|cuts=No}}
+{{MDMoveRow|game=BSL|pp=22|acc=75%|range=Front|target=Enemy|cuts=No}}
+{{MDMoveRow|game=GTI|pp=17|ppmax=50|acc=95%|accmax=98%|range=Front|target=Enemy|cuts=No}}
+{{MDMoveRow|game=SMD|pp=17|ppmax=40|acc=95%|accmax=98%|range=Front|target=Enemy|cuts=No}}
+{{MDMovefoot|type=fairy|RB=yes|TDS=yes|BSL=yes|GTI=yes|SMD=yes|RTDX=yes}}
+
+===[[Pokémon Rumble Rush]]===
+Charm, much like all other [[status move]]s, can only be used by opposing Pokémon and never by any caught Pokémon. Charm can be seen as a move used by opposing {{p|Togepi}} and {{p|Wynaut}}.
+
+{{RumbleRushOtherAttack|move=Charm|type=Fairy
+|charge=0.98
+|range=Arc (wide)
+|target=Enemy
+|effect=Lowers the foe's Attack}}
+
+===[[Pokémon UNITE]]===
 {{MoveUNITE/Header|move=Charm|type=Fairy}}
 {{MoveUNITE|move=Charm|pokemon=Alcremie|level=1 or 3|cooldown=5|description=Has the user send its cute voice in the designated direction, applying a slowing effect to opposing Pokémon it hits, decreasing their Attack and Sp. Atk, and increasing the user's sweet gauge.}}
-|}</div></div>
-
-===[[Monopoly: Pokémon Kanto Edition|Monopoly: Pokémon Exclusive Kanto Edition]]===
-In the exclusive edition of Monopoly: Pokémon Kanto Edition, Charm is the [[Monopoly: Pokémon Kanto Edition#Power Cards|Power Card]] belonging to {{p|Eevee}}. Once per game, during their turn, the player using Eevee may forcibly trade their lowest-valued property for an opponent's highest-valued property. If the opponent complains about the trade, the player using Eevee may take {{PDollar}}100 from them in addition to their property. If either property involved in the trade has [[Poké Mart]]s or a [[Pokémon Center]] built on them, the original owner of the property sells them back to the bank, receiving half the price of building them.
+{{MoveUNITE/Footer}}
 
 ===Description===
 {{movedesc|Fairy}}
@@ -640,17 +739,19 @@ In the exclusive edition of Monopoly: Pokémon Kanto Edition, Charm is the [[Mon
 ==In animation==
 ===Pokémon animated series===
 {{moveanime|type=fairy|exp=yes|gen=The user gazes at the target rather charmingly, making it less wary. This causes the target to soften their attack.|image1=Gigglybiff Gigglybuff Charm.png|image1p=Igglybuff|image2=Togepi Charm.png|image2p=Togepi|image3=Ursaring Charm.png|image3p=Ursaring|image4=Katy Teddy Charm.png|image4p=Teddiursa}}
-{{movep|type=normal|ms=175|pkmn=Togepi|method=Togepi, surrounded by pink hearts, spreads its arms out and makes a cute face at the opponent; or, Togepi cries and looks cutely at the opponent.}}
+{{movep|type=normal|ms=0175|pkmn=Togepi|method=Togepi, surrounded by pink hearts, spreads its arms out and makes a cute face at the opponent; or, Togepi cries and looks cutely at the opponent.}}
 {{movemid|type=normal|user=Misty's Togepi|startcode=EP151|startname=The Totodile Duel|notes=Debut}}
 {{movemid|type=normal|user=Togepi (Pokémon)|user1=A wild Togepi|startcode=DP142|startname=Where No Togepi Has Gone Before!}}
-{{movep|type=normal|ms=216|pkmn=Teddiursa|method=Teddiursa makes a cute face, puts its paw in its mouth, and it widens its eyes; or, Teddiursa, surrounded by pink hearts, makes a cute face at the opponent, causing them to soften their attack.}}
+{{movep|type=normal|ms=0216|pkmn=Teddiursa|method=Teddiursa makes a cute face, puts its paw in its mouth, and it widens its eyes; or, Teddiursa, surrounded by pink hearts, makes a cute face at the opponent, causing them to soften their attack.}}
 {{movemid|type=normal|user=Teddiursa (Pokémon)|user1=A wild Teddiursa|startcode=EP186|startname=UnBEARable|notes=Teddiursa {{color2|000|Animated series move errors|could not legally learn}} Charm {{color2|000|Generation II|at the time}}}}
 {{movemid|type=fairy|user=Katy|user1=Katy's Teddy|startcode=HZ047|startname=Put Your Heart Into It!}}
-{{movep|type=normal|ms=217|pkmn=Ursaring|method=Ursaring puts its paw in its mouth and widens its eyes.}}
+{{movep|type=normal|ms=0217|pkmn=Ursaring|method=Ursaring puts its paw in its mouth and widens its eyes.}}
 {{movemid|type=normal|user=Ursaring (Pokémon)|user1=A wild Ursaring|startcode=EP186|startname=UnBEARable|notes=Ursaring {{color2|000|Animated series move errors|could not legally learn}} Charm {{color2|000|Generation II|at the time}}}}
-{{movep|type=normal|ms=174|pkmn=Igglybuff|method=Igglybuff hugs the opponent.}}
-{{movemid|type=normal|user=Brittany (EP243)|user1=Brittany's Igglybuff|startcode=EP243|startname=Same Old Song and Dance}}
-{{movebtm|type=normal|user=Brittany (EP243)|user1=Brittany's Igglybuff|startcode=EP243|startname=Same Old Song and Dance}}
+{{movep|type=normal|ms=0174|pkmn=Igglybuff|method=Igglybuff hugs the opponent.}}
+{{movemid|type=normal|user=Brittany (EP243)|user1=Brittany's Gigglybiff|startcode=EP243|startname=Same Old Song and Dance}}
+{{movemid|type=normal|user=Brittany (EP243)|user1=Brittany's Gigglybuff|startcode=EP243|startname=Same Old Song and Dance}}
+{{movep|type=fairy|ms=0762|pkmn=Steenee|method=Steenee makes a cute face at the opponent, causing pink hearts to appear around her.}}
+{{movebtm|type=fairy|user=Snow J. Powder|user1=Snow J. Powder's Steenee|startcode=HZ147|startname=HZ147}}
 
 ==In the manga==
 ===Pokémon Adventures===
@@ -695,6 +796,7 @@ In the exclusive edition of Monopoly: Pokémon Kanto Edition, Charm is the [[Mon
 |XD=Charm XD
 |PBR=Charm PBR
 }}
+
 ===Spin-off series games===
 {{movegen
 |type=Normal
@@ -717,7 +819,7 @@ In the exclusive edition of Monopoly: Pokémon Kanto Edition, Charm is the [[Mon
 ==In other languages==
 {{Langtable|color={{fairy color}}|bordercolor={{normal color dark}}
 |zh_yue=撒嬌 ''{{tt|Saatgīu|Petulant}}'' {{tt|*|Games}}
-|zh_cmn=撒嬌 / 撒娇 ''{{tt|Sājiāo|Petulant}}'' {{tt|*|Games, Animated series, Adventures (Jilin Publishing later translation)}}<br>寵愛 / 宠爱 ''{{tt|Chǒng'ài|Dote}}'' {{tt|*|Adventures (Ching Win, Jilin Publishing early translation), DP National Pokédex Guidebook}}
+|zh_cmn=撒嬌 / 撒娇 ''{{tt|Sājiāo|Petulant}}'' {{tt|*|Games, Animated series, Adventures (Jilin Fine Arts Press later translation)}}<br>寵愛 / 宠爱 ''{{tt|Chǒng'ài|Dote}}'' {{tt|*|Adventures (Ching Win, Jilin Fine Arts Press early translation), DP National Pokédex Guidebook}}
 |fr=Charme
 |de=Charme
 |el=Γοητεία ''Goiteía''
@@ -726,8 +828,8 @@ In the exclusive edition of Monopoly: Pokémon Kanto Edition, Charm is the [[Mon
 |it=Fascino
 |ko=애교부리기 ''{{tt|Aegyo Burigi|Act Cute}}
 |pl=Urok{{tt|*|Also used for Hex}}<!--<br>Wdzięk{{tt|*|EP186-EP243}}-->
-|pt_br=Encantar ({{pkmn|GO}}, TCG, manga)<br>Charme
-|pt_eu=Charme
+|pt_br=Encantar (games, [[HZ047]]–present, TCG, manga)<br>Charme ([[EP151]]–[[EP243]])<!--<br>Encanto ([[EP186]])-->
+|pt_eu=Charme<!--([[EP151]], [[EP243]]–present)<br>Simpatia ([[EP186]])-->
 |ru=Шарм ''{{tt|Sharm|Charm}}'' {{tt|*|Pokémon GO}}<br>Очарование ''{{tt|Ocharovanie|Allure}}''
 |sr=Šarmiranje
 |es=Encanto

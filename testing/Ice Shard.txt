@@ -77,6 +77,7 @@ Ice Shard's PP has been reduced to 20. It also increases the user's action speed
 {{movedescentry|{{gameabbrev6|XYORAS}}<br>{{gameabbrev7|SMUSUMPE}}<br>{{gameabbrev8|SwShBDSP}}<br>{{gameabbrev9|SV}}|The user flash-freezes chunks of ice and hurls them at the target. This move always goes first.}}
 {{movedescentry|{{gameabbrev8|LA}}|The user flash-freezes chunks of ice and hurls them at the target. This also raises the user's action speed.}}
 {{movedescentry|{{gameabbrev9|ZA}}|The user attacks by flash-freezing chunks of ice and hurling them at targets.}}
+{{movedescentry|{{gameabbrevss|CHP}}|—}}
 |}
 |}{{left clear}}
 
@@ -144,15 +145,23 @@ Ice Shard's PP has been reduced to 20. It also increases the user's action speed
 {{Moveentry/1|0461|Weavile|type=Dark|type2=Ice|1|Field|Field|[[2009 World Championships Weavile]]|STAB='''}}
 {{Movefoot|Ice|1}}
 
-==In other games==
-===[[Pokémon Mystery Dungeon series]]===
-{{MDMoveheader|type=ice}}
-{{MDMoveRow|game=TDS|pow=4|pp=16|acc=88%|range=2 tiles away|target=Enemy|cuts=Yes}}
-{{MDMoveRow|game=BSL|pow=4|pp=16|acc=88%|range=2 tiles away|target=Enemy|cuts=Yes}}
-{{MDMoveRow|game=GTI|pow=3|powmax=99|pp=18|ppmax=50|acc=90%|accmax=98%|range=2 tiles away|target=Enemy|cuts=Yes}}
-{{MDMoveRow|game=SMD|pow=3|powmax=50|pp=18|ppmax=30|acc=90%|accmax=98%|range=2 tiles away|target=Enemy|cuts=Yes}}
-{{MDMovefoot|type=ice|TDS=yes|BSL=yes|GTI=yes|SMD=yes|RTDX=yes}}
+===In {{g|Champions}}===
+{{Movehead/Champions|Ice}}
+{{Moveentry/Champions|0038|formsig=A|Ninetales|type=Ice|type2=Fairy|form=Alolan Form|✔|STAB='''}}
+{{Moveentry/Champions|0362|Glalie|type=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0460|Abomasnow|type=Grass|type2=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0461|Weavile|type=Dark|type2=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0471|Glaceon|type=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0473|Mamoswine|type=Ice|type2=Ground|✔|STAB='''}}
+{{Moveentry/Champions|0478|Froslass|type=Ice|type2=Ghost|✔|STAB='''}}
+{{Moveentry/Champions|0584|Vanilluxe|type=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0615|Cryogonal|type=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0818|Inteleon|type=Water|✔}}
+{{Moveentry/Champions|0866|Mr. Rime|type=Ice|type2=Psychic|✔|STAB='''}}
+{{Moveentry/Champions|0998|Baxcalibur|type=Dragon|type2=Ice|✔|STAB='''}}
+{{Movefoot/Champions|Ice}}
 
+==In other games==
 ===[[Pokémon GO]]===
 {{GoFastAttack
 |id=217
@@ -185,22 +194,11 @@ Ice Shard's PP has been reduced to 20. It also increases the user's action speed
 * '''January 31, 2019'''
 ** '''Power''': 8 → 9
 
-==={{g|Rumble Rush}}===
-{{RumbleRushPhysicalAttack|move=Ice Shard|type=Ice
-|stars=1
-|pow=28.35291
-|charge=0.62
-|range=Wide Shot
-|hits=1
-|projectiles=1
-|crit=1.5
-|effect=None}}
-
 ===[[Pokémon Masters EX]]===
 {| class="roundy" style="margin:auto; background:#{{ice color}}; border:3px solid #{{ice color dark}}; text-align:center; width:80%"
 |- style="background: #{{ice color light}}"
 ! style="{{roundytl|5px}}" | Name
-! {{color2|000|Damage category|Category}}
+! {{color2|000|Move category|Category}}
 ! Move gauge cost
 ! MP<br>(uses)
 ! Base {{color2|000|power}}
@@ -226,7 +224,7 @@ Ice Shard's PP has been reduced to 20. It also increases the user's action speed
 ! colspan=12 |{{color2|fff|Sync move|Sync move}}
 |- style="background: #{{ice color light}}"
 !Name
-!{{color2|000|Damage category|Category}}
+!{{color2|000|Move category|Category}}
 !colspan="2" |State
 !Base {{color2|000|power}}
 !Max {{color2|000|power}}
@@ -246,8 +244,32 @@ Ice Shard's PP has been reduced to 20. It also increases the user's action speed
 | style="{{roundybr|5px}}" | {{sync|Brycen|Cryogonal}}
 |}
 
-==={{g|UNITE}}===
-In Pokémon UNITE, Ice Shard is {{p|Mamoswine}}'s first move as {{p|Swinub}}. The user hurls 3 chunks of ice at the designated location, dealing damage to enemies in the area of effect and decreasing their movement speed for a short time. If an enemy is hit by all three chunks, they're left frozen for a short time. After evolving into {{p|Piloswine}} at level 5, this move is replaced by either {{m|Icicle Crash}} or {{m|Ice Fang}}.
+===[[Pokémon Mystery Dungeon series]]===
+{{MDMoveheader|type=ice}}
+{{MDMoveRow|game=TDS|pow=4|pp=16|acc=88%|range=2 tiles away|target=Enemy|cuts=Yes}}
+{{MDMoveRow|game=BSL|pow=4|pp=16|acc=88%|range=2 tiles away|target=Enemy|cuts=Yes}}
+{{MDMoveRow|game=GTI|pow=3|powmax=99|pp=18|ppmax=50|acc=90%|accmax=98%|range=2 tiles away|target=Enemy|cuts=Yes}}
+{{MDMoveRow|game=SMD|pow=3|powmax=50|pp=18|ppmax=30|acc=90%|accmax=98%|range=2 tiles away|target=Enemy|cuts=Yes}}
+{{MDMovefoot|type=ice|TDS=yes|BSL=yes|GTI=yes|SMD=yes|RTDX=yes}}
+
+===[[Pokémon Rumble Rush]]===
+{{RumbleRushPhysicalAttack|move=Ice Shard|type=Ice
+|stars=1
+|pow=28.35291
+|charge=0.62
+|range=Wide Shot
+|hits=1
+|projectiles=1
+|crit=1.5
+|effect=None}}
+
+===[[Pokémon UNITE]]===
+{{MoveUNITE/Header|move=Ice Shard|type=Ice}}
+{{MoveUNITE|move=Ice Shard|pokemon=Lapras|level=1 or 3|cooldown=10|description=Has the user hurl chunks of ice in a forward direction, dealing damage to opposing Pokémon they hit and leaving them frozen for a short time. If this move hits an opposing Pokémon that is already frozen, it deals damage to it and shoves it.}}
+{{MoveUNITE|move=Ice Shard|pokemon=Articuno|level=1 or 3|cooldown=6|description=Has the user hurl a chunk of ice in the designated direction, dealing damage to opposing Pokémon it hits. If this move hits an opposing Pokémon that has a freeze counter, that Pokémon becomes instantly frozen. If this move hits an opposing Pokémon that is frozen, the ice shatters to deal additional damage.}}
+{{MoveUNITE|move=Ice Shard|pokemon=Glaceon|level=6|cooldown=8.5|description=Increases the user's movement speed for a short time. Afterward, the user's basic attack speed increases for a short time, and its basic attacks change into attacks that hurl chunks of ice. These chunks of ice deal damage to opposing Pokémon they hit and decrease their movement speed for a short time. Each time a chunk of ice hits, the user gains 2 ice crystals. The user gains 2 ice crystals if this move is used while launching ice crystals with Icicle Spear, or if it's used after Icy Wind has been used but before the user has launched all of its ice crystals with its next basic attack. |upgradelevel=12|upgrade=Also increases the user's basic attack speed for the duration of the move's effect.}}
+{{MoveUNITE|move=Ice Shard|pokemon=Mamoswine|level=1 or 3|cooldown=7|description=Hurls three chunks of ice at the designated location, dealing damage to opposing Pokémon in the area of effect and decreasing their movement speed for a short time. If an opposing Pokémon is hit by all three chunks, it is left frozen for a short time.}}
+{{MoveUNITE/Footer}}
 
 ===Description===
 {{movedesc|Ice}}
@@ -283,7 +305,7 @@ In Pokémon UNITE, Ice Shard is {{p|Mamoswine}}'s first move as {{p|Swinub}}. Th
 {{movep|type=ice|ms=460|pkmn=Abomasnow|method=Abomasnow holds its hands above its head and a glowing, light blue ball of ice forms in between them. It then tosses it at the opponent; or, Abomasnow releases a glowing, light blue ball of ice from its mouth at the opponent; or, Abomasnow lifts its head towards the air above it, opens its mouth, with the inside of it glowing a bright white color, and the rim of the inside glowing light blue, and then multiple ice shards come out from the mouth; or, the inside of Abomasnow glows light blue and then blue shards of multiple variants of blue colored ice shards shoot from its mouth, with a light blue aura surrounding the shards, leaving behind a light blue trail as the shards fly through the air and then the shards are sent towards the opponent.}}
 {{movemid|type=ice|user=Candice|user1=Candice's Abomasnow|startcode=DP126|startname=Classroom Training!}}
 {{movemid|type=ice|user=Wulfric|user1=Wulfric's Abomasnow|startcode=XY120|startname=All Hail the Ice Battlefield!}}
-{{movemid|type=ice|useer=Abomasnow (Pokémon)|user1=A wild Abomasnow|startcode=M19|startname=Volcanion and the Mechanical Marvel}}
+{{movemid|type=ice|user=Abomasnow (Pokémon)|user1=A wild Abomasnow|startcode=M19|startname=Volcanion and the Mechanical Marvel}}
 {{movep|type=ice|ms=582|pkmn=Vanillite|method=Vanillite's body becomes outlined in light blue. Then, light blue orbs of energy form around Vanillite's body and spin around it in a circle. The light blue orbs then glow a bright white, and when the glow fades, the orbs have turned into multiple shards of ice. Vanillite then fires the ice shards at the opponent.}}
 {{movemid|type=ice|user=Trip|user1=Trip's Vanillite|startcode=BW031|startname=Ash and Trip's Third Battle!}}
 {{movep|type=ice|ms=460M|pkmn=Abomasnow|method=The inside of Mega Abomasnow's mouth glows light blue and then blue shards of multiple variants of blue colored ice shards shoot from its mouth, with a light blue aura surround the shards, leaving behind a light blue trail as the shards fly through the air and then the shards are sent towards the opponent.}}
@@ -334,6 +356,7 @@ In Pokémon UNITE, Ice Shard is {{p|Mamoswine}}'s first move as {{p|Swinub}}. Th
 |type=Ice
 |PBR=Ice Shard PBR
 }}
+
 ===Spin-off series games===
 {{Movegen
 |type=Ice
@@ -342,10 +365,14 @@ In Pokémon UNITE, Ice Shard is {{p|Mamoswine}}'s first move as {{p|Swinub}}. Th
 |PSMD=Ice Shard PSMD 2
 }}
 
+==Trivia==
+* This move [[Misty's Dewgong (Gym Challenge 54)|originated]] as a {{Trading Card Game}} {{TCG|attack}}.
+
 ==In other languages==
 {{Langtable|color={{ice color}}|bordercolor={{ice color light}}
 |zh_yue=冰礫 ''{{tt|Bīnglīk|Ice Shard}}'' {{tt|*|Games}}<br>冰粒 ''{{tt|Bīnglāp|Ice Grain}}'' {{tt|*|Pre-Gen VII Media}}
 |zh_cmn=冰礫 / 冰砾 ''{{tt|Bīnglì|Ice Shard}}'' {{tt|*|Games}}<br>冰粒 ''{{tt|Bīnglì|Ice Grain}}'' {{tt|*|Pre-Gen VII Media}}
+|ca=Estelles de Gel
 |cs=Ledová tříšť
 |nl=IJsschild
 |fr=Éclats Glace

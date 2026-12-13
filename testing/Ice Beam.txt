@@ -124,6 +124,7 @@ Ice Beam's power was lowered from 95 to 90.
 {{movedescentry|{{gameabbrev6|XYORAS}}<br>{{gameabbrev7|SMUSUMPE}}<br>{{gameabbrev8|SwShBDSP}}<br>{{gameabbrev9|SV}}|The target is struck with an icy-cold beam of energy. This may also leave the target frozen.}}
 {{movedescentry|{{gameabbrev8|LA}}|The target is struck with an icy-cold beam of energy. This may also leave the target with frostbite.}}
 {{movedescentry|{{gameabbrev9|ZA}}|The user attacks by shooting out a beam of icy-cold energy. This may also leave targets frozen.}}
+{{movedescentry|{{gameabbrevss|CHP}}|Has a 10% chance of freezing the target.}}
 |}
 |}{{left clear}}
 
@@ -501,6 +502,87 @@ Ice Beam's power was lowered from 95 to 90.
 {{Moveentry/1|0658|Greninja|type=Water|type2=Dark|1|Water 1|Water 1|[[Poké Portal News#January 27 to 29, 2023 & February 10 to 12, 2023|Greninja the Unrivaled]]}}
 {{Movefoot|Ice|1}}
 
+===In {{g|Champions}}===
+{{Movehead/Champions|Ice}}
+{{Moveentry/Champions|0009|Blastoise|type=Water|✔}}
+{{Moveentry/Champions|0036|Clefable|type=Fairy|✔}}
+{{Moveentry/Champions|0038|formsig=A|Ninetales|type=Ice|type2=Fairy|form=Alolan Form|✔|STAB='''}}
+{{Moveentry/Champions|0040|Wigglytuff|type=Normal|type2=Fairy|✔}}
+{{Moveentry/Champions|0080|Slowbro|type=Water|type2=Psychic|✔}}
+{{Moveentry/Champions|0080|formsig=G|Slowbro|type=Poison|type2=Psychic|form=Galarian Form|✔}}
+{{Moveentry/Champions|0115|Kangaskhan|type=Normal|✔}}
+{{Moveentry/Champions|0121|Starmie|type=Water|type2=Psychic|✔}}
+{{Moveentry/Champions|0128|Tauros|type=Normal|✔}}
+{{Moveentry/Champions|0130|Gyarados|type=Water|type2=Flying|✔}}
+{{Moveentry/Champions|0134|Vaporeon|type=Water|✔}}
+{{Moveentry/Champions|0143|Snorlax|type=Normal|✔}}
+{{Moveentry/Champions|0149|Dragonite|type=Dragon|type2=Flying|✔}}
+{{Moveentry/Champions|0160|Feraligatr|type=Water|✔}}
+{{Moveentry/Champions|0184|Azumarill|type=Water|type2=Fairy|✔}}
+{{Moveentry/Champions|0186|Politoed|type=Water|✔}}
+{{Moveentry/Champions|0199|Slowking|type=Water|type2=Psychic|✔}}
+{{Moveentry/Champions|0199|formsig=G|Slowking|type=Poison|type2=Psychic|form=Galarian Form|✔}}
+{{Moveentry/Champions|0211|Qwilfish|type=Water|type2=Poison|✔}}
+{{Moveentry/Champions|0248|Tyranitar|type=Rock|type2=Dark|✔}}
+{{Moveentry/Champions|0260|Swampert|type=Water|type2=Ground|✔}}
+{{Moveentry/Champions|0279|Pelipper|type=Water|type2=Flying|✔}}
+{{Moveentry/Champions|0282|Gardevoir|type=Psychic|type2=Fairy|−}}
+{{Moveentry/Champions|0303|Mawile|type=Steel|type2=Fairy|✔}}
+{{Moveentry/Champions|0306|Aggron|type=Steel|type2=Rock|✔}}
+{{Moveentry/Champions|0317|Swalot|type=Poison|✔}}
+{{Moveentry/Champions|0319|Sharpedo|type=Water|type2=Dark|✔}}
+{{Moveentry/Champions|0334|Altaria|type=Dragon|type2=Flying|✔}}
+{{Moveentry/Champions|0335|Zangoose|type=Normal|✔}}
+{{Moveentry/Champions|0350|Milotic|type=Water|✔}}
+{{Moveentry/Champions|0351|Castform|type=Normal|✔|STAB=''}}
+{{Moveentry/Champions|0352|Kecleon|type=Normal|✔}}
+{{Moveentry/Champions|0359|Absol|type=Dark|✔}}
+{{Moveentry/Champions|0362|Glalie|type=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0378|Regice|type=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0380|Latias|type=Dragon|type2=Psychic|✔}}
+{{Moveentry/Champions|0381|Latios|type=Dragon|type2=Psychic|✔}}
+{{Moveentry/Champions|0395|Empoleon|type=Water|type2=Steel|✔}}
+{{Moveentry/Champions|0409|Rampardos|type=Rock|✔}}
+{{Moveentry/Champions|0411|Bastiodon|type=Rock|type2=Steel|✔}}
+{{Moveentry/Champions|0428|Lopunny|type=Normal|✔}}
+{{Moveentry/Champions|0460|Abomasnow|type=Grass|type2=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0461|Weavile|type=Dark|type2=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0464|Rhyperior|type=Ground|type2=Rock|✔}}
+{{Moveentry/Champions|0471|Glaceon|type=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0473|Mamoswine|type=Ice|type2=Ground|✔|STAB='''}}
+{{Moveentry/Champions|0474|Porygon-Z|type=Normal|✔}}
+{{Moveentry/Champions|0478|Froslass|type=Ice|type2=Ghost|✔|STAB='''}}
+{{Moveentry/Champions|0503|Samurott|type=Water|✔}}
+{{Moveentry/Champions|0503|formsig=H|Samurott|type=Water|type2=Dark|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0516|Simipour|type=Water|✔}}
+{{Moveentry/Champions|0531|Audino|type=Normal|✔}}
+{{Moveentry/Champions|0584|Vanilluxe|type=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0614|Beartic|type=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0615|Cryogonal|type=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0623|Golurk|type=Ground|type2=Ghost|✔}}
+{{Moveentry/Champions|0658|Greninja|type=Water|type2=Dark|form=All forms|✔}}
+{{Moveentry/Champions|0689|Barbaracle|type=Rock|type2=Water|✔}}
+{{Moveentry/Champions|0693|Clawitzer|type=Water|✔}}
+{{Moveentry/Champions|0699|Aurorus|type=Rock|type2=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0706|Goodra|type=Dragon|✔}}
+{{Moveentry/Champions|0706|formsig=H|Goodra|type=Steel|type2=Dragon|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0713|Avalugg|type=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0713|formsig=H|Avalugg|type=Ice|type2=Rock|form=Hisuian Form|✔|STAB='''}}
+{{Moveentry/Champions|0730|Primarina|type=Water|type2=Fairy|✔}}
+{{Moveentry/Champions|0740|Crabominable|type=Fighting|type2=Ice|✔|STAB='''}}
+{{Moveentry/Champions|0748|Toxapex|type=Poison|type2=Water|✔}}
+{{Moveentry/Champions|0752|Araquanid|type=Water|type2=Bug|✔}}
+{{Moveentry/Champions|0768|Golisopod|type=Bug|type2=Water|✔}}
+{{Moveentry/Champions|0780|Drampa|type=Normal|type2=Dragon|✔}}
+{{Moveentry/Champions|0818|Inteleon|type=Water|✔}}
+{{Moveentry/Champions|0866|Mr. Rime|type=Ice|type2=Psychic|✔|STAB='''}}
+{{Moveentry/Champions|0902|Basculegion|type=Water|type2=Ghost|form=All forms|✔}}
+{{Moveentry/Champions|0904|Overqwil|type=Dark|type2=Poison|✔}}
+{{Moveentry/Champions|0964|Palafin|type=Water|✔}}
+{{Moveentry/Champions|0978|Tatsugiri|type=Dragon|type2=Water|form=All forms|−}}
+{{Moveentry/Champions|0998|Baxcalibur|type=Dragon|type2=Ice|✔|STAB='''}}
+{{Movefoot/Champions|Ice}}
+
 ==In other games==
 ===[[Pokémon Mystery Dungeon series]]===
 Ice Beam inflicts damage and may leave the target {{DL|Status condition (Mystery Dungeon)|frozen}}. When used by a [[Gigantic Pokémon]] in [[Pokémon Mystery Dungeon: Gates to Infinity|Gates to Infinity]], Ice Beam has a base PP of 20 and a base accuracy of 90% and requires a turn to charge up.
@@ -564,7 +646,7 @@ Ice Beam inflicts damage and may leave the target {{DL|Status condition (Mystery
 {| class="roundy" style="margin:auto; background:#{{ice color}}; border:3px solid #{{ice color dark}}; text-align:center; width:80%"
 |- style="background: #{{ice color light}}"
 ! style="{{roundytl|5px}}" | Name
-! {{color2|000|Damage category|Category}}
+! {{color2|000|Move category|Category}}
 ! Move gauge cost
 ! MP<br>(uses)
 ! Base {{color2|000|power}}
@@ -620,11 +702,27 @@ Never misses. Has a chance (10%) of leaving the target frozen. Lowers the target
 
 Ignores passive skills that would reduce the damage of this attack. Ignores passive skills that would protect the target against a critical hit. Ignores the target's Enduring effect. Leaves the target frozen.
 |{{sync|Red|Articuno|Champion}}
+|- style="background:#fff"
+|Courage to Continue Ice Beam
+{{statustable|Special}}
+|2
+|—
+|300
+|360
+|100%
+|An opponent
+|—
+|'''Activation Condition:''' When your team's sync pair uses a sync move once.
+
+'''Deactivation Condition:''' When this move is used.
+
+Has a chance (10%) of leaving the target frozen. Increases the user's Sync Move ↑ Next effect by three ranks.
+|{{sync|Kieran|Furret|sygna=y}}
 |- style="background:#{{ice color dark}}"
 ! colspan=12 |{{color2|fff|Sync move|Sync move}}
 |- style="background: #{{ice color light}}"
 !Name
-!{{color2|000|Damage category|Category}}
+!{{color2|000|Move category|Category}}
 !colspan="2" |State
 !Base {{color2|000|power}}
 !Max {{color2|000|power}}
@@ -659,8 +757,9 @@ Notes:
 ==={{g|UNITE}}===
 {{MoveUNITE/Header|move=Ice Beam|type=Ice}}
 {{MoveUNITE|move=Ice Beam|pokemon=Lapras|level=7|cooldown=8|description=Has the user unleash an icy-cold beam of energy in the designated direction, dealing damage to opposing Pokémon it hits and freezing the ground. Opposing Pokémon on the frozen ground take damage over time and have their movement speed decreased, and they become frozen if they remain on the frozen ground for a set amount of time. When the user is on the frozen ground, its movement speed is increased.|upgradelevel=13|upgrade=Increases the length of time opposing Pokémon are frozen.}}
-{{MoveUNITE|move=Ice Beam|pokemon=Suicune|level=7|cooldown=7.5|description=Has the user fire an icy-cold beam of energy in the designated direction, dealing damage and applying a slowing effect to opposing Pokémon it hits. If the opposing Pokémon are drenched when hit, they are left frozen. If this move hits a flooded area, that area becomes frozen. A maximum of 2 uses can be kept in reserve for this move.|upgradelevel=13|upgrade=Strengthens the slowing effect applied to the opposing Pokémon hit by this move.}}
-|}</div></div>
+{{MoveUNITE|move=Ice Beam|pokemon=Articuno|level=7|cooldown=7|description=Has the user shoot out a beam of icy-cold energy in the designated direction, dealing damage to opposing Pokémon. If this move hits an opposing Pokémon that has a freeze counter, that Pokémon becomes frozen. If this move hits an opposing Pokémon that is frozen, the ice shatters to deal additional damage.|upgradelevel=13|upgrade=Increases the duration this move leaves opposing Pokémon frozen.}}
+{{MoveUNITE|move=Ice Beam|pokemon=Suicune|level=7|cooldown=8|description=Has the user fire an icy-cold beam of energy in the designated direction, dealing damage and applying a slowing effect to opposing Pokémon it hits. If the opposing Pokémon are drenched when hit, they are left frozen. If this move hits a flooded area, that area becomes frozen. A maximum of 2 uses can be kept in reserve for this move.|upgradelevel=13|upgrade=Strengthens the slowing effect applied to the opposing Pokémon hit by this move.}}
+{{MoveUNITE/Footer}}
 
 ===Description===
 {{movedesc|ice}}
@@ -676,7 +775,7 @@ Notes:
 
 ==In animation==
 ===Pokémon animated series===
-{{moveanime|exp=yes|type=ice|gen=The user strikes the target with an icy-cold blast. This may also leave the target frozen.|image1=Nurse Joy Latias Ice Beam.png|image1p=Latias|image2=Lusamine Absol Ice Beam.png|image2p=Absol|image3=Santa Claus Lapras Ice Beam.png|image3p=Lapras|image4=Goh Suicune Ice Beam.png|image4p=Suicune}}
+{{moveanime|exp=yes|type=ice|gen=The user attacks by shooting out a beam of icy-cold energy. This may also leave the target frozen.|image1=Nurse Joy Latias Ice Beam.png|image1p=Latias|image2=Lusamine Absol Ice Beam.png|image2p=Absol|image3=Santa Claus Lapras Ice Beam.png|image3p=Lapras|image4=Goh Suicune Ice Beam.png|image4p=Suicune}}
 {{movep|type=ice|ms=131|pkmn=Lapras|method=Lapras opens its mouth and a stream of water comes out. As soon as the water makes contact with the opponent, it instantly freezes; or, a white or light blue ball of energy forms in front of Lapras's mouth, and similarly-colored beams of energy shoot out of it at the opponent, freezing it.}}
 {{movemid|type=ice|user=Santa Claus|user1=Santa Claus's Lapras|startcode=Holiday Hi-Jynx|notes=Debut}}
 {{movemid|type=ice|user=Ash's Lapras|startcode=EP085|startname=Fit To Be Tide}}
@@ -738,7 +837,7 @@ Notes:
 {{movemid|type=ice|user=Buck|user1=Buck's Claydol|startcode=DP181|startname=Bucking the Treasure Trend!}}
 {{movep|type=ice|ms=361|pkmn=Snorunt|method=A light blue ball of energy appears in front of Snorunt's mouth. Light blue beams of energy are fired at the opponent from the ball, freezing anything they touch.}}
 {{movemid|type=ice|user=Ash's Snorunt|startcode=AG114|startname=Date Expectations|notes=Mastered in ''{{color2|000|AG123|Rhapsody in Drew}}''}}
-{{movemid|type=ice|user=Rising Volt Tacklers|user1=Rising Volt Tacklers' Snorunt|startcode=HZ032|startname=HZ032|notes={{color2|000|Terapagos's Exploration Diary}} segment}}
+{{movemid|type=ice|user=Rising Volt Tacklers#Pokémon|user1=Rising Volt Tacklers' Snorunt|startcode=HZ032|startname=HZ032|notes={{color2|000|Terapagos's Exploration Diary}} segment}}
 {{movep|type=ice|ms=362|pkmn=Glalie|method=Glalie charges a light blue ball of energy in between the horns on top of its head and fires light blue beams of energy from the ball. Anything the beams touch becomes frozen.}}
 {{movemid|type=ice|user=Ash's Glalie|startcode=AG123|startname=Rhapsody in Drew}}
 {{movep|type=ice|ms=105|pkmn=Marowak|method=A light blue ball of energy appears in front of Marowak's mouth, and it fires light blue beams of energy at the opponent from the ball that freezes anything it touches.}}
@@ -843,9 +942,9 @@ Notes:
 {{movemid|type=ice|user=Beartic (Pokémon)|user1=A wild Beartic|startcode=BW112|startname=Team Plasma's Pokémon Power Plot!}}
 {{movep|type=ice|ms=531|pkmn=Audino|method=Audino opens its mouth and forms an orb of light blue energy in front of its mouth and it fires multiple light blue beams of energy from the orb at the opponent.}}
 {{movemid|type=ice|user=Pokémon Trainer|user1=A Trainer's Audino|startcode=BW035|startname=Where Did You Go, Audino?}}
-{{movep|type=ice|ms=592|pkmn=Frillish|method=Frillish opens its mouth and a light blue ball of energy forms in front of it and it fires light blue beams from the ball at the opponent, freezing it.}}
+{{movep|type=ice|ms=592|pkmn=Frillish|method=Frillish opens his mouth and a light blue ball of energy forms in front of him and he fires light blue beams from the ball at the opponent, freezing it.}}
 {{movemid|type=ice|user=Frillish (Pokémon)|user1=Multiple wild Frillish|startcode=BW069|startname=Climbing the Tower of Success!}}
-{{movep|type=ice|ms=592F|pkmn=Frillish|method=Frillish opens its mouth and a light blue ball of energy forms in front of it and it fires light blue beams from the ball at the opponent, freezing it.}}
+{{movep|type=ice|ms=592F|pkmn=Frillish|method=Frillish opens her mouth and a light blue ball of energy forms in front of her and she fires light blue beams from the ball at the opponent, freezing it.}}
 {{movemid|type=ice|user=Frillish (Pokémon)|user1=Multiple wild Frillish|startcode=BW069|startname=Climbing the Tower of Success!}}
 {{movep|type=ice|ms=502|pkmn=Dewott|method=Dewott opens its mouth and a light blue ball of energy forms in front of it and it fires light blue beams of energy from the ball at the opponent, freezing it.}}
 {{movemid|type=ice|user=Burgundy|user1=Burgundy's Dewott|startcode=BW071|startname=Search for the Clubultimate!}}
@@ -907,17 +1006,17 @@ Notes:
 * In the English [[dub]] of ''[[EP099|The Mandrin Island Miss Match]]'', [[Lorelei|Prima]]'s {{p|Jynx}}'s {{m|Ice Punch}} is erroneously referred to as Ice Beam.
 
 ===Pokémon Black 2 and White 2 Animated Trailer===
-{{moveanime|type=ice|exp=yes|gen=The user fires a freezing ray of energy at the opponent.|image1=Hugh Samurott Ice Beam B2W2 Trailer.png |image1p=Samurott}}
+{{moveanime|type=ice|exp=yes|gen=The user attacks by shooting out a beam of icy-cold energy.|image1=Hugh Samurott Ice Beam B2W2 Trailer.png |image1p=Samurott}}
 {{movep|type=ice|ms=503|pkmn=Samurott|method=Samurott opens its mouth, forming a ball of light blue energy in front of it and fires light blue beams of energy from the ball at the opponent, freezing it.}}
 {{movebtm|type=ice|user=Hugh|user1=Hugh's Samurott|startcode=Pokémon Black Version 2 and Pokémon White Version 2 Animated Trailer}}
 
 ===Pokémon Origins===
-{{moveanime|exp=yes|type=ice|gen=The opponent is hit by a bolt of icy cold energy from the user.|image1=Lance Dragonite PO.png|image1p=Lapras}}
+{{moveanime|exp=yes|type=ice|gen=The user attacks by shooting out a beam of icy-cold energy.|image1=Lance Dragonite PO.png|image1p=Lapras}}
 {{movep|type=ice|ms=131|pkmn=Lapras|method=Lapras fires a light blue beam from its mouth at the opponent.}}
 {{movebtm|type=ice|user=Red (Origins)|user1=Red's Lapras|startcode=PO04|startname=File 4: Charizard|notes=Debut}}
 
 ===Pokémon Generations===
-{{moveanime|exp=yes|type=ice|gen=The user fires a beam of icy cold energy at the opponent.|image1=Buck Claydol Ice Beam PG.png|image1p=Claydol|image2=Zinzolin Weavile Cryogonal Ice Beam PG.png|image2p=Cryogonal and Weavile}}
+{{moveanime|exp=yes|type=ice|gen=The user attacks by shooting out a beam of icy-cold energy.|image1=Buck Claydol Ice Beam PG.png|image1p=Claydol|image2=Zinzolin Weavile Cryogonal Ice Beam PG.png|image2p=Cryogonal and Weavile}}
 {{movep|type=ice|ms=344|pkmn=Claydol|method=Claydol fires a beam of light blue energy from in front of its body at the opponent.}}
 {{movemid|type=ice|user=Buck|user1=Buck's Claydol|startcode=PG12|startname=The Magma Stone|notes=Debut}}
 {{movep|type=ice|ms=615|pkmn=Cryogonal|method=Cryogonal fires a light blue beam from in front of its body at the opponent.}}
@@ -926,121 +1025,138 @@ Notes:
 {{movebtm|type=ice|user=Zinzolin|user1=Zinzolin's Weavile|startcode=PG14|startname=The Frozen World}}
 
 ===Pokémon Masters Animated Trailer===
-{{moveanime|exp=yes|type=ice|gen=The opponent is hit by a bolt of icy cold energy from the user.|image1=Barry Piplup Ice Beam Masters Trailer.png|image1p=Piplup}}
+{{moveanime|exp=yes|type=ice|gen=The user attacks by shooting out a beam of icy-cold energy.|image1=Barry Piplup Ice Beam Masters Trailer.png|image1p=Piplup}}
 {{movep|type=ice|ms=393|pkmn=Piplup|method=Piplup fires a beam of light blue energy from its mouth at the opponent.}}
 {{movebtm|type=ice|user=Barry (Masters)|user1=Barry's Piplup|startcode=Pokémon Masters Animated Trailer}}
 
 ==In the manga==
 ===Ash & Pikachu===
-{{Movemanga|type=Ice|gen= The user strikes the target with an icy-cold beam of energy.|image1=Noland Articuno Ice Beam AP.png|image1p=Articuno}}
-{{movep|type=Ice|ms=144|pkmn=Articuno|method=Articuno fires a beam of icy energy from its beak at the opponent.}}
+{{Movemanga|type=Ice|gen=The user attacks by shooting out a beam of icy-cold energy.|image1=Noland Articuno Ice Beam AP.png|image1p=Articuno}}
+{{movep|type=Ice|ms=0144|pkmn=Articuno|method=Articuno fires a beam of icy energy from its beak at the opponent.}}
 {{movebtmManga|type=Ice|user=Noland's Articuno|startcode=SP33|startname=Off To The Battle Frontier!!|notes=Debut}}
 
 ===Pokémon Battrio: Aim to be Battrio Master!===
-{{movemanga|type=ice|exp=yes|gen=The user fires a freezing beam of energy at the opponent.|image1=Ryuu Kyogre Ice Beam.png|image1p=Kyogre}}
-{{movep|type=ice|ms=382|pkmn=Kyogre|method=Kyogre fires a freezing beam of energy from its mouth at the opponent.}}
+{{movemanga|type=ice|exp=yes|gen=The user attacks by shooting out a beam of icy-cold energy.|image1=Ryuu Kyogre Ice Beam.png|image1p=Kyogre}}
+{{movep|type=ice|ms=0382|pkmn=Kyogre|method=Kyogre fires a freezing beam of energy from its mouth at the opponent.}}
 {{movebtmManga|type=ice|user=Ryū Tendō|user1=Ryū's Kyogre|startcode=ABM15|notes=Debut}}
 
 ===The Electric Tale of Pikachu===
-{{Movemanga|type=ice|exp=yes|gen=The user strikes the target with an icy-cold blast. This may also leave the target frozen.|image1=Drake Dragonite Ice Beam EToP.png|image1p=Dragonite|image2=Gary Slowpoke Ice Beam EToP.png|image2p=Slowpoke}}
-{{movep|type=ice|ms=149|pkmn=Dragonite|method=Dragonite shoots a beam of energy from its mouth at the opponent. While the beam travels through the air, it turns into ice.}}
+{{Movemanga|type=ice|exp=yes|gen=The user attacks by shooting out a beam of icy-cold energy. This may also leave the target frozen.|image1=Drake Dragonite Ice Beam EToP.png|image1p=Dragonite|image2=Gary Slowpoke Ice Beam EToP.png|image2p=Slowpoke}}
+{{movep|type=ice|ms=0149|pkmn=Dragonite|method=Dragonite shoots a beam of icy-cold energy from its mouth at the opponent. While the beam travels through the air, it turns into ice.}}
 {{movemid|type=ice|user=Drake's Dragonite|startcode=ET18|startname=Pikachu's Plan|notes=Debut}}
-{{movep|type=ice|ms=079|pkmn=Slowpoke|method=Slowpoke shoots a beam of icy energy from its mouth, freezing the opponent.}}
+{{movep|type=ice|ms=0079|pkmn=Slowpoke|method=Slowpoke shoots a beam of icy-cold energy from its mouth, freezing the opponent.}}
 {{movebtmManga|type=ice|user=Gary Oak|user1=Gary's Slowpoke|startcode=ET19|startname=Ash vs. Gary}}
 
 ===How I Became a Pokémon Card===
-{{Movemanga|type=Ice|gen=The user fires a transparent ray of freezing energy at the opponent.|image1=Shellder Ice Beam HIBAPC.png|image1p=Shellder}}
-{{movep|type=Tcg water|ms=090|pkmn=Shellder|method=Shellder fires a ray of freezing energy from its body at the opponent.}}
+{{Movemanga|type=Ice|gen=The user attacks by shooting out a beam of icy-cold energy.|image1=Shellder Ice Beam HIBAPC.png|image1p=Shellder}}
+{{movep|type=Tcg water|ms=0090|pkmn=Shellder|method=Shellder fires a ray of freezing energy from its body at the opponent.}}
 {{movebtmManga|type=Tcg water|user=Shellder (Pokémon)|user1=A wild Shellder|startcode=PW02|startname=Team Rocket and Dark Charmeleon|notes=Debut}}
 
 ===Movie adaptations===
-{{Movemanga|type=Ice|gen=The user fires a beam of freezing energy at the opponent.|image1=Kai Empoleon Ice Beam M10 manga.png|image1p=Empoleon}}
-{{movep|type=Ice|ms=395|pkmn=Empoleon|method=Empoleon fires a beam of freezing energy from its mouth at the opponent.}}
-{{movebtmManga|type=Ice|user=Kai (movie)|user1=Kai's Empoleon|startcode=The Rise of Darkrai (manga)|startname=The Rise of Darkrai|notes=Debut}}
+{{Movemanga|type=Ice|gen=The user attacks by shooting out a beam of icy-cold energy.|image1=Dawn Buneary Ice Beam M11 manga.png|image1p=Buneary|image2=Kyurem Ice Beam M15 manga.png|image2p=Kyurem|image3=Kai Empoleon Ice Beam M10 manga.png|image3p=Empoleon|image4=Alva Mega Glalie Ice Beam M19 manga.png|image4p=Mega Glalie}}
+{{movep|type=Ice|ms=0395|pkmn=Empoleon|method=Empoleon fires a beam of freezing energy from its mouth at the opponent.}}
+{{movemid|type=Ice|user=Kai (M10)|user1=Kai's Empoleon|startcode=The Rise of Darkrai (manga)|startname=The Rise of Darkrai|notes=Debut}}
+{{movep|type=Ice|ms=0427|pkmn=Buneary|method=Buneary fires multiple beams of freezing energy from its mouth at the opponent.}}
+{{movemid|type=Ice|user=Dawn's Buneary|startcode=Giratina and the Sky Warrior (manga)|startname=Giratina and the Sky Warrior}}
+{{movep|type=Ice|ms=0646|pkmn=Kyurem|method=Kyurem fires multiple beams of freezing energy from its mouth at the opponent.}}
+{{movemid|type=Ice|user=Kyurem (M15)|startcode=Kyurem VS. The Sword of Justice (manga)|startname=Kyurem VS. The Sword of Justice}}
+{{movep|type=Ice|ms=0362M|pkmn=Glalie|method=Mega Glalie fires a beam of freezing energy from its mouth at the opponent.}}
+{{movebtmManga|type=Ice|user=Alva|user1=Alva's Glalie|startcode=Volcanion and the Mechanical Marvel (manga)|startname=Volcanion and the Mechanical Marvel}}
 
 ===Magical Pokémon Journey===
-{{movemanga|type=ice|exp=yes|gen=The user fires a beam of freezing energy at the opponent, freezing them.|image1=Marimaru Ice Beam.png|image1p=Marill}}
-{{movep|type=ice|ms=183|pkmn=Marill|method=Marill fires a beam of freezing energy from its mouth at the opponent, freezing them.}}
+{{movemanga|type=ice|exp=yes|gen=The user attacks by shooting out a beam of icy-cold energy. This may also leave the target frozen.|image1=Marimaru Ice Beam.png|image1p=Marill}}
+{{movep|type=ice|ms=0183|pkmn=Marill|method=Marill fires a beam of freezing energy from its mouth at the opponent, freezing them.}}
 {{movebtmManga|type=ice|user=Marimaru|startcode=PPP44|startname=Apricot, the Super Heroine!!|notes=Debut}}
 
 ===Phantom Thief Pokémon 7===
-{{Movemanga|type=ice|exp=yes|gen=The user shoots a freezing blast of energy at the opponent.|image1=Lily Dusknoir Ice Beam P7.png|image1p=Dusknoir|image2=Galactic 2 Rampardos Ice Beam P7.png|image2p=Rampardos}}
-{{movep|type=ice|ms=477|pkmn=Dusknoir|method=Dusknoir fires a beam of energy from its eye at the opponent. The beam freezes anything it hits.}}
+{{Movemanga|type=ice|exp=yes|gen=The user attacks by shooting out a beam of icy-cold energy. This may also leave the target frozen.|image1=Lily Dusknoir Ice Beam P7.png|image1p=Dusknoir|image2=Galactic 2 Rampardos Ice Beam P7.png|image2p=Rampardos}}
+{{movep|type=ice|ms=0477|pkmn=Dusknoir|method=Dusknoir fires a beam of icy-cold energy from its eye at the opponent. The beam freezes anything it hits.}}
 {{Movemid|type=ice|user=Lily (Pokémon 7)|user1=Lily's Dusknoir|startcode=P7-07|startname=Stolen Memories|notes=Debut}}
-{{movep|type=ice|ms=409|pkmn=Rampardos|method=Rampardos fires a freezing beam of energy from its mouth at the opponent.}}
+{{movep|type=ice|ms=0409|pkmn=Rampardos|method=Rampardos fires a freezing beam of energy from its mouth at the opponent.}}
 {{movebtmManga|type=ice|user=Team Galactic Grunt (Trainer class)|user1=Team Galactic's Rampardos|startcode=P7-10|startname=Breaking Into An Enemy's Lair!}}
 
 ===Pokémon Adventures===
-{{movemanga|type=ice|exp=yes|gen=The foe is struck with an icy-cold beam of energy. It may also freeze the target solid.|image1=Poli Ice Beam.png|image1p=Poliwrath|image2=Feefee Feebas Ice Beam Adventures.png|image2p=Feebas|image3=Costa Ice Beam.png|image3p=Carracosta|image4=Latias Ice Beam Adventures.png|image4p=Latias}}
-{{movep|type=ice|ms=061|pkmn=Poliwhirl|method=Poliwhirl releases a beam of cold wind from its stomach or the palm of its hand at the opponent, freezing it.}}
+{{movemanga|type=ice|exp=yes|gen=The user attacks by shooting out a beam of icy-cold energy. This may also leave the target frozen.|image1=Poli Ice Beam.png|image1p=Poliwrath|image2=Feefee Feebas Ice Beam Adventures.png|image2p=Feebas|image3=Costa Ice Beam.png|image3p=Carracosta|image4=Latias Ice Beam Adventures.png|image4p=Latias}}
+{{movep|type=ice|ms=0061|pkmn=Poliwhirl|method=Poliwhirl releases a beam of cold wind from its stomach or the palm of its hand at the opponent, freezing it.}}
 {{movemid|type=ice|user=Poli|user1=Red's Poli|startcode=PS005|startname=Onix Is On!|notes=Debut}}
-{{movep|type=ice|ms=062|pkmn=Poliwrath|method=Poliwrath fires a see-through beam from its hand at the opponent, freezing it.}}
+{{movep|type=ice|ms=0062|pkmn=Poliwrath|method=Poliwrath fires a transparent beam of icy-cold energy from its hand at the opponent, freezing it.}}
 {{movemid|type=ice|user=Poli|user1=Red's Poli|startcode=PS012|startname=Wake Up—You're Snorlax!}}
-{{movep|type=ice|ms=144|pkmn=Articuno|method=Articuno releases a powerful wind from its body at the opponent, freezing it.}}
+{{movep|type=ice|ms=0144|pkmn=Articuno|method=Articuno releases a powerful wind from its body at the opponent, freezing it.}}
 {{movemid|type=ice|user=Legendary birds (Adventures)#Articuno|user1=Green's Articuno|startcode=PS031|startname=The Art of Articuno}}
-{{movep|type=ice|ms=087|pkmn=Dewgong|method=Dewgong opens its mouth and a ball of energy forms inside it and fires a beam from the orb at the opponent, freezing it.}}
+{{movep|type=ice|ms=0087|pkmn=Dewgong|method=Dewgong opens its mouth and a ball of icy-cold energy forms inside it and fires a beam from the orb at the opponent, freezing it.}}
 {{movemid|type=ice|user=Lorelei|user1=Lorelei's Dewgong|startcode=PS045|startname=Cloystered}}
-{{movep|type=ice|ms=138|pkmn=Omanyte|method=Omanyte releases a sparkling beam from under its tentacles at the opponent, freezing it.}}
+{{movep|type=ice|ms=0138|pkmn=Omanyte|method=Omanyte releases a sparkling beam of icy-cold energy from under its tentacles at the opponent, freezing it.}}
 {{movemid|type=ice|user=Omny|user1=Yellow's Omny|startcode=PS056|startname=The Coming of Slowpoke (Eventually)}}
-{{movep|type=ice|ms=124|pkmn=Jynx|method=Jynx creates a doll out of ice that resembles a person. If the ice doll has a mark put on it, an ice handcuff will appear on the person the doll resembles.}}
+{{movep|type=ice|ms=0124|pkmn=Jynx|method=Jynx creates a doll out of ice that resembles a person. If the ice doll has a mark put on it, an ice handcuff will appear on the person the doll resembles.}}
 {{movemid|type=ice|user=Lorelei|user1=Lorelei's Jynx|startcode=PS068|startname=Jigglypuff Jive}}
-{{movep|type=ice|ms=091|pkmn=Cloyster|method=Cloyster releases two sparkling beams from the larger horns on both sides of its shell at the opponent.}}
+{{movep|type=ice|ms=0091|pkmn=Cloyster|method=Cloyster releases two sparkling beams of icy-cold energy from the larger horns on both sides of its shell at the opponent.}}
 {{movemid|type=ice|user=Lorelei's Cloyster|startcode=PS073|startname=Valiant Venomoth!}}
-{{movep|type=ice|ms=139|pkmn=Omastar|method=An orb of energy forms in front of Omastar's mouth and it fires a beam from the ball at the opponent.}}
+{{movep|type=ice|ms=0139|pkmn=Omastar|method=An orb of icy-cold energy forms in front of Omastar's mouth and it fires a beam from the ball at the opponent.}}
 {{movemid|type=ice|user=Omny|user1=Yellow's Omny|startcode=PS090|startname=The Legend}}
-{{movep|type=ice|ms=224|pkmn=Octillery|method=Octillery releases a sparkling beam of ice at the opponent.}}
+{{movep|type=ice|ms=0224|pkmn=Octillery|method=Octillery releases a sparkling beam of ice at the opponent.}}
 {{movemid|type=ice|user=Team Rocket Elite Trio|user1=Ken's Octillery|startcode=PS127|startname=Miltank Melee}}
-{{movep|type=ice|ms=349|pkmn=Feebas|method=Feebas releases a beam of energy from its mouth at the opponent, freezing it.}}
+{{movep|type=ice|ms=0349|pkmn=Feebas|method=Feebas releases a beam of icy-cold energy from its mouth at the opponent, freezing it.}}
 {{movemid|type=ice|user=Feefee|user1=Ruby's Feefee|startcode=PS211|startname=Hanging Around With Slaking III}}
-{{movep|type=ice|ms=362|pkmn=Glalie|method=Glalie releases two beams of energy from its eyes at the opponent, freezing whatever it touches.}}
+{{movep|type=ice|ms=0362|pkmn=Glalie|method=Glalie releases two beams of icy-cold energy from its eyes at the opponent, freezing whatever it touches.}}
 {{movemid|type=ice|user=Glalie (Pokémon)|user1=The Battle Factory's Glalie|startcode=PS307|startname=Gotcha Where I Wantcha, Glalie}}
-{{movep|type=ice|ms=394|pkmn=Prinplup|method=Prinplup releases a beam of energy from its beak at the opponent, freezing it.}}
+{{movep|type=ice|ms=0394|pkmn=Prinplup|method=Prinplup releases a beam of icy-cold energy from its beak at the opponent, freezing it.}}
 {{movemid|type=ice|user=Platinum's Prinplup|startcode=PS351|startname=Perturbed by Pachirisu}}
-{{movep|type=ice|ms=565|pkmn=Carracosta|method=Carracosta fires a beam of energy from its mouth at the opponent, freezing it.}}
+{{movep|type=ice|ms=0565|pkmn=Carracosta|method=Carracosta fires a beam of icy-cold energy from its mouth at the opponent, freezing it.}}
 {{movemid|type=ice|user=Costa|user1=Black's Costa|startcode=PS517|startname=Something Suspicious}}
-{{movep|type=ice|ms=615|pkmn=Cryogonal|method=Cryogonal fires a beam of energy from its mouth at the opponent, freezing it.}}
+{{movep|type=ice|ms=0615|pkmn=Cryogonal|method=Cryogonal fires a beam of icy-cold energy from its mouth at the opponent, freezing it.}}
 {{movemid|type=ice|user=Zinzolin|user1=Zinzolin's Cryogonal|startcode=PS518|startname=True Friends|notes=First mentioned in ''{{color2|000|PS514|The Tournament Continues}}''}}
-{{movep|type=ice|ms=380|pkmn=Latias|method=Latias fires a beam of energy from the triangle on her chest at the opponent, freezing it.}}
+{{movep|type=ice|ms=0380|pkmn=Latias|method=Latias fires a beam of icy-cold energy from the triangle on her chest at the opponent, freezing it.}}
 {{movebtmManga|type=ice|user=Eon duo (Adventures)#Latias|user1=Latias (Adventures)|startcode=PS609|startname=Kyogre Returns}}
 
 * In ''[[PS050|Lapras Lazily]]'', [[Evan]]'s {{p|Lapras}} was revealed to know Ice Beam by {{adv|Blue}}'s [[Pokédex]] .
 * In ''[[PS310|Just My Luck...Shuckle]]'', {{adv|Crystal}}'s {{p|Starmie}} and [[Lucy]]'s {{p|Milotic}} were revealed to know Ice Beam by {{adv|Emerald}}'s Pokédex.
 
 ===Pocket Monsters Diamond & Pearl===
-{{movemanga|type=ice|exp=yes|gen=The user releases a beam of freezing energy at the opponent.|image1=Dawn Buneary Ice Beam PDP.png|image1p=Buneary}}
-{{movep|type=ice|ms=427|pkmn=Buneary|method=Buneary releases a beam of freezing energy from its mouth at the opponent.}}
+{{movemanga|type=ice|exp=yes|gen=The user attacks by shooting out a beam of icy-cold energy.|image1=Dawn Buneary Ice Beam PDP.png|image1p=Buneary}}
+{{movep|type=ice|ms=0427|pkmn=Buneary|method=Buneary releases a beam of freezing energy from its mouth at the opponent.}}
 {{movebtmManga|type=ice|user=Dawn's Buneary|startcode=PDP22|startname=Saving Sharpedo!|notes=Debut}}
 
 ===Pokémon Diamond and Pearl Adventure!===
-{{Movemanga|type=ice|exp=yes|gen=The user fires a beam of freezing energy at the opponent, freezing them.|image1=Cyrus Weavile Ice Beam DPA.png|image1p=Weavile|image2=Candice Regice Ice Beam DPA.png|image2p=Regice}}
-{{movep|type=ice|ms=461|pkmn=Weavile|method=Weavile forms a ball of energy in front of its hand and fires a beam of freezing energy from it at the opponent.}}
+{{Movemanga|type=ice|exp=yes|gen=The user attacks by shooting out a beam of icy-cold energy. This may also leave the target frozen.|image1=Cyrus Weavile Ice Beam DPA.png|image1p=Weavile|image2=Candice Regice Ice Beam DPA.png|image2p=Regice}}
+{{movep|type=ice|ms=0461|pkmn=Weavile|method=Weavile forms a ball of energy in front of its hand and fires a beam of freezing energy from it at the opponent.}}
 {{Movemid|type=ice|user=Cyrus|user1=Cyrus's Weavile|startcode=DPA08|startname=Team Galactic's Conspiracy, Revealed!!|notes=Debut}}
-{{movep|type=ice|ms=378|pkmn=Regice|method=Regice fires beams of energy from its hands at the opponent, freezing them.}}
+{{movep|type=ice|ms=0378|pkmn=Regice|method=Regice fires beams of energy from its hands at the opponent, freezing them.}}
 {{movebtmManga|type=ice|user=Candice|user1=Candice's Regice|startcode=DPA14|startname=A Novel Test!!}}
 
 * [[Mitsumi]] mentioned that her {{p|Glaceon}} used Ice Beam in ''[[DPA23|A New Battle Begins!]]'', but the move was executed off-panel.
 
 ===Pokémon Gold & Silver: The Golden Boys===
-{{Movemanga|type=ice|exp=yes|gen=The user fires a freezing beam of energy at the opponent.|image1=Falkner Articuno Ice Beam Golden Boys.png|image1p=Articuno}}
-{{movep|type=ice|ms=144|pkmn=Articuno|method=Articuno fires a beam of freezing energy from its mouth at the opponent.}}
+{{Movemanga|type=ice|exp=yes|gen=The user attacks by shooting out a beam of icy-cold energy.|image1=Falkner Articuno Ice Beam Golden Boys.png|image1p=Articuno}}
+{{movep|type=ice|ms=0144|pkmn=Articuno|method=Articuno fires a beam of freezing energy from its mouth at the opponent.}}
 {{movebtmManga|type=ice|user=Falkner|user1=Falkner's Articuno|startcode=GB03|startname=The Legendary Pokémon Appears!|notes=Debut}}
 
+===Pokémon Journeys===
+{{movemanga|type=ice|exp=yes|gen=The user attacks by shooting out a beam of icy-cold energy.|image1=Iris Dragonite Ice Beam JNM.png|image1p=Dragonite|image2=Goh Ninetales Ice Beam JNM.png|image2p=Alolan Ninetales|image3=Goh Suicune Ice Beam JNM.png|image3p=Suicune|image4=Regice Ice Beam JNM.png|image4p=Regice}}
+{{movep|type=ice|ms=0245|pkmn=Suicune|method=Suicune fires a beam of freezing energy from its mouth at the opponent.}}
+{{movemid|type=ice|user=Goh's Suicune|startcode=JNM16|startname=Healing the Healer!|notes=Debut}}
+{{movep|type=ice|ms=0149|pkmn=Dragonite|method=Dragonite fires a beam of freezing energy from its mouth at the opponent.}}
+{{movemid|type=ice|user=Iris's Dragonite|startcode=JNM19|startname=Thrash of the Titans!}}
+{{movep|type=ice|ms=0038A|pkmn=Ninetales|method=Alolan Ninetales fires a beam of freezing energy from its mouth at the opponent.}}
+{{movemid|type=ice|user=Goh|user1=Goh's Ninetales|startcode=JNM21|startname=Leaping Toward the Dream!}}
+{{movep|type=ice|ms=0378|pkmn=Regice|method=Regice fires a beam of freezing energy from in front of its face at the opponent.}}
+{{movebtmManga|type=ice|user=Regice (Pokémon)|user1=A wild Regice|startcode=JNM21|startname=Leaping Toward the Dream!}}
+
 ===Pocket Monsters Platinum: Aim to Be Battle King!!===
-{{movemanga|type=ice|exp=yes|gen=The user fires a beam of energy at the opponent.|image1=Yuu Shirogane Glaceon Ice Beam.png|image1p=Glaceon}}
-{{movep|type=ice|ms=471|pkmn=Glaceon|method=Glaceon fires a beam of energy from its mouth at the opponent.}}
+{{movemanga|type=ice|exp=yes|gen=The user attacks by shooting out a beam of icy-cold energy.|image1=Yuu Shirogane Glaceon Ice Beam.png|image1p=Glaceon}}
+{{movep|type=ice|ms=0471|pkmn=Glaceon|method=Glaceon fires a beam of icy-cold energy from its mouth at the opponent.}}
 {{movebtmManga|type=ice|user=Yū Shirogane|user1=Yū's Glaceon|startcode=PBK2|notes=Debut}}
 
 ===Pokémon Pocket Monsters===
-{{Movemanga|type=Ice|gen=The user fires a beam of ice at the oppponent.|image1=Articuno Ice Beam PM.png|image1p=Articuno|image2=Lorelei Lapras Ice Beam PM.png|image2p=Lapras|image3=Red Articuno Ice Beam PM.png|image3p=Red's Articuno}}
-{{movep|type=Ice|ms=144|pkmn=Articuno|method=Articuno flaps its wings, releasing freezing energy from them at the opponent. When the energy hits the opponent, they get frozen.}}
+{{Movemanga|type=Ice|gen=The user attacks by shooting out a beam of icy-cold energy. This may also leave the target frozen.|image1=Articuno Ice Beam PM.png|image1p=Articuno|image2=Lorelei Lapras Ice Beam PM.png|image2p=Lapras|image3=Red Articuno Ice Beam PM.png|image3p=Red's Articuno}}
+{{movep|type=Ice|ms=0144|pkmn=Articuno|method=Articuno flaps its wings, releasing freezing energy from them at the opponent. When the energy hits the opponent, they get frozen.}}
 {{movemid|type=Ice|user=Red (Pocket Monsters)|user1=Red's Articuno|startcode=PM013|startname=The Legendary Pokémon Appears!!|notes=Debut}}
 {{movemid|type=Ice|user=Legendary birds (M02)|user1=Articuno (M02)|startcode=PM058|startname=Get Lugia!}}
-{{movep|type=Ice|ms=131|pkmn=Lapras|method=Lapras fires a beam of cold air at the opponent, freezing them.}}
+{{movep|type=Ice|ms=0131|pkmn=Lapras|method=Lapras fires a beam of cold air at the opponent, freezing them.}}
 {{movebtmManga|type=Ice|user=Lorelei|user1=Lorelei's Lapras|startcode=PM033|startname=To the Pokémon League!!}}
 
 ===Pokémon Try Adventure===
 {{movemanga|type=ice|exp=yes|gen=The user fires a beam of freezing energy at the opponent.|image1=Chacha Ice Beam.png|image1p=Piplup}}
-{{movep|type=ice|ms=393|pkmn=Piplup|method=Piplup fires a beam of energy from its mouth at the opponentr.}}
+{{movep|type=ice|ms=0393|pkmn=Piplup|method=Piplup fires a beam of energy from its mouth at the opponent.}}
 {{movebtmManga|type=ice|user=Katsuya|user1=Katsuya's Chacha|startcode=TA21|notes=Debut}}
 
 ==In other generations==
@@ -1068,6 +1184,7 @@ Notes:
 |genVIII2=Ice Beam VIII 2
 |LA=Ice Beam LA
 |ZA=Ice Beam ZA
+|ZA2=Ice Beam ZA 2
 }}
 
 ===Side series games===
@@ -1082,6 +1199,8 @@ Notes:
 {{Movegen
 |type=ice
 |PBR=Ice Beam PBR
+|Champs=Ice Beam Champs
+|Champs2=Ice Beam Champs 2
 }}
 
 ===Spin-off series games===
@@ -1100,6 +1219,7 @@ Notes:
 ==Trivia==
 * Though Ice Beam freezes its targets very often in the {{pkmn|animated series}}, it has a very low chance of freezing the opponent in the {{pkmn|games}} (10%).
 * Every {{type|Ice}} Pokémon can learn this move except for {{p|Snom}}, {{p|Chien-Pao}}, and {{p|Rotom|Frost Rotom}}.
+* In [[Pokémon UNITE]], a single icon is used for Ice Beam between {{p|Lapras}}, {{p|Articuno}}, and {{p|Suicune}}, in contrast to other moves (such as {{m|Surf}} and {{m|Swift}}) that are shared between multiple Pokémon, but feature different icons for each species.
 
 ==In other languages==
 {{Langtable|color={{ice color}}|bordercolor={{ice color dark}}

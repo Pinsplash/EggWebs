@@ -125,6 +125,9 @@ function ValidateMatchup(ClosedList, ParentList, Mother, Child, Father, BottomCh
 	{
 		if (LearnersMatchSpecies(CurrentLearner, Father))
 			return [FATHER_ALREADY_IN_CHAIN, "Redundant: Father already part of breeding chain"];
+		//alternate version of this check i accidentally made while trying to fix a different bug
+		//i think this may be useful but i don't know what for yet
+		//if (!LearnersMatchSpecies(CurrentLearner, Child) && (NewCommonEggGroup === LearnerEggGroup(CurrentLearner, 1) || NewCommonEggGroup === LearnerEggGroup(CurrentLearner, 2)))
 		if (OldCommonEggGroup === NewCommonEggGroup)
 			return [EGG_GROUP_ALREADY_IN_CHAIN, "Redundant: Already went to this Egg Group: " + NewCommonEggGroup];
 		if (CurrentLearner && ParentList[CurrentLearner["Instances"][0]["LearnID"]])

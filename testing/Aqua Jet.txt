@@ -11,7 +11,7 @@
 |damagecategory=Physical
 |basepp=20
 |maxpp=32
-|power=40
+|power={{tt|40|30 in Legends: Z-A}}
 |accuracy=100
 |priority=+1
 |gen=IV
@@ -80,6 +80,7 @@ Like all other moves that previously possessed priority, Aqua Jet causes the use
 {{movedescentry|{{gameabbrev8|LA}}|The user lunges at the target to deal damage, moving at a speed that makes it almost invisible. This also raises the user's action speed.}}
 {{movedescentry|{{gameabbrev9|SV}}|The user lunges at the target to inflict damage, moving at blinding speed. This move always goes first.}}
 {{movedescentry|{{gameabbrev9|ZA}}|The user attacks by lunging toward targets with blinding speed.}}
+{{movedescentry|{{gameabbrevss|CHP}}|—}}
 |}
 |}{{left clear}}
 
@@ -182,15 +183,31 @@ Like all other moves that previously possessed priority, Aqua Jet causes the use
 {{Moveentry/1|0184|Azumarill|type=Water|type2=Fairy|2|Water 1|Fairy|[[Terastal phenomenon|Wild Tera Pokémon]] - [[Casseroya Lake]]{{sup/9|SV}}|STAB='''}}
 {{Movefoot|Water|1}}
 
-==In other games==
-===[[Pokémon Mystery Dungeon series]]===
-{{MDMoveheader|type=water}}
-{{MDMoveRow|game=TDS|pow=4|pp=18|acc=88%|range=2 tiles away|target=Enemy|cuts=Yes}}
-{{MDMoveRow|game=BSL|pow=4|pp=18|acc=88%|range=2 tiles away|target=Enemy|cuts=Yes}}
-{{MDMoveRow|game=GTI|pow=3|powmax=99|pp=18|ppmax=50|acc=90%|accmax=98%|range=2 tiles away|target=Enemy|cuts=No}}
-{{MDMoveRow|game=SMD|pow=3|powmax=50|pp=18|ppmax=30|acc=90%|accmax=98%|range=2 tiles away|target=Enemy|cuts=No}}
-{{MDMovefoot|type=water|TDS=yes|BSL=yes|GTI=yes|SMD=yes|RTDX=yes}}
+===In {{g|Champions}}===
+{{Movehead/Champions|Water}}
+{{Moveentry/Champions|0009|Blastoise|type=Water|✔|STAB='''}}
+{{Moveentry/Champions|0121|Starmie|type=Water|type2=Psychic|✔|STAB='''}}
+{{Moveentry/Champions|0128|formsig=PA|Tauros|type=Fighting|type2=Water|form=Paldean Form<br>(Aqua Breed)|✔|STAB='''}}
+{{Moveentry/Champions|0149|Dragonite|type=Dragon|type2=Flying|✔}}
+{{Moveentry/Champions|0160|Feraligatr|type=Water|✔|STAB='''}}
+{{Moveentry/Champions|0184|Azumarill|type=Water|type2=Fairy|✔|STAB='''}}
+{{Moveentry/Champions|0211|Qwilfish|type=Water|type2=Poison|✔|STAB='''}}
+{{Moveentry/Champions|0319|Sharpedo|type=Water|type2=Dark|✔|STAB='''}}
+{{Moveentry/Champions|0395|Empoleon|type=Water|type2=Steel|✔|STAB='''}}
+{{Moveentry/Champions|0503|Samurott|type=Water|✔|STAB='''}}
+{{Moveentry/Champions|0503|formsig=H|Samurott|type=Water|type2=Dark|form=Hisuian Form|✔|STAB='''}}
+{{Moveentry/Champions|0614|Beartic|type=Ice|✔}}
+{{Moveentry/Champions|0693|Clawitzer|type=Water|✔|STAB='''}}
+{{Moveentry/Champions|0730|Primarina|type=Water|type2=Fairy|✔|STAB='''}}
+{{Moveentry/Champions|0768|Golisopod|type=Bug|type2=Water|✔|STAB='''}}
+{{Moveentry/Champions|0818|Inteleon|type=Water|✔|STAB='''}}
+{{Moveentry/Champions|0902|Basculegion|type=Water|type2=Ghost|form=All forms|✔|STAB='''}}
+{{Moveentry/Champions|0904|Overqwil|type=Dark|type2=Poison|✔}}
+{{Moveentry/Champions|0914|Quaquaval|type=Water|type2=Fighting|✔|STAB='''}}
+{{Moveentry/Champions|0964|Palafin|type=Water|✔|STAB='''}}
+{{Movefoot/Champions|Water}}
 
+==In other games==
 ===[[Pokémon GO]]===
 {{GoChargedAttack
 |id=57
@@ -202,7 +219,7 @@ Like all other moves that previously possessed priority, Aqua Jet causes the use
 |damage_window=1.6 - 2
 |pow_trainer=70
 |energy_trainer=40
-|users={{MSP/GO|0007|Squirtle}}{{MSP/GO|0008|Wartortle}}{{MSP/GO|0128PA|Tauros|Paldean Tauros (Aqua Breed)}}{{MSP/GO|0140|Kabuto}}{{MSP/GO|0158|Totodile}}{{MSP/GO|0283|Surskit}}{{MSP/GO|0318|Carvanha}}{{MSP/GO|0341|Corphish}}{{MSP/GO|347|Anorith}}{{MSP/GO|370|Luvdisc}}{{MSP/GO|418|Buizel}}{{MSP/GO|419|Floatzel}}{{MSP/GO|550|Basculin|Red-Striped Form}}{{MSP/GO|550B|Basculin|Blue-Striped Form}}{{MSP/GO|0550W|Basculin|White-Striped Form}}{{MSP/GO|0647|Keldeo}}{{MSP/GO|0647R|Keldeo|Resolute Form}}{{MSP/GO|0692|Clauncher}}{{MSP/GO|0728|Popplio}}{{MSP/GO|0729|Brionne}}{{MSP/GO|0768|Golisopod}}{{MSP/GO|0892R|Urshifu|Rapid Strike Style}}{{MSP/GO|0912|Quaxly}}{{MSP/GO|0913|Quaxwell}}{{MSP/GO|0914|Quaquaval}}
+|users={{MSP/GO|0007|Squirtle}}{{MSP/GO|0008|Wartortle}}{{MSP/GO|0121|Starmie}}{{MSP/GO|0128PA|Tauros|Paldean Tauros (Aqua Breed)}}{{MSP/GO|0140|Kabuto}}{{MSP/GO|0141|Kabutops}}{{MSP/GO|0158|Totodile}}{{MSP/GO|0283|Surskit}}{{MSP/GO|0318|Carvanha}}{{MSP/GO|0341|Corphish}}{{MSP/GO|347|Anorith}}{{MSP/GO|370|Luvdisc}}{{MSP/GO|418|Buizel}}{{MSP/GO|419|Floatzel}}{{MSP/GO|0581|Swanna}}{{MSP/GO|550|Basculin|Red-Striped Form}}{{MSP/GO|550B|Basculin|Blue-Striped Form}}{{MSP/GO|0550W|Basculin|White-Striped Form}}{{MSP/GO|0647|Keldeo}}{{MSP/GO|0647R|Keldeo|Resolute Form}}{{MSP/GO|0692|Clauncher}}{{MSP/GO|0728|Popplio}}{{MSP/GO|0729|Brionne}}{{MSP/GO|0768|Golisopod}}{{MSP/GO|0892R|Urshifu|Rapid Strike Style}}{{MSP/GO|0912|Quaxly}}{{MSP/GO|0913|Quaxwell}}{{MSP/GO|0914|Quaquaval}}
 |elite_users={{MSP/GO|0086|Seel}}{{MSP/GO|0087|Dewgong}}
 |snapshot_users={{MSP/GO|0235|Smeargle}}
 }}
@@ -224,23 +241,11 @@ Like all other moves that previously possessed priority, Aqua Jet causes the use
 ** '''Power''': 45 → 70
 ** '''Energy cost''': 45 → 40
 
-==={{g|Rumble Rush}}===
-{{RumbleRushPhysicalAttack|move=Aqua Jet|type=Water
-|stars=1
-|pow=18.74951
-|charge=0.82
-|range=Dash
-|hits=2
-|projectiles=1
-|crit=1.5
-|effect=None}}
-
-
 ===[[Pokémon Masters EX]]===
 {| class="roundy" style="margin:auto; background:#{{water color}}; border:3px solid #{{water color dark}}; text-align:center; width:80%"
 |- style="background: #{{water color light}}"
 ! style="{{roundytl|5px}}" | Name
-! {{color2|000|Damage category|Category}}
+! {{color2|000|Move category|Category}}
 ! Move gauge cost
 ! MP<br>(uses)
 ! Base {{color2|000|power}}
@@ -261,12 +266,30 @@ Like all other moves that previously possessed priority, Aqua Jet causes the use
 |An opponent
 |Quick Move
 | No additional effect.
-|{{sync|Grimsley|Mega Sharpedo|sygna=y}}<hr>{{sync|Rosa|Dewott}}<hr>{{sync|Barry|Floatzel}}
+|{{sync|Grimsley|Mega Sharpedo|sygna=y}}<hr>{{sync|Rosa|Dewott}}<hr>{{sync|Barry|Floatzel}}<hr>{{sync|Nessa|Barraskewda}}<hr>{{sync|Shelly|Sharpedo}}
+|- style="background:#{{water color light}}"
+! colspan=12 |{{color2|000|Buddy move}}
+|- style="background:#fff"
+|Rushing Rapids Aqua Jet
+{{statustable|Physical}}
+|—
+|3
+|250
+|300
+|100%
+|An opponent
+|Quick Move
+|'''Activation Condition:''' When the user uses any move once.
+
+'''Deactivation Condition:''' Cannot be deactivated.
+
+Reduces the user's sync move countdown by two. Increases the user's Sync Move ↑ Next effect by five ranks. If the user's Feraligatr has Mega Evolved, also increases this attack's power by 50%.
+|{{sync|Harmony|Feraligatr}}
 |- style="background:#{{water color dark}}"
 ! colspan=12 |{{color2|fff|Sync move}}
 |- style="background: #{{water color light}}"
 ! Name
-! {{color2|000|Damage category|Category}}
+! {{color2|000|Move category|Category}}
 ! colspan=2 | State
 ! Base {{color2|000|power}}
 ! Max {{color2|000|power}}
@@ -288,6 +311,30 @@ Like all other moves that previously possessed priority, Aqua Jet causes the use
 
 Note:
 * '''Crashdown Aqua Jet:''' Description prior to Version 2.20.0 (from April 27, 2022): This move's power increases when the target is [[flinch]]ing.
+
+===[[Pokémon Mystery Dungeon series]]===
+{{MDMoveheader|type=water}}
+{{MDMoveRow|game=TDS|pow=4|pp=18|acc=88%|range=2 tiles away|target=Enemy|cuts=Yes}}
+{{MDMoveRow|game=BSL|pow=4|pp=18|acc=88%|range=2 tiles away|target=Enemy|cuts=Yes}}
+{{MDMoveRow|game=GTI|pow=3|powmax=99|pp=18|ppmax=50|acc=90%|accmax=98%|range=2 tiles away|target=Enemy|cuts=No}}
+{{MDMoveRow|game=SMD|pow=3|powmax=50|pp=18|ppmax=30|acc=90%|accmax=98%|range=2 tiles away|target=Enemy|cuts=No}}
+{{MDMovefoot|type=water|TDS=yes|BSL=yes|GTI=yes|SMD=yes|RTDX=yes}}
+
+===[[Pokémon Rumble Rush]]===
+{{RumbleRushPhysicalAttack|move=Aqua Jet|type=Water
+|stars=1
+|pow=18.74951
+|charge=0.82
+|range=Dash
+|hits=2
+|projectiles=1
+|crit=1.5
+|effect=None}}
+
+===[[Pokémon UNITE]]===
+{{MoveUNITE/Header|move=Aqua Jet|type=Water}}
+{{MoveUNITE|move=Aqua Jet|pokemon=Empoleon|level=5|cooldown=6|description=Has the user lunge at blinding speed in the designated direction, dealing damage to opposing Pokémon it hits and increasing the user's basic attack speed for a short time. When this move is boosted by Torrent, it decreases the Sp. Def of Pokémon from the opposing team. (Torrent gauge consumed: 50)|upgradelevel=11|upgrade=Reduces this move's cooldown.}}
+{{MoveUNITE/Footer}}
 
 ===Description===
 {{movedesc|Water}}
@@ -336,9 +383,14 @@ Note:
 {{movebtm|type=water|user=Ash's Corphish|startcode=JN138|startname=A Fated Face-Off!}}
 
 ==In the manga==
+===Movie adaptations===
+{{movemanga|type=water|exp=yes|gen=The user launches a watery attack that hits the target with incredible speed.|image1=Ash Oshawott Aqua Jet M14 manga.png|image1p=Oshawott}}
+{{movep|type=water|ms=501|pkmn=Oshawott|method=Oshawott's body becomes surrounded by water and it shoots itself like a rocket at the opponent.}}
+{{movebtmManga|type=water|user=Ash's Oshawott|startcode=White—Victini and Zekrom (manga)|startname=White—Victini and Zekrom|notes=Debut}}
+
 ===Pocket Monsters Platinum: Aim to Be Battle King!!===
-{{movemanga|type=water|exp=yes|gen=The user surrounds itself with water, then lunges at the target like a rocket.|image1=Shin Empoleon Aqua Jet PBK.png|image1p=Empoleon}}
-{{movep|type=water|ms=395|pkmn=Empoleon|method= Empoleon's body becomes surrounded by water and it shoots itself like a rocket at the opponent.}}
+{{movemanga|type=water|exp=yes|gen=The user launches a watery attack that hits the target with incredible speed.|image1=Shin Empoleon Aqua Jet PBK.png|image1p=Empoleon}}
+{{movep|type=water|ms=395|pkmn=Empoleon|method=Empoleon's body becomes surrounded by water and it shoots itself like a rocket at the opponent.}}
 {{movebtmManga|type=water|user=Shin (PBK)|user1=Shin's Empoleon|startcode=PBK1|startname=A Heated Battle Begins!!|notes=Debut}}
 
 ===Pokémon Adventures===
@@ -370,11 +422,13 @@ Note:
 |genV=Aqua Jet V
 |genVI=Aqua Jet VI
 |genVI2=Aqua Jet VI 2
-|genVII=Aqua Jet VII
-|genVII2=Aqua Jet VII 2
+|SMUSUM=Aqua Jet VII
+|SMUSUM2=Aqua Jet VII 2
 }}
 {{Movegen
 |type=Water
+|LGPE=Aqua Jet PE
+|LGPE2=Aqua Jet PE 2
 |genVIII=Aqua Jet VIII
 |genVIII2=Aqua Jet VIII 2
 |LA=Aqua Jet LA
@@ -402,6 +456,7 @@ Note:
 {{Langtable|color={{water color}}|bordercolor={{water color light}}
 |zh_yue=水流噴射 ''{{tt|Séuilàuh Panseh|Aqua Jet}}'' {{tt|*|Games}}<br>噴射水柱 ''{{tt|Panseh Séuichyúh|Jet Water Pillar}}'' {{tt|*|Animated series & Manga}}
 |zh_cmn=水流噴射 / 水流喷射 ''{{tt|Shuǐliú Pēnshè|Aqua Jet}}'' {{tt|*|Games}}<br>噴射水柱 ''{{tt|Pēnshè Shuǐzhù|Jet Water Pillar}}'' {{tt|*|Animated series & Manga}}
+|ca=Aquajet
 |cs=Vodní tryska
 |nl=Waterstraal
 |fr=Aqua-Jet
@@ -412,7 +467,7 @@ Note:
 |it=Acquagetto
 |ko=아쿠아제트 ''{{tt|Akuajeteu|Aqua Jet}}''
 |pl=Strumień Wody
-|pt_br=Aqua Jato (games, ''[[Pokémon the Series: XY]]''–present, TCG, manga)<br>Aqua Míssil (''[[Pokémon the Series: Diamond and Pearl]]''–''[[Pokémon the Series: Black & White]]'')
+|pt_br=Aqua Jato (games, [[XY127]]–present, TCG, manga)<br>Aqua Míssil ([[DP034]]–[[BW126]])
 |pt_eu=Jacto de Água
 |ro=Șuvoiul de Apă
 |ru=Водная Струя ''{{tt|Vodnaya Struya|Water Jet}}'' {{tt|*|Pokémon GO}}<br>Струя Воды ''{{tt|Struya Vody|Water Jet}}''
@@ -430,7 +485,7 @@ Note:
 
 ''Crashdown Aqua Jet''
 {{langtable
-|color={{water color}}|bordercolor={{water color dark}}
+|color={{water color}}|bordercolor={{water color dark}}|textcolor=FFF
 |ja=マックスマキシマム アクアジェット ''{{tt|Makkusu Makishimamu Akua Jetto|Max Maximum Aqua Jet}}''
 |zh_cmn=最高極限之 水流噴射 ''{{tt|Zuìgāo Jíxiàn zhī Shuǐliú Pēnshè|Maximum Limit Aqua Jet}}''
 |fr=La déferlante est prête ! Aqua-Jet !

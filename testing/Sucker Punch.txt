@@ -1,46 +1,49 @@
-{{MoveInfobox|
-n=389 |
-name=Sucker Punch |
-jname=ふいうち |
-jtrans=Surprise Attack |
-jtranslit=Fuiuchi |
-gameimage=Sucker Punch IX.png |
-gameimagewidth=300 |
-gen=IV |
-type=Dark |
-damagecategory=Physical |
-basepp=5 |
-maxpp=8 |
-power={{tt|70|80 prior to Generation VII}}|
-accuracy=100 |
-priority=+1 |
-category=Clever |
-appealsc=2 |
-scdesc=Enables the user to perform first in the next turn. |
-category6=Clever|
-appeal6=3|
-jam6=0|
-cdesc6=Excites the audience a lot if used first.|
-pokefordex=Sucker%20Punch |
-touches=yes |
-protect=yes |
-magiccoat=no |
-snatch=no |
-mirrormove=yes |
-kingsrock=yes |
-flag7=yes |
-flag8=no |
-sound=no |
-mtpt=yes |
-mths=yes|
-na=no |
-target=anyadjacent|
-footnotes= }}
+{{MoveInfobox
+|n=389
+|name=Sucker Punch
+|jname=ふいうち
+|jtrans=Surprise Attack
+|jtranslit=Fuiuchi
+|gameimage=Sucker Punch IX.png
+|gameimagewidth=300
+|gen=IV
+|type=Dark
+|damagecategory=Physical
+|basepp=5
+|maxpp=8
+|power={{tt|70|80 prior to Generation VII}}
+|accuracy=100
+|priority=+1
+|category=Clever
+|appealsc=2
+|scdesc=Enables the user to perform first in the next turn.
+|category6=Clever
+|appeal6=3
+|jam6=0
+|cdesc6=Excites the audience a lot if used first.
+|pokefordex=Sucker%20Punch
+|touches=yes
+|protect=yes
+|magiccoat=no
+|snatch=no
+|mirrormove=yes
+|kingsrock=yes
+|flag7=yes
+|flag8=no
+|sound=no
+|mtpt=yes
+|mths=yes
+|na=no
+|target=anyadjacent
+|footnotes=
+}}
 '''Sucker Punch''' (Japanese: '''ふいうち''' ''Surprise Attack'') is a damage-dealing {{type|Dark}} [[move]] introduced in [[Generation IV]].
 
 ==Effect==
+Sucker Punch has a [[priority]] of +1, so it is used before all moves that do not have increased priority. If Sucker Punch's target has selected a [[physical move|physical]] or [[special move|special]] attack and has not yet had a chance to execute its move, Sucker Punch will damage the target; otherwise, Sucker Punch will fail. Sucker Punch only depends on the move the target has selected, and is not affected by any consideration of whether the attack was actually executed, such as due to [[status condition]]s like {{status|sleep}} or {{status|freeze}}, or {{Abilities}} like {{a|Truant}} stopping the execution of a move or {{m|Encore}} making the target use a different move.
+
 ===Generation IV===
-Sucker Punch has a [[power]] of 80. It has a [[priority]] of +1, so it is used before all moves that do not have increased priority. If Sucker Punch's target has selected a [[physical move|physical]] or [[special move|special]] attack and has not yet had a chance to execute its move, Sucker Punch will damage the target; otherwise, Sucker Punch will fail. Sucker Punch only depends on the move the target has selected, and is not affected by any consideration of whether the attack can actually be executed, such as [[status condition]]s like {{status|sleep}} or {{status|freeze}} or {{Abilities}} like {{a|Truant}}.
+Sucker Punch has a [[power]] of 80.
 
 ===Generation V===
 Sucker Punch will now succeed if the opponent is using {{m|Me First}} (despite the fact that Me First is a [[status move]]).
@@ -57,6 +60,7 @@ Due to a [[List of glitches in Generation VIII#Sucker Punch/Quash glitch|glitch]
 {{movedescentry|{{gameabbrev4|DPPtHGSS}}{{gameabbrevss|PBR}}|This move enables the user to attack first. It fails if the foe is not readying an attack, however.}}
 {{movedescentry|{{gameabbrev5|BWB2W2}}|This move enables the user to attack first. It fails if the target is not readying an attack, however.}}
 {{movedescentry|{{gameabbrev6|XYORAS}}<br>{{gameabbrev7|SMUSUMPE}}<br>{{gameabbrev8|SwShBDSPLA}}<br>{{gameabbrev9|SV}}|This move enables the user to attack first. This move fails if the target is not readying an attack.}}
+{{movedescentry|{{gameabbrevss|Champs}}|This move fails unless the target has chosen an attack and has not yet attacked during the turn this move is used.}}
 |}
 |}{{left clear}}
 
@@ -308,31 +312,79 @@ Due to a [[List of glitches in Generation VIII#Sucker Punch/Quash glitch|glitch]
 {{Moveentry/1|0745|formsig=Mn|Lycanroc|type=Rock|1|Field|Field|[[Lycanroc (Pokémon)#In events|Rocky Lycanroc]]|form=Midnight Form}}
 {{Movefoot|Dark|1}}
 
-==In other games==
-===[[Pokémon Mystery Dungeon series]]===
-{{MDMoveheader|type=dark}}
-{{MDMoveRow|game=TDS|pow=15|pp=7|acc=88%|range=2 tiles away|target=Enemy|cuts=Yes}}
-{{MDMoveRow|game=BSL|pow=15|pp=7|acc=88%|range=2 tiles away|target=Enemy|cuts=Yes}}
-{{MDMoveRow|game=GTI|pow=15|powmax=99|pp=13|ppmax=50|acc=75%|accmax=98%|range=2 tiles away|target=Enemy|cuts=No}}
-{{MDMoveRow|game=SMD|pow=15|powmax=50|pp=13|ppmax=30|acc=75%|accmax=98%|range=2 tiles away|target=Enemy|cuts=No}}
-{{MDMovefoot|type=dark|TDS=yes|BSL=yes|GTI=yes|SMD=yes|RTDX=yes}}
+===In {{g|Champions}}===
+{{Movehead/Champions|Dark}}
+{{Moveentry/Champions|0024|Arbok|type=Poison|✔}}
+{{Moveentry/Champions|0071|Victreebel|type=Grass|type2=Poison|✔}}
+{{Moveentry/Champions|0094|Gengar|type=Ghost|type2=Poison|✔}}
+{{Moveentry/Champions|0115|Kangaskhan|type=Normal|✔}}
+{{Moveentry/Champions|0122|Mr. Mime|type=Psychic|type2=Fairy|✔}}
+{{Moveentry/Champions|0168|Ariados|type=Bug|type2=Poison|✔}}
+{{Moveentry/Champions|0197|Umbreon|type=Dark|−|STAB='''}}
+{{Moveentry/Champions|0229|Houndoom|type=Dark|type2=Fire|✔|STAB='''}}
+{{Moveentry/Champions|0302|Sableye|type=Dark|type2=Ghost|✔|STAB='''}}
+{{Moveentry/Champions|0303|Mawile|type=Steel|type2=Fairy|✔}}
+{{Moveentry/Champions|0336|Seviper|type=Poison|−}}
+{{Moveentry/Champions|0352|Kecleon|type=Normal|✔}}
+{{Moveentry/Champions|0354|Banette|type=Ghost|✔}}
+{{Moveentry/Champions|0359|Absol|type=Dark|✔|STAB='''}}
+{{Moveentry/Champions|0380|Latias|type=Dragon|type2=Psychic|−}}
+{{Moveentry/Champions|0442|Spiritomb|type=Ghost|type2=Dark|✔|STAB='''}}
+{{Moveentry/Champions|0454|Toxicroak|type=Poison|type2=Fighting|✔}}
+{{Moveentry/Champions|0478|Froslass|type=Ice|type2=Ghost|−}}
+{{Moveentry/Champions|0479|Rotom|type=Electric|type2=Ghost|form=All available forms|−}}
+{{Moveentry/Champions|0500|Emboar|type=Fire|type2=Fighting|✔}}
+{{Moveentry/Champions|0503|formsig=H|Samurott|type=Water|type2=Dark|form=Hisuian Form|✔|STAB='''}}
+{{Moveentry/Champions|0510|Liepard|type=Dark|✔|STAB='''}}
+{{Moveentry/Champions|0571|Zoroark|type=Dark|✔|STAB='''}}
+{{Moveentry/Champions|0618|Stunfisk|type=Ground|type2=Electric|✔}}
+{{Moveentry/Champions|0618|formsig=G|Stunfisk|type=Ground|type2=Steel|form=Galarian Form|✔}}
+{{Moveentry/Champions|0676|Furfrou|type=Normal|form=All forms|✔}}
+{{Moveentry/Champions|0678|Meowstic|type=Psychic|form=All forms|✔}}
+{{Moveentry/Champions|0709|Trevenant|type=Ghost|type2=Grass|✔}}
+{{Moveentry/Champions|0724|Decidueye|type=Grass|type2=Ghost|✔}}
+{{Moveentry/Champions|0724|formsig=H|Decidueye|type=Grass|type2=Fighting|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0745|Lycanroc|type=Rock|form=Midday Form|✔}}
+{{Moveentry/Champions|0745|formsig=Mn|Lycanroc|type=Rock|form=Midnight Form|✔}}
+{{Moveentry/Champions|0745|formsig=D|Lycanroc|type=Rock|form=Dusk Form|✔}}
+{{Moveentry/Champions|0768|Golisopod|type=Bug|type2=Water|✔}}
+{{Moveentry/Champions|0815|Cinderace|type=Fire|✔}}
+{{Moveentry/Champions|0818|Inteleon|type=Water|✔}}
+{{Moveentry/Champions|0828|Thievul|type=Dark|✔|STAB='''}}
+{{Moveentry/Champions|0841|Flapple|type=Grass|type2=Dragon|✔}}
+{{Moveentry/Champions|0842|Appletun|type=Grass|type2=Dragon|✔}}
+{{Moveentry/Champions|0853|Grapploct|type=Fighting|✔}}
+{{Moveentry/Champions|0855|Polteageist|type=Ghost|form=All forms|✔}}
+{{Moveentry/Champions|0861|Grimmsnarl|type=Dark|type2=Fairy|✔|STAB='''}}
+{{Moveentry/Champions|0866|Mr. Rime|type=Ice|type2=Psychic|✔}}
+{{Moveentry/Champions|0871|Pincurchin|type=Electric|✔}}
+{{Moveentry/Champions|0887|Dragapult|type=Dragon|type2=Ghost|✔}}
+{{Moveentry/Champions|0908|Meowscarada|type=Grass|type2=Dark|✔|STAB='''}}
+{{Moveentry/Champions|0939|Bellibolt|type=Electric|✔}}
+{{Moveentry/Champions|0981|Farigiraf|type=Normal|type2=Psychic|−}}
+{{Moveentry/Champions|0983|Kingambit|type=Dark|type2=Steel|✔|STAB='''}}
+{{Moveentry/Champions|1019|Hydrapple|type=Grass|type2=Dragon|✔}}
+{{Movefoot/Champions|Dark}}
 
+==In other games==
 ===[[Pokémon GO]]===
 {{GoFastAttack
 |id=203
 |move=Sucker Punch
 |type=Dark
-|pow=7
-|energy=8
-|duration=0.7
-|damage_window=0.3 - 0.7
+|pow=5
+|energy=6
+|duration=0.5
+|damage_window=0.1 - 0.5
 |pow_trainer=8
 |energy_trainer=7
+|turns=2
 |duration_trainer=1
-|users={{MSP/GO|0051|Dugtrio}}{{MSP/GO|0094|Gengar}}{{MSP/GO|0146G|Moltres|Galarian Form}}{{MSP/GO|0162|Furret}}{{MSP/GO|0327|Spinda}}{{MSP/GO|0331|Cacnea}}{{MSP/GO|0332|Cacturne}}{{MSP/GO|0352|Kecleon}}{{MSP/GO|0429|Mismagius}}{{MSP/GO|0442|Spiritomb}}{{MSP/GO|0509|Purrloin}}{{MSP/GO|0595|Joltik}}{{MSP/GO|0676|Furfrou}}{{MSP/GO|0678|Meowstic}}{{MSP/GO|0709|Trevenant}}{{MSP/GO|0717|Yveltal}}{{MSP/GO|0745Md|Lycanroc|Midday Form}}{{MSP/GO|0745D|Lycanroc|Dusk Form}}{{MSP/GO|0802|Marshadow}}{{MSP/GO|0827|Nickit}}{{MSP/GO|0828|Thievul}}{{MSP/GO|0854|Sinistea}}{{MSP/GO|0855|Polteageist}}{{MSP/GO|0859|Impidimp}}{{MSP/GO|0860|Morgrem}}{{MSP/GO|0861|Grimmsnarl}}{{MSP/GO|0892|Urshifu|Single Strike Style}}{{MSP/GO|0920|Lokix}}
-|elite_users={{MSP/GO|0092|Gastly}}
+|users={{MSP/GO|0051|Dugtrio}}{{MSP/GO|0071|Victreebel}}{{MSP/GO|0094|Gengar}}{{MSP/GO|0146G|Moltres|Galarian Form}}{{MSP/GO|0162|Furret}}{{MSP/GO|0262|Mightyena}}{{MSP/GO|0327|Spinda}}{{MSP/GO|0331|Cacnea}}{{MSP/GO|0332|Cacturne}}{{MSP/GO|0352|Kecleon}}{{MSP/GO|0413|Wormadam|Plant Cloak}}{{MSP/GO|0413G|Wormadam|Sandy Cloak}}{{MSP/GO|0413S|Wormadam|Trash Cloak}}{{MSP/GO|0429|Mismagius}}{{MSP/GO|0442|Spiritomb}}{{MSP/GO|0491|Darkrai}}{{MSP/GO|0509|Purrloin}}{{MSP/GO|0595|Joltik}}{{MSP/GO|0676|Furfrou}}{{MSP/GO|0678|Meowstic}}{{MSP/GO|0709|Trevenant}}{{MSP/GO|0717|Yveltal}}{{MSP/GO|0745Md|Lycanroc|Midday Form}}{{MSP/GO|0745D|Lycanroc|Dusk Form}}{{MSP/GO|0802|Marshadow}}{{MSP/GO|0827|Nickit}}{{MSP/GO|0828|Thievul}}{{MSP/GO|0854|Sinistea}}{{MSP/GO|0855|Polteageist}}{{MSP/GO|0859|Impidimp}}{{MSP/GO|0860|Morgrem}}{{MSP/GO|0861|Grimmsnarl}}{{MSP/GO|0892|Urshifu|Single Strike Style}}{{MSP/GO|0920|Lokix}}{{MSP/GO|0939|Bellibolt}}{{MSP/GO|0962|Bombirdier}}
+|elite_users={{MSP/GO|0092|Gastly}}{{MSP/GO|0571|Zoroark}}
 |snapshot_users={{MSP/GO|0235|Smeargle}}
-|updates=}}
+}}
+
 ====Updates====
 ;Gyms & Raids
 * '''July 30, 2016'''
@@ -344,12 +396,25 @@ Due to a [[List of glitches in Generation VIII#Sucker Punch/Quash glitch|glitch]
 ** '''Power''': 8 → 7
 ** '''Energy boost''': 9 → 8
 ** '''Duration''': 1.2 → 0.7 seconds
+* '''October 10, 2024'''<ref name="battle-systems-update">[https://pokemongo.com/news/battle-systems-update Pokémon GO Raid and Battle Systems Update]</ref>
+** '''Power''': 7 → 5
+** '''Energy boost''': 8 → 6
+** '''Duration''': 0.7 → 0.5 seconds
+** '''Damage window''': 0.3 - 0.7 → 0.1 - 0.5 seconds
 
 ;Trainer Battles
-* '''September 3, 2024'''
+* '''September 3, 2024'''<ref name="go-battle-league-max-out">[https://pokemongo.com/news/go-battle-league-max-out GO Battle League: Max Out Update]</ref>
 ** '''Power''': 5 → 8
 
-==={{g|Rumble Rush}}===
+===[[Pokémon Mystery Dungeon series]]===
+{{MDMoveheader|type=dark}}
+{{MDMoveRow|game=TDS|pow=15|pp=7|acc=88%|range=2 tiles away|target=Enemy|cuts=Yes}}
+{{MDMoveRow|game=BSL|pow=15|pp=7|acc=88%|range=2 tiles away|target=Enemy|cuts=Yes}}
+{{MDMoveRow|game=GTI|pow=15|powmax=99|pp=13|ppmax=50|acc=75%|accmax=98%|range=2 tiles away|target=Enemy|cuts=No}}
+{{MDMoveRow|game=SMD|pow=15|powmax=50|pp=13|ppmax=30|acc=75%|accmax=98%|range=2 tiles away|target=Enemy|cuts=No}}
+{{MDMovefoot|type=dark|TDS=yes|BSL=yes|GTI=yes|SMD=yes|RTDX=yes}}
+
+===[[Pokémon Rumble Rush]]===
 {{RumbleRushPhysicalAttack|move=Sucker Punch|type=Dark
 |stars=4
 |pow=34.54797
@@ -360,8 +425,10 @@ Due to a [[List of glitches in Generation VIII#Sucker Punch/Quash glitch|glitch]
 |crit=1.5
 |effect=None}}
 
-==={{g|UNITE}}===
-In Pokémon UNITE, Sucker Punch is {{p|Absol}}'s second move. It is obtained by reaching level 7 and upgrading {{m|Slash}} into it instead of {{m|Psycho Cut}}. The user attacks a target Pokémon, slowing both it and the user. If the user is attacked, or the target attacks anything, hit does extra damage. At level 13, user's base attack speed is increased after a counter.
+===[[Pokémon UNITE]]===
+{{MoveUNITE/Header|move=Sucker Punch|type=Dark}}
+{{MoveUNITE|move=Sucker Punch|pokemon=Absol|level=7|cooldown=5|description=Has the user look for an opening to attack an opposing Pokémon, decreasing the movement speed of the user and the opposing Pokémon for the duration. After a short time, the user charges to attack the opposing Pokémon. However, if the user receives damage or gets attacked before it charges, it attacks immediately, dealing increased damage and shoving the opposing Pokémon.|upgradelevel=13|upgrade=Increases basic attack speed for a short time when this move hits.}}
+{{MoveUNITE/Footer}}
 
 ===Description===
 {{movedesc|Dark}}
@@ -374,39 +441,46 @@ In Pokémon UNITE, Sucker Punch is {{p|Absol}}'s second move. It is obtained by 
 ==In animation==
 ===Pokémon animated series===
 {{moveanime|type=dark|exp=yes|gen=The user launches a surprise attack on the target. This move fails if the target is not readying an attack.|image1=Gizmo Kecleon Sucker Punch.png|image1p=Kecleon|image2=Cynthia Spiritomb Sucker Punch.png|image2p=Spiritomb|image3=Hodge Mightyena Sucker Punch.png|image3p=Mightyena|image4=Liko Floragato Sucker Punch.png|image4p=Floragato}}
-{{movep|type=dark|ms=262|pkmn=Mightyena|method=Mightyena runs around the opponent at high speed before suddenly headbutting them.}}
+{{movep|type=dark|ms=0262|pkmn=Mightyena|method=Mightyena runs around the opponent at high speed before suddenly headbutting them.}}
 {{movemid|type=dark|user=Hodge|user1=Hodge's Mightyena|startcode=JN007|startname=Serving Up the Flute Cup!|notes=Debut}}
-{{movep|type=dark|ms=352|pkmn=Kecleon|method=When the opponent is about to attack Kecleon, it suddenly hits them with its tail.}}
+{{movep|type=dark|ms=0352|pkmn=Kecleon|method=When the opponent is about to attack Kecleon, it suddenly hits them with its tail.}}
 {{movemid|type=dark|user=Gizmo Bilt|user1=Gizmo's Kecleon|startcode=JN078|startname=Detective Drizzile!}}
-{{movep|type=dark|ms=510|pkmn=Liepard|method=When the opponent's back is turned, Liepard suddenly attacks it.}}
+{{movep|type=dark|ms=0510|pkmn=Liepard|method=When the opponent's back is turned, Liepard suddenly attacks it.}}
 {{movemid|type=dark|user=Lyla|user1=Lyla's Liepard|startcode=JN110|startname=Narrowing the Chaser Chase!}}
-{{movep|type=dark|ms=442|pkmn=Spiritomb|method=When the opponent is about to attack, Spiritomb suddenly extends its gaseous body and slams it into the opponent.}}
+{{movep|type=dark|ms=0442|pkmn=Spiritomb|method=When the opponent is about to attack, Spiritomb suddenly extends its gaseous body and slams it into the opponent.}}
 {{movemid|type=dark|user=Cynthia (anime)|user1=Cynthia's Spiritomb|startcode=JN123|startname=Bewitch, Battle, and Bewilder!}}
-{{movep|type=dark|ms=860|pkmn=Morgrem|method=When the opponent's back is turned, Morgrem suddenly spins around and hits them with his hair.}}
+{{movep|type=dark|ms=0860|pkmn=Morgrem|method=When the opponent's back is turned, Morgrem suddenly spins around and hits them with his hair.}}
 {{movemid|type=dark|user=Rocket Prize Master|user1=Team Rocket's Morgrem|startcode=JN127|startname=Just a Scone's Throw From Here!}}
-{{movep|type=dark|ms=907|pkmn=Floragato|method=When the opponent is about to attack, Floragato launches its vine, startling and distracting them. Then, its foot becomes covered in dark purple energy and it suddenly kicks the opponent. If the opponent is not preparing an attack, the move will fail.}}
+{{movep|type=dark|ms=0907|pkmn=Floragato|method=When the opponent is about to attack, Floragato launches its vine, startling and distracting them. Then, its foot becomes covered in dark purple energy and it suddenly kicks the opponent. If the opponent is not preparing an attack, the move will fail.}}
 {{movemid|type=dark|user=Liko's Floragato|startcode=HZ067|startname=Shine on, Terastallization! Liko vs. Roy!}}
-{{movep|type=dark|ms=962|pkmn=Bombirdier|method=When the opponent is about to attack, Bombirdier suddenly flies over and strikes the opponent with its wing, releasing a burst of dark purple energy upon contact.}}
+{{movep|type=dark|ms=0962|pkmn=Bombirdier|method=When the opponent is about to attack, Bombirdier suddenly flies over and strikes the opponent with its wing, releasing a burst of dark purple energy upon contact.}}
 {{movemid|type=dark|user=Bombirdier (Pokémon)|user1=A wild Bombirdier|startcode=HZ070|startname=Tinkatink's Hammer Wasn't Made in a Day}}
 {{movep|type=dark|ms=0908|pkmn=Meowscarada|method=When the opponent is about to attack, Meowscarada throws its green flower.}}
 {{movemid|type=dark|user=Liko's Meowscarada|startcode=HZ088|startname=The Earthshaking White Zygarde}}
 {{movep|type=dark|ms=0939|pkmn=Bellibolt|method=When the opponent is about to attack, black and red energy appears in front of Bellibolt's body. Then, it fires the energy as a burst at the opponent.}}
-{{movebtm|type=dark|user=Iono (anime)|user1=Iono's Bellibolt|startcode=HZ128|startname=HZ128}}
+{{movebtm|type=dark|user=Iono (anime)|user1=Iono's Bellibolt|startcode=HZ128|startname=Dot and Quaxwell Step it Up!}}
 
 ==In the manga==
 ===Pokémon Adventures===
 {{Movemanga|type=dark|exp=yes|gen=The user launches a surprise attack on the target.|image1=Saturn Croagunk Sucker Punch Adventures.png|image1p=Croagunk|image2=N Purrloin Sucker Punch Adventures.png|image2p=Purrloin|image3=Team Yell Linoone Sucker Punch Adventures.png|image3p=Galarian Linoone}}
-{{Movep|type=dark|ms=453|pkmn=Croagunk|method=Croagunk punches the opponent with a powerful blow to the stomach when it is about to use an attack.}}
+{{Movep|type=dark|ms=0453|pkmn=Croagunk|method=Croagunk punches the opponent with a powerful blow to the stomach when it is about to use an attack.}}
 {{movemid|type=dark|user=Saturn's Toxicroak|user1=Saturn's Croagunk|startcode=PS353|startname=Crowded by Croagunk & Advanced on by Abra II|notes=Debut}}
-{{movep|type=dark|ms=509|pkmn=Purrloin|method=Purrloin jumps high into the air and delivers a powerful kick to the opponent with one of its legs.}}
+{{movep|type=dark|ms=0509|pkmn=Purrloin|method=Purrloin jumps high into the air and delivers a powerful kick to the opponent with one of its legs.}}
 {{movemid|type=dark|user=N (Adventures)|user1=N's Purrloin|startcode=PS467|startname=Letting Go}}
-{{movep|type=dark|ms=264G|pkmn=Linoone|method=Galarian Linoone jumps high in the air and headbutts the opponent with its head.}}
+{{movep|type=dark|ms=0264G|pkmn=Linoone|method=Galarian Linoone jumps high in the air and headbutts the opponent with its head.}}
 {{movebtmManga|type=dark|user=Team Yell Grunt (Trainer class)|user1=A Team Yell Grunt's Linoone|startcode=PASS04|startname=Zap!! A Rising Beam of Light|notes=Galarian Linoone {{color2|000|Manga move errors|cannot legally learn}} Sucker Punch}}
 
 ===Pokémon Diamond and Pearl Adventure!===
 {{Movemanga|type=dark|exp=yes|gen=The user strikes before the opponent can attack.|image1=Koya Absol Sucker Punch.png|image1p=Absol}}
-{{Movep|type=dark|ms=359|pkmn=Absol|method=When the opponent is about to use a move, Absol slashes the opponent with the horn on its head.}}
+{{Movep|type=dark|ms=0359|pkmn=Absol|method=When the opponent is about to use a move, Absol slashes the opponent with the horn on its head.}}
 {{movebtmManga|type=dark|user=Koya|user1=Koya's Absol|startcode=DPA25|startname=Clash! Hareta vs. Koya}}
+
+===Pokémon Journeys===
+{{movemanga|type=dark|exp=yes|gen=The user launches a surprise attack on the target.|image1=Hodge Mightyena Sucker Punch JNM.png|image1p=Mightyena|image2=Gizmo Kecleon Sucker Punch JNM.png|image2p=Kecleon}}
+{{movep|type=dark|ms=0262|pkmn=Mightyena|method=Mightyena runs around the opponent at high speed before suddenly headbutting them.}}
+{{movemid|type=dark|user=Hodge|user1=Hodge's Mightyena|startcode=JNM03|startname=Battle Frontier Challenge: The Flute Cup!|notes=Debut}}
+{{movep|type=dark|ms=0352|pkmn=Kecleon|method=Kecleon suddenly hits the opponent with its tail.}}
+{{movebtmManga|type=dark|user=Gizmo Bilt|user1=Gizmo's Kecleon|startcode=JNM22|startname=Detective Drizzile!}}
 
 ==In other generations==
 ===Core series games===
@@ -421,11 +495,13 @@ In Pokémon UNITE, Sucker Punch is {{p|Absol}}'s second move. It is obtained by 
 |type=Dark
 |genVIII=Sucker Punch VIII
 }}
+
 ===Side series games===
 {{movegen
 |type=dark
 |PBR=Sucker Punch PBR
 }}
+
 ===Spin-off series games===
 {{movegen
 |type=dark
@@ -442,6 +518,7 @@ In Pokémon UNITE, Sucker Punch is {{p|Absol}}'s second move. It is obtained by 
 {{Langtable|color={{dark color}}|bordercolor={{dark color light}}
 |zh_yue=突襲 ''{{tt|Dahtjaahp|Assault}}''
 |zh_cmn=突襲 / 突袭 ''{{tt|Tūxí|Assault}}''
+|ca=Cop Baix
 |fr=Coup Bas
 |de=Tiefschlag
 |el=Χτύπημα Εξαπάτησης ''Chtýpima Exapátisis''
@@ -459,6 +536,9 @@ In Pokémon UNITE, Sucker Punch is {{p|Absol}}'s second move. It is obtained by 
 |tr=Ani Yumruk{{tt|*|Pokémon GO}}<br>Şaşırtıcı Darbe
 |vi=Đánh Úp
 }}
+
+==References==
+{{reflist}}
 {{Sucker Punch|Dark}}[[Category:Increased priority moves]]
 {{Project Moves and Abilities notice}}
 

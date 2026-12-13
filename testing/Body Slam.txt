@@ -98,6 +98,7 @@ If the target has the {{m|Minimize}}d status, Body Slam now deals double its reg
 
 ==Learnset==
 ===By [[Level|leveling up]]===
+In [[Generation V]], Clefairy was Normal-type, so it receives STAB from Body Slam in those games.
 {{Movehead/Games|Normal|g7=2|g8=2|g9=2}}
 {{Moveentry/12|0031|Nidoqueen|type=Poison|type2=Ground|1|No Eggs Discovered|No Eggs Discovered|1, 23|23|23{{sup/3|RSE}}<br>22{{sup/3|FRLG}}|23|35|35|35|1, {{tt|Evo.|Learned upon evolving}}|−|−}}
 {{Moveentry/12|0035|Clefairy|type=Fairy|1|Fairy|Fairy|−|−|−|−|40{{sup/5|B2W2}}|40|40|24|−|−|−|−}}
@@ -171,6 +172,7 @@ If the target has the {{m|Minimize}}d status, Body Slam now deals double its reg
 {{Movefoot|Normal|12}}
 
 ===By [[TM]]/[[TR]]/[[Move Tutor]]===
+Prior to [[Generation VI]], the Cleffa, Togepi, and Snubbull evolutionary lines were Normal-type, so they receive STAB from Body Slam in those games.
 {{Movehead/TMGames|Normal|g2=none|g4=none|g5=none|g6=none|g7=none
 |g1tm=08
 |g3tm=tutor|g3g={{gameabbrev3|FRLG}}{{gameabbrev3|E}}{{gameabbrevss|XD}}
@@ -267,7 +269,7 @@ If the target has the {{m|Minimize}}d status, Body Slam now deals double its reg
 {{Moveentry/5|0089|formsig=A|Muk|type=Poison|type2=Dark|1|Amorphous|Amorphous|form=Alolan Form||||✔}}
 {{Moveentry/5|0091|Cloyster|type=Water|type2=Ice|1|Water 3|Water 3|−|−|−|✔}}
 {{Moveentry/5|0094|Gengar|type=Ghost|type2=Poison|1|Amorphous|Amorphous|✔|✔|✔|✔|−}}
-{{Moveentry/5|0095|Onix|type=Rock|type2=Ground|1|Mineral|Mineral|✔|✔|✔|}}
+{{Moveentry/5|0095|Onix|type=Rock|type2=Ground|1|Mineral|Mineral|✔|✔|✔||−}}
 {{Moveentry/5|0096|Drowzee|type=Psychic|1|Human-Like|Human-Like|✔|✔||✔}}
 {{Moveentry/5|0097|Hypno|type=Psychic|1|Human-Like|Human-Like|✔|✔||✔}}
 {{Moveentry/5|0098|Krabby|type=Water|1|Water 3|Water 3|✔|✔|✔|}}
@@ -311,10 +313,10 @@ If the target has the {{m|Minimize}}d status, Body Slam now deals double its reg
 {{Moveentry/5|0140|Kabuto|type=Rock|type2=Water|2|Water 1|Water 3|✔|✔|✔|}}
 {{Moveentry/5|0141|Kabutops|type=Rock|type2=Water|2|Water 1|Water 3|✔|✔|✔|}}
 {{Moveentry/5|0143|Snorlax|type=Normal|1|Monster|Monster|✔|✔|✔|✔|STAB='''}}
-{{Moveentry/5|0147|Dratini|type=Dragon|2|Water 1|Dragon|✔|✔|✔|✔|–}}
-{{Moveentry/5|0148|Dragonair|type=Dragon|2|Water 1|Dragon|✔|✔|✔|✔|–}}
-{{Moveentry/5|0149|Dragonite|type=Dragon|type2=Flying|2|Water 1|Dragon|✔|✔|✔|✔|–}}
-{{Moveentry/5|0150|Mewtwo|type=Psychic|1|No Eggs Discovered|No Eggs Discovered|✔|✔|✔|✔|–}}
+{{Moveentry/5|0147|Dratini|type=Dragon|2|Water 1|Dragon|✔|✔|✔|✔|−}}
+{{Moveentry/5|0148|Dragonair|type=Dragon|2|Water 1|Dragon|✔|✔|✔|✔|−}}
+{{Moveentry/5|0149|Dragonite|type=Dragon|type2=Flying|2|Water 1|Dragon|✔|✔|✔|✔|−}}
+{{Moveentry/5|0150|Mewtwo|type=Psychic|1|No Eggs Discovered|No Eggs Discovered|✔|✔|✔|✔|−}}
 {{Moveentry/5|0151|Mew|type=Psychic|1|No Eggs Discovered|No Eggs Discovered|✔|✔|✔|✔}}
 {{Moveentry/5|0152|Chikorita|type=Grass|2|Monster|Grass||✔||✔|✔}}
 {{Moveentry/5|0153|Bayleef|type=Grass|2|Monster|Grass||✔||✔|✔}}
@@ -514,7 +516,7 @@ If the target has the {{m|Minimize}}d status, Body Slam now deals double its reg
 {{Moveentry/5|0392|Infernape|type=Fire|type2=Fighting|2|Field|Human-Like||||✔}}
 {{Moveentry/5|0395|Empoleon|type=Water|type2=Steel|2|Water 1|Field||||✔}}
 {{Moveentry/5|0405|Luxray|type=Electric|1|Field|Field|||−|✔}}
-{{Moveentry/5|0406|Budew|type=Grass|type2=Poison|1|No Eggs Discovered|No Eggs Discovered|||–||✔}}
+{{Moveentry/5|0406|Budew|type=Grass|type2=Poison|1|No Eggs Discovered|No Eggs Discovered|||−||✔}}
 {{Moveentry/5|0407|Roserade|type=Grass|type2=Poison|2|Fairy|Grass|||✔||✔}}
 {{Moveentry/5|0408|Cranidos|type=Rock|1|Monster|Monster||||✔}}
 {{Moveentry/5|0409|Rampardos|type=Rock|1|Monster|Monster||||✔}}
@@ -562,15 +564,15 @@ If the target has the {{m|Minimize}}d status, Body Slam now deals double its reg
 {{Moveentry/5|0488|Cresselia|type=Psychic|1|No Eggs Discovered|No Eggs Discovered|||✔|✔}}
 {{Moveentry/5|0493|Arceus|type=Normal|1|No Eggs Discovered|No Eggs Discovered|form=All forms||||✔|STAB='''}}
 {{Moveentry/5|0497|Serperior|type=Grass|2|Field|Grass||||✔}}
-{{Moveentry/5|0498|Tepig|type=Fire|1|Field|Field||||✔|–}}
-{{Moveentry/5|0499|Pignite|type=Fire|type2=Fighting|1|Field|Field||||✔|–}}
-{{Moveentry/5|0500|Emboar|type=Fire|type2=Fighting|1|Field|Field||||✔|–}}
+{{Moveentry/5|0498|Tepig|type=Fire|1|Field|Field||||✔|−}}
+{{Moveentry/5|0499|Pignite|type=Fire|type2=Fighting|1|Field|Field||||✔|−}}
+{{Moveentry/5|0500|Emboar|type=Fire|type2=Fighting|1|Field|Field||||✔|−}}
 {{Moveentry/5|0503|Samurott|type=Water|1|Field|Field||||✔}}
 {{Moveentry/5|0503|formsig=H|Samurott|type=Water|type2=Dark|1|Field|Field|form=Hisuian Form||||✔}}
 {{Moveentry/5|0522|Blitzle|type=Electric|1|Field|Field||||✔}}
 {{Moveentry/5|0523|Zebstrika|type=Electric|1|Field|Field||||✔}}
-{{Moveentry/5|0529|Drilbur|type=Ground|1|Field|Field|||−|✔|–}}
-{{Moveentry/5|0530|Excadrill|type=Ground|type2=Steel|1|Field|Field|||−|✔|–}}
+{{Moveentry/5|0529|Drilbur|type=Ground|1|Field|Field|||−|✔|−}}
+{{Moveentry/5|0530|Excadrill|type=Ground|type2=Steel|1|Field|Field|||−|✔|−}}
 {{Moveentry/5|0531|Audino|type=Normal|1|Fairy|Fairy|||✔||✔|STAB='''}}
 {{Moveentry/5|0534|Conkeldurr|type=Fighting|1|Human-Like|Human-Like|||−|✔}}
 {{Moveentry/5|0538|Throh|type=Fighting|1|Human-Like|Human-Like|||✔||✔}}
@@ -650,7 +652,7 @@ If the target has the {{m|Minimize}}d status, Body Slam now deals double its reg
 {{Moveentry/5|0712|Bergmite|type=Ice|2|Monster|Mineral|||−|✔|✔}}
 {{Moveentry/5|0713|Avalugg|type=Ice|2|Monster|Mineral|||✔|✔|✔}}
 {{Moveentry/5|0713|formsig=H|Avalugg|type=Ice|type2=Rock|2|Monster|Mineral|form=Hisuian Form||||✔|✔}}
-{{Moveentry/5|0715|Noivern|type=Flying|type2=Dragon|2|Flying|Dragon|||−|✔|−}}
+{{Moveentry/5|0715|Noivern|type=Flying|type2=Dragon|2|Flying|Dragon|||−|✔|✔}}
 {{Moveentry/5|0716|Xerneas|type=Fairy|1|No Eggs Discovered|No Eggs Discovered|||✔||✔}}
 {{Moveentry/5|0717|Yveltal|type=Dark|type2=Flying|1|No Eggs Discovered|No Eggs Discovered|||✔||✔}}
 {{Moveentry/5|0718|Zygarde|type=Dragon|type2=Ground|1|No Eggs Discovered|No Eggs Discovered|form=All forms|||✔||✔}}
@@ -862,6 +864,192 @@ If the target has the {{m|Minimize}}d status, Body Slam now deals double its reg
 {{Moveentry/1|0564|Tirtouga|type=Water|type2=Rock|2|Water 1|Water 3|[[List of local Japanese event Pokémon distributions in Generation V#Tirtouga|Pokémon Adventure Camp Tirtouga]]}}
 {{Movefoot|Normal|1}}
 
+===In {{g|Champions}}===
+{{Movehead/Champions|Normal}}
+{{Moveentry/Champions|0003|Venusaur|type=Grass|type2=Poison|✔}}
+{{Moveentry/Champions|0006|Charizard|type=Fire|type2=Flying|✔}}
+{{Moveentry/Champions|0009|Blastoise|type=Water|✔}}
+{{Moveentry/Champions|0024|Arbok|type=Poison|✔}}
+{{Moveentry/Champions|0025|Pikachu|type=Electric|✔}}
+{{Moveentry/Champions|0026|Raichu|type=Electric|✔}}
+{{Moveentry/Champions|0026|formsig=A|Raichu|type=Electric|type2=Psychic|form=Alolan Form|✔}}
+{{Moveentry/Champions|0036|Clefable|type=Fairy|✔}}
+{{Moveentry/Champions|0038|Ninetales|type=Fire|✔}}
+{{Moveentry/Champions|0038|formsig=A|Ninetales|type=Ice|type2=Fairy|form=Alolan Form|✔}}
+{{Moveentry/Champions|0040|Wigglytuff|type=Normal|type2=Fairy|✔|STAB='''}}
+{{Moveentry/Champions|0045|Vileplume|type=Grass|type2=Poison|✔}}
+{{Moveentry/Champions|0053|Persian|type=Normal|✔|STAB='''}}
+{{Moveentry/Champions|0053|formsig=A|Persian|form=Alolan Form|type=Dark|✔}}
+{{Moveentry/Champions|0059|Arcanine|type=Fire|✔}}
+{{Moveentry/Champions|0059|formsig=H|Arcanine|type=Fire|type2=Rock|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0065|Alakazam|type=Psychic|✔}}
+{{Moveentry/Champions|0068|Machamp|type=Fighting|✔}}
+{{Moveentry/Champions|0071|Victreebel|type=Grass|type2=Poison|✔}}
+{{Moveentry/Champions|0080|Slowbro|type=Water|type2=Psychic|✔}}
+{{Moveentry/Champions|0080|formsig=G|Slowbro|type=Poison|type2=Psychic|form=Galarian Form|✔}}
+{{Moveentry/Champions|0083|Farfetch'd|type=Normal|type2=Flying|✔|STAB='''}}
+{{Moveentry/Champions|0094|Gengar|type=Ghost|type2=Poison|✔}}
+{{Moveentry/Champions|0115|Kangaskhan|type=Normal|✔|STAB='''}}
+{{Moveentry/Champions|0122|Mr. Mime|type=Psychic|type2=Fairy|✔}}
+{{Moveentry/Champions|0127|Pinsir|type=Bug|✔}}
+{{Moveentry/Champions|0128|Tauros|type=Normal|✔|STAB='''}}
+{{Moveentry/Champions|0128|formsig=PC|Tauros|type=Fighting|form=Paldean Form<br>(Combat Breed)|✔}}
+{{Moveentry/Champions|0128|formsig=PB|Tauros|type=Fighting|type2=Fire|form=Paldean Form<br>(Blaze Breed)|✔}}
+{{Moveentry/Champions|0128|formsig=PA|Tauros|type=Fighting|type2=Water|form=Paldean Form<br>(Aqua Breed)|✔}}
+{{Moveentry/Champions|0130|Gyarados|type=Water|type2=Flying|✔}}
+{{Moveentry/Champions|0134|Vaporeon|type=Water|✔}}
+{{Moveentry/Champions|0135|Jolteon|type=Electric|✔}}
+{{Moveentry/Champions|0136|Flareon|type=Fire|✔}}
+{{Moveentry/Champions|0143|Snorlax|type=Normal|✔|STAB='''}}
+{{Moveentry/Champions|0149|Dragonite|type=Dragon|type2=Flying|✔}}
+{{Moveentry/Champions|0154|Meganium|type=Grass|✔}}
+{{Moveentry/Champions|0157|Typhlosion|type=Fire|✔}}
+{{Moveentry/Champions|0157|formsig=H|Typhlosion|type=Fire|type2=Ghost|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0160|Feraligatr|type=Water|✔}}
+{{Moveentry/Champions|0168|Ariados|type=Bug|type2=Poison|✔}}
+{{Moveentry/Champions|0181|Ampharos|type=Electric|✔}}
+{{Moveentry/Champions|0184|Azumarill|type=Water|type2=Fairy|✔}}
+{{Moveentry/Champions|0186|Politoed|type=Water|✔}}
+{{Moveentry/Champions|0196|Espeon|type=Psychic|✔}}
+{{Moveentry/Champions|0197|Umbreon|type=Dark|✔}}
+{{Moveentry/Champions|0199|Slowking|type=Water|type2=Psychic|✔}}
+{{Moveentry/Champions|0199|formsig=G|Slowking|type=Poison|type2=Psychic|form=Galarian Form|✔}}
+{{Moveentry/Champions|0205|Forretress|type=Bug|type2=Steel|✔}}
+{{Moveentry/Champions|0208|Steelix|type=Steel|type2=Ground|✔}}
+{{Moveentry/Champions|0214|Heracross|type=Bug|type2=Fighting|✔}}
+{{Moveentry/Champions|0229|Houndoom|type=Dark|type2=Fire|✔}}
+{{Moveentry/Champions|0248|Tyranitar|type=Rock|type2=Dark|✔}}
+{{Moveentry/Champions|0254|Sceptile|type=Grass|✔}}
+{{Moveentry/Champions|0257|Blaziken|type=Fire|type2=Fighting|✔}}
+{{Moveentry/Champions|0260|Swampert|type=Water|type2=Ground|✔}}
+{{Moveentry/Champions|0279|Pelipper|type=Water|type2=Flying|✔}}
+{{Moveentry/Champions|0282|Gardevoir|type=Psychic|type2=Fairy|✔}}
+{{Moveentry/Champions|0302|Sableye|type=Dark|type2=Ghost|✔}}
+{{Moveentry/Champions|0303|Mawile|type=Steel|type2=Fairy|✔}}
+{{Moveentry/Champions|0306|Aggron|type=Steel|type2=Rock|✔}}
+{{Moveentry/Champions|0308|Medicham|type=Fighting|type2=Psychic|✔}}
+{{Moveentry/Champions|0310|Manectric|type=Electric|✔}}
+{{Moveentry/Champions|0317|Swalot|type=Poison|✔}}
+{{Moveentry/Champions|0323|Camerupt|type=Fire|type2=Ground|✔}}
+{{Moveentry/Champions|0324|Torkoal|type=Fire|✔}}
+{{Moveentry/Champions|0326|Grumpig|type=Psychic|✔}}
+{{Moveentry/Champions|0330|Flygon|type=Ground|type2=Dragon|✔}}
+{{Moveentry/Champions|0334|Altaria|type=Dragon|type2=Flying|✔}}
+{{Moveentry/Champions|0335|Zangoose|type=Normal|✔|STAB='''}}
+{{Moveentry/Champions|0336|Seviper|type=Poison|✔}}
+{{Moveentry/Champions|0350|Milotic|type=Water|✔}}
+{{Moveentry/Champions|0351|Castform|type=Normal|✔|STAB='''}}
+{{Moveentry/Champions|0352|Kecleon|type=Normal|✔|STAB='''}}
+{{Moveentry/Champions|0359|Absol|type=Dark|✔}}
+{{Moveentry/Champions|0362|Glalie|type=Ice|✔}}
+{{Moveentry/Champions|0373|Salamence|type=Dragon|type2=Flying|✔}}
+{{Moveentry/Champions|0376|Metagross|type=Steel|type2=Psychic|✔}}
+{{Moveentry/Champions|0377|Regirock|type=Rock|✔}}
+{{Moveentry/Champions|0378|Regice|type=Ice|✔}}
+{{Moveentry/Champions|0379|Registeel|type=Steel|✔}}
+{{Moveentry/Champions|0380|Latias|type=Dragon|type2=Psychic|✔}}
+{{Moveentry/Champions|0381|Latios|type=Dragon|type2=Psychic|✔}}
+{{Moveentry/Champions|0389|Torterra|type=Grass|type2=Ground|✔}}
+{{Moveentry/Champions|0392|Infernape|type=Fire|type2=Fighting|✔}}
+{{Moveentry/Champions|0395|Empoleon|type=Water|type2=Steel|✔}}
+{{Moveentry/Champions|0405|Luxray|type=Electric|✔}}
+{{Moveentry/Champions|0407|Roserade|type=Grass|type2=Poison|✔}}
+{{Moveentry/Champions|0409|Rampardos|type=Rock|✔}}
+{{Moveentry/Champions|0411|Bastiodon|type=Rock|type2=Steel|✔}}
+{{Moveentry/Champions|0442|Spiritomb|type=Ghost|type2=Dark|✔}}
+{{Moveentry/Champions|0445|Garchomp|type=Dragon|type2=Ground|✔}}
+{{Moveentry/Champions|0448|Lucario|type=Fighting|type2=Steel|✔}}
+{{Moveentry/Champions|0450|Hippowdon|type=Ground|✔}}
+{{Moveentry/Champions|0460|Abomasnow|type=Grass|type2=Ice|✔}}
+{{Moveentry/Champions|0464|Rhyperior|type=Ground|type2=Rock|✔}}
+{{Moveentry/Champions|0470|Leafeon|type=Grass|✔}}
+{{Moveentry/Champions|0471|Glaceon|type=Ice|✔}}
+{{Moveentry/Champions|0473|Mamoswine|type=Ice|type2=Ground|✔}}
+{{Moveentry/Champions|0475|Gallade|type=Psychic|type2=Fighting|✔}}
+{{Moveentry/Champions|0478|Froslass|type=Ice|type2=Ghost|✔}}
+{{Moveentry/Champions|0485|Heatran|type=Fire|type2=Steel|✔}}
+{{Moveentry/Champions|0486|Regigigas|type=Normal|✔|STAB='''}}
+{{Moveentry/Champions|0497|Serperior|type=Grass|✔}}
+{{Moveentry/Champions|0500|Emboar|type=Fire|type2=Fighting|✔}}
+{{Moveentry/Champions|0503|Samurott|type=Water|✔}}
+{{Moveentry/Champions|0503|formsig=H|Samurott|type=Water|type2=Dark|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0530|Excadrill|type=Ground|type2=Steel|✔}}
+{{Moveentry/Champions|0531|Audino|type=Normal|✔|STAB='''}}
+{{Moveentry/Champions|0534|Conkeldurr|type=Fighting|✔}}
+{{Moveentry/Champions|0553|Krookodile|type=Ground|type2=Dark|✔}}
+{{Moveentry/Champions|0560|Scrafty|type=Dark|type2=Fighting|✔}}
+{{Moveentry/Champions|0569|Garbodor|type=Poison|✔}}
+{{Moveentry/Champions|0571|Zoroark|type=Dark|✔}}
+{{Moveentry/Champions|0571|formsig=H|Zoroark|type=Normal|type2=Ghost|form=Hisuian Form|✔|STAB='''}}
+{{Moveentry/Champions|0579|Reuniclus|type=Psychic|✔}}
+{{Moveentry/Champions|0604|Eelektross|type=Electric|✔}}
+{{Moveentry/Champions|0614|Beartic|type=Ice|✔}}
+{{Moveentry/Champions|0615|Cryogonal|type=Ice|✔}}
+{{Moveentry/Champions|0623|Golurk|type=Ground|type2=Ghost|✔}}
+{{Moveentry/Champions|0635|Hydreigon|type=Dark|type2=Dragon|✔}}
+{{Moveentry/Champions|0637|Volcarona|type=Bug|type2=Fire|✔}}
+{{Moveentry/Champions|0638|Cobalion|type=Steel|type2=Fighting|✔}}
+{{Moveentry/Champions|0639|Terrakion|type=Rock|type2=Fighting|✔}}
+{{Moveentry/Champions|0640|Virizion|type=Grass|type2=Fighting|✔}}
+{{Moveentry/Champions|0652|Chesnaught|type=Grass|type2=Fighting|✔}}
+{{Moveentry/Champions|0660|Diggersby|type=Normal|type2=Ground|✔|STAB='''}}
+{{Moveentry/Champions|0668|Pyroar|type=Fire|type2=Normal|form=All forms|✔|STAB='''}}
+{{Moveentry/Champions|0673|Gogoat|type=Grass|✔}}
+{{Moveentry/Champions|0675|Pangoro|type=Fighting|type2=Dark|✔}}
+{{Moveentry/Champions|0693|Clawitzer|type=Water|✔}}
+{{Moveentry/Champions|0697|Tyrantrum|type=Rock|type2=Dragon|✔}}
+{{Moveentry/Champions|0699|Aurorus|type=Rock|type2=Ice|✔}}
+{{Moveentry/Champions|0700|Sylveon|type=Fairy|✔}}
+{{Moveentry/Champions|0701|Hawlucha|type=Fighting|type2=Flying|✔}}
+{{Moveentry/Champions|0706|Goodra|type=Dragon|✔}}
+{{Moveentry/Champions|0706|formsig=H|Goodra|type=Steel|type2=Dragon|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0713|Avalugg|type=Ice|✔}}
+{{Moveentry/Champions|0713|formsig=H|Avalugg|type=Ice|type2=Rock|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0715|Noivern|type=Flying|type2=Dragon|✔}}
+{{Moveentry/Champions|0727|Incineroar|type=Fire|type2=Dark|✔}}
+{{Moveentry/Champions|0730|Primarina|type=Water|type2=Fairy|✔}}
+{{Moveentry/Champions|0740|Crabominable|type=Fighting|type2=Ice|✔}}
+{{Moveentry/Champions|0745|Lycanroc|type=Rock|form=Midday Form|✔}}
+{{Moveentry/Champions|0745|formsig=Mn|Lycanroc|type=Rock|form=Midnight Form|✔}}
+{{Moveentry/Champions|0745|formsig=D|Lycanroc|type=Rock|form=Dusk Form|✔}}
+{{Moveentry/Champions|0748|Toxapex|type=Poison|type2=Water|✔}}
+{{Moveentry/Champions|0750|Mudsdale|type=Ground|✔}}
+{{Moveentry/Champions|0752|Araquanid|type=Water|type2=Bug|✔}}
+{{Moveentry/Champions|0758|Salazzle|type=Poison|type2=Fire|✔}}
+{{Moveentry/Champions|0765|Oranguru|type=Normal|type2=Psychic|✔|STAB='''}}
+{{Moveentry/Champions|0766|Passimian|type=Fighting|✔}}
+{{Moveentry/Champions|0780|Drampa|type=Normal|type2=Dragon|✔|STAB='''}}
+{{Moveentry/Champions|0784|Kommo-o|type=Dragon|type2=Fighting|✔}}
+{{Moveentry/Champions|0812|Rillaboom|type=Grass|✔}}
+{{Moveentry/Champions|0823|Corviknight|type=Flying|type2=Steel|✔}}
+{{Moveentry/Champions|0842|Appletun|type=Grass|type2=Dragon|✔}}
+{{Moveentry/Champions|0844|Sandaconda|type=Ground|✔}}
+{{Moveentry/Champions|0853|Grapploct|type=Fighting|✔}}
+{{Moveentry/Champions|0861|Grimmsnarl|type=Dark|type2=Fairy|✔}}
+{{Moveentry/Champions|0863|Perrserker|type=Steel|✔}}
+{{Moveentry/Champions|0865|Sirfetch'd|type=Fighting|✔}}
+{{Moveentry/Champions|0866|Mr. Rime|type=Ice|type2=Psychic|✔}}
+{{Moveentry/Champions|0870|Falinks|type=Fighting|✔}}
+{{Moveentry/Champions|0871|Pincurchin|type=Electric|✔}}
+{{Moveentry/Champions|0876|Indeedee|form=All forms|type=Psychic|type2=Normal|✔}}
+{{Moveentry/Champions|0887|Dragapult|type=Dragon|type2=Ghost|✔}}
+{{Moveentry/Champions|0894|Regieleki|type=Electric|✔}}
+{{Moveentry/Champions|0895|Regidrago|type=Dragon|✔}}
+{{Moveentry/Champions|0899|Wyrdeer|type=Normal|type2=Psychic|✔|STAB='''}}
+{{Moveentry/Champions|0911|Skeledirge|type=Fire|type2=Ghost|✔}}
+{{Moveentry/Champions|0934|Garganacl|type=Rock|✔}}
+{{Moveentry/Champions|0943|Mabosstiff|type=Dark|✔}}
+{{Moveentry/Champions|0956|Espathra|type=Psychic|✔}}
+{{Moveentry/Champions|0964|Palafin|type=Water|✔}}
+{{Moveentry/Champions|0968|Orthworm|type=Steel|✔}}
+{{Moveentry/Champions|0977|Dondozo|type=Water|✔}}
+{{Moveentry/Champions|0979|Annihilape|type=Fighting|type2=Ghost|✔}}
+{{Moveentry/Champions|0981|Farigiraf|type=Normal|type2=Psychic|✔|STAB='''}}
+{{Moveentry/Champions|0998|Baxcalibur|type=Dragon|type2=Ice|✔}}
+{{Moveentry/Champions|1018|Archaludon|type=Steel|type2=Dragon|✔}}
+{{Moveentry/Champions|1019|Hydrapple|type=Grass|type2=Dragon|✔}}
+{{Movefoot/Champions|Normal}}
+
 ==In other games==
 ===[[Pokémon Mystery Dungeon series]]===
 Body Slam inflicts damage and may {{DL|Status condition (Mystery Dungeon)|paralysis|paralyze}} the target.
@@ -892,11 +1080,11 @@ Body Slam inflicts damage and may {{DL|Status condition (Mystery Dungeon)|paraly
 |type=Normal
 |pow=50
 |energy=33
-|duration=1.9
-|damage_window=1.2 - 1.7
-|pow_trainer=55
-|energy_trainer=35
-|users={{MSP/GO|0019|Rattata}}{{MSP/GO|0029|Nidoran♀}}{{MSP/GO|0032|Nidoran♂}}{{MSP/GO|0035|Clefairy}}{{MSP/GO|0037|Vulpix}}{{MSP/GO|0058|Growlithe}}{{MSP/GO|0060|Poliwag}}{{MSP/GO|0078G|Rapidash|Galarian Form}}{{MSP/GO|0143|Snorlax}}{{MSP/GO|0148|Dragonair}}{{MSP/GO|0152|Chikorita}}{{MSP/GO|0179|Mareep}}{{MSP/GO|0183|Marill}}{{MSP/GO|0194|Wooper}}{{MSP/GO|0194P|Wooper|Paldean Form}}{{MSP/GO|0220|Swinub}}{{MSP/GO|0231|Phanpy}}{{MSP/GO|0232|Donphan}}{{MSP/GO|0241|Miltank}}{{MSP/GO|0263G|Zigzagoon|Galarian Form}}{{MSP/GO|0264G|Linoone|Galarian Form}}{{MSP/GO|0287|Slakoth}}{{MSP/GO|0288|Vigoroth}}{{MSP/GO|0298|Azurill}}{{MSP/GO|0304|Aron}}{{MSP/GO|0305|Lairon}}{{MSP/GO|0320|Wailmer}}{{MSP/GO|0363|Spheal}}{{MSP/GO|0364|Sealeo}}{{MSP/GO|0366|Clamperl}}{{MSP/GO|0387|Turtwig}}{{MSP/GO|0388|Grotle}}{{MSP/GO|0422|Shellos}}{{MSP/GO|0422E|Shellos}}{{MSP/GO|0423|Gastrodon}}{{MSP/GO|0423E|Gastrodon}}{{MSP/GO|0443|Gible}}{{MSP/GO|0446|Munchlax}}{{MSP/GO|0449|Hippopotas}}{{MSP/GO|0450|Hippowdon}}{{MSP/GO|0498|Tepig}}{{MSP/GO|0538|Throh}}{{MSP/GO|0539|Sawk}}{{MSP/GO|0564|Tirtouga}}{{MSP/GO|0565|Carracosta}}{{MSP/GO|0569|Garbodor}}{{MSP/GO|0590|Foongus}}{{MSP/GO|0616|Shelmet}}{{MSP/GO|0633|Deino}}{{MSP/GO|0634|Zweilous}}{{MSP/GO|0650|Chespin}}{{MSP/GO|0651|Quilladin}}{{MSP/GO|0674|Pancham}}{{MSP/GO|0713|Avalugg}}{{MSP/GO|0749|Mudbray}}{{MSP/GO|0750|Mudsdale}}{{MSP/GO|0797|Celesteela}}{{MSP/GO|0819|Skwovet}}{{MSP/GO|0820|Greedent}}{{MSP/GO|0832|Dubwool}}{{MSP/GO|0915|Lechonk}}{{MSP/GO|0916|Oinkologne}}{{MSP/GO|0916f|Oinkologne}}{{MSP/GO|0926|Fidough}}{{MSP/GO|0927|Dachsbun}}{{MSP/GO|0974|Cetoddle}}{{MSP/GO|0975|Cetitan}}{{MSP/GO|0982|Dudunsparce}}
+|duration=2
+|damage_window=1.3 - 1.8
+|pow_trainer=65
+|energy_trainer=40
+|users={{MSP/GO|0019|Rattata}}{{MSP/GO|0029|Nidoran♀}}{{MSP/GO|0032|Nidoran♂}}{{MSP/GO|0035|Clefairy}}{{MSP/GO|0037|Vulpix}}{{MSP/GO|0058|Growlithe}}{{MSP/GO|0060|Poliwag}}{{MSP/GO|0078G|Rapidash|Galarian Form}}{{MSP/GO|0143|Snorlax}}{{MSP/GO|0148|Dragonair}}{{MSP/GO|0152|Chikorita}}{{MSP/GO|0179|Mareep}}{{MSP/GO|0183|Marill}}{{MSP/GO|0194|Wooper}}{{MSP/GO|0194P|Wooper|Paldean Form}}{{MSP/GO|0220|Swinub}}{{MSP/GO|0231|Phanpy}}{{MSP/GO|0232|Donphan}}{{MSP/GO|0241|Miltank}}{{MSP/GO|0263G|Zigzagoon|Galarian Form}}{{MSP/GO|0264G|Linoone|Galarian Form}}{{MSP/GO|0287|Slakoth}}{{MSP/GO|0288|Vigoroth}}{{MSP/GO|0298|Azurill}}{{MSP/GO|0304|Aron}}{{MSP/GO|0305|Lairon}}{{MSP/GO|0320|Wailmer}}{{MSP/GO|0363|Spheal}}{{MSP/GO|0364|Sealeo}}{{MSP/GO|0366|Clamperl}}{{MSP/GO|0387|Turtwig}}{{MSP/GO|0388|Grotle}}{{MSP/GO|0422|Shellos}}{{MSP/GO|0423|Gastrodon}}{{MSP/GO|0443|Gible}}{{MSP/GO|0446|Munchlax}}{{MSP/GO|0449|Hippopotas}}{{MSP/GO|0450|Hippowdon}}{{MSP/GO|0498|Tepig}}{{MSP/GO|0531|Audino}}{{MSP/GO|0538|Throh}}{{MSP/GO|0539|Sawk}}{{MSP/GO|0564|Tirtouga}}{{MSP/GO|0565|Carracosta}}{{MSP/GO|0569|Garbodor}}{{MSP/GO|0590|Foongus}}{{MSP/GO|0616|Shelmet}}{{MSP/GO|0633|Deino}}{{MSP/GO|0634|Zweilous}}{{MSP/GO|0650|Chespin}}{{MSP/GO|0651|Quilladin}}{{MSP/GO|0674|Pancham}}{{MSP/GO|0705|Sliggoo}}{{MSP/GO|0713|Avalugg}}{{MSP/GO|0749|Mudbray}}{{MSP/GO|0750|Mudsdale}}{{MSP/GO|0797|Celesteela}}{{MSP/GO|0819|Skwovet}}{{MSP/GO|0820|Greedent}}{{MSP/GO|0832|Dubwool}}{{MSP/GO|0833|Chewtle}}{{MSP/GO|0834|Drednaw}}{{MSP/GO|0915|Lechonk}}{{MSP/GO|0916|Oinkologne}}{{MSP/GO|0926|Fidough}}{{MSP/GO|0927|Dachsbun}}{{MSP/GO|0967|Cyclizar}}{{MSP/GO|0974|Cetoddle}}{{MSP/GO|0975|Cetitan}}{{MSP/GO|0982|Dudunsparce}}
 |elite_users={{MSP/GO|0039|Jigglypuff}}{{MSP/GO|0052|Meowth}}{{MSP/GO|0108|Lickitung}}{{MSP/GO|0133|Eevee}}{{MSP/GO|0173|Cleffa}}{{MSP/GO|0174|Igglybuff}}{{MSP/GO|0289|Slaking}}{{MSP/GO|0463|Lickilicky}}
 |snapshot_users={{MSP/GO|0235|Smeargle}}
 }}
@@ -910,19 +1098,28 @@ Body Slam inflicts damage and may {{DL|Status condition (Mystery Dungeon)|paraly
 ** '''Energy cost''': 50 → 33
 ** '''Duration''': 1.56 → 1.9 seconds
 ** '''Damage window''': 1.1 - 1.3 → 1.2 - 1.7 seconds
+* '''October 10, 2024'''<ref name="battle-systems-update">[https://pokemongo.com/news/battle-systems-update Pokémon GO Raid and Battle Systems Update]</ref>
+** '''Duration''': 1.9 → 2 seconds
+** '''Damage window''': 1.2 - 1.7 → 1.3 - 1.8 seconds
+
 ;Trainer Battles
 * '''January 31, 2019'''
 ** '''Power''': 50 → 60
-* '''September 3, 2024'''
+* '''September 3, 2024'''<ref name="go-battle-league-max-out">[https://pokemongo.com/news/go-battle-league-max-out GO Battle League: Max Out Update]</ref>
 ** '''Power''': 60 → 50
-* '''September 2, 2025'''
+* '''September 2, 2025'''<ref name="go-battle-league-tales-of-transformation">[https://pokemongo.com/news/go-battle-league-tales-of-transformation GO Battle League: Tales of Transformation Update]</ref>
 ** '''Power''': 50 → 55
+* '''September 8, 2026'''<ref name="go-battle-league-twilight-trails">[https://pokemongo.com/news/go-battle-league-twilight-trails GO Battle League: Twilight Trails Update]</ref>
+** '''Power''': 55 → 65
+** '''Energy cost''': 35 → 40
+
+{{reflist}}
 
 ===[[Pokémon Masters EX]]===
 {| class="roundy" style="margin:auto; background:#{{normal color}}; border:3px solid #{{normal color dark}}; text-align:center; width:80%"
 |- style="background: #{{normal color light}}"
 ! style="{{roundytl|5px}}" | Name
-! {{color2|000|Damage category|Category}}
+! {{color2|000|Move category|Category}}
 ! Move gauge cost
 ! MP<br>(uses)
 ! Base {{color2|000|power}}
@@ -1033,44 +1230,47 @@ Notes:
 ==In the manga==
 ===Ash & Pikachu===
 {{movemanga|type=normal|exp=yes|gen=The user jumps from above and slams onto the foe.|image1=Ash Snorlax Body Slam AP.png|image1p=Snorlax}}
-{{movep|type=normal|ms=143|pkmn=Snorlax|method=Snorlax jumps from above and slams onto the foe.}}
+{{movep|type=normal|ms=0143|pkmn=Snorlax|method=Snorlax jumps from above and slams onto the foe.}}
 {{movebtmManga|type=normal|user=Ash's Snorlax|startcode=SP34|startname=An Awesome Showdown!!|notes=Debut}}
 
 ===How I Became a Pokémon Card===
 {{movemanga|type=normal|exp=yes|gen=The user slams onto the foe.|image1=Jigglypuff Body Slam HIBAPC.png|image1p=Jigglypuff}}
-{{movep|type=tcg colorless|ms=039|pkmn=Jigglypuff|method=Jigglypuff slams onto the foe.}}
+{{movep|type=tcg colorless|ms=0039|pkmn=Jigglypuff|method=Jigglypuff slams onto the foe.}}
 {{movebtmManga|type=tcg colorless|user=Jigglypuff (Pokémon)|user1=Unknown Trainer's Jigglypuff|startcode=PW20|notes=Debut}}
 
 ===Magical Pokémon Journey===
 {{movemanga|type=Normal|exp=yes|image1=Jigglypuff Body Slam Igglybuff Pound MPJ.png|gen=The user jumps onto the opponent.}}
-{{movep|type=Normal|ms=039|pkmn=Jigglypuff|method=Jigglypuff jumps onto the opponent.}}
+{{movep|type=Normal|ms=0039|pkmn=Jigglypuff|method=Jigglypuff jumps onto the opponent.}}
 {{movebtmManga|type=Normal|user=Jigglypuff (MPJ)|user1=Jigglypuff|startcode=PPP53|startname=The Accidental Treasure|notes=Debut}}
 
+===Movie adaptations===
+{{movemanga|type=normal|exp=yes|gen=The user attacks by dropping onto the target with its full body weight.|image1=Skwovet Body Slam M23 manga.png|image1p=Skwovet}}
+{{movep|type=normal|ms=0819|pkmn=Skwovet|method=Skwovet jumps into the air and lands on the opponent.}}
+{{movebtmManga|type=normal|user=Skwovet (Pokémon)|user1=A wild Skwovet|startcode=Pokémon the Movie: Secrets of the Jungle—Another Beginning|notes=Debut}}
+
 ===Pokémon Adventures===
-{{movemanga|type=normal|exp=yes|gen=The user drops onto the target with its full body weight. This may leave the target paralyzed.|image1=Blaise Slugma Body Slam.png|image1p=Slugma|image2=Gyara Body Slam.png|image2p=Gyarados|image3=Agatha Arbok Body Slam.png|image3p=Arbok|image4=Tabitha Torkoal Body Slam Adventures.png|image4p=Torkoal}}
-{{movep|type=normal|ms=024|pkmn=Arbok|method=Arbok slams its upper body into the opponent.}}
+{{movemanga|type=normal|exp=yes|gen=The user drops onto the target with its full body weight. This may leave the target paralyzed.|image1=Gyara Body Slam.png|image1p=Gyarados|image2=Phillip Body Slam.png|image2p=Whiscash|image3=Agatha Arbok Body Slam.png|image3p=Arbok|image4=Ortega Wigglytuff Body Slam Adventures.png|image4p=Wigglytuff}}
+{{movep|type=normal|ms=0024|pkmn=Arbok|method=Arbok slams its upper body into the opponent.}}
 {{movemid|type=normal|user=Agatha|user1=Agatha's Arbok|startcode=PS072|startname=Weezing Winks Out|notes=Debut}}
-{{movep|type=normal|ms=218|pkmn=Slugma|method=Slugma jumps into the air and slams its head into the opponent.}}
-{{movemid|type=normal|user=Blaise|user1=Blaise's Slugma|startcode=PS247|startname=The Beginning of the End with Kyogre & Groudon IX}}
-{{movep|type=normal|ms=324|pkmn=Torkoal|method=Torkoal jumps into the air and lands on the opponent.}}
-{{movemid|type=normal|user=Tabitha|user1=Tabitha's Torkoal|startcode=PS250|startname=The Beginning of the End with Kyogre & Groudon XII}}
-{{movep|type=normal|ms=340|pkmn=Whiscash|method=Whiscash jumps into the air and lands on the opponent.}}
+{{movep|type=normal|ms=0340|pkmn=Whiscash|method=Whiscash jumps into the air and lands on the opponent.}}
 {{movemid|type=normal|user=Wallace|user1=Wallace's Phillip|startcode=PS266|startname=It All Ends Now VII}}
-{{movep|type=normal|ms=130|pkmn=Gyarados|method=Gyarados slams its upper body into the opponent.}}
-{{movebtmManga|type=normal|user=Gyara|user1=Red's Gyara|startcode=PS273|startname=Red and Blue Make Purple Opponents}}
+{{movep|type=normal|ms=0130|pkmn=Gyarados|method=Gyarados slams its upper body into the opponent.}}
+{{movemid|type=normal|user=Gyara|user1=Red's Gyara|startcode=PS273|startname=Red and Blue Make Purple Opponents}}
+{{movep|type=normal|ms=0040|pkmn=Wigglytuff|method=Wigglytuff inflates its body and slams it onto the opponent.}}
+{{movebtmManga|type=normal|user=Ortega|user1=Ortega's Wigglytuff|startcode=Scarlet & Violet arc (Adventures)<!--PASV36-->|startname=Scarlet & Violet arc<!--PASV36-->}}
 
 * In ''[[PS322|Susceptible to Sceptile]]'', [[Emerald's Sceptile]] was mentioned to have used Body Slam, but the move was used off-panel.
 
 ===Pokémon Battle Frontier===
 {{movemanga|type=normal|exp=yes|gen=The user jumps from a high length and slams onto the foe.|image1=Anabel Snorlax Body Slam CBF.png|image1p=Snorlax}}
-{{movep|type=normal|ms=143|pkmn=Snorlax|method=Snorlax slams onto the foe with its body on top of it.}}
+{{movep|type=normal|ms=0143|pkmn=Snorlax|method=Snorlax slams onto the foe with its body on top of it.}}
 {{movebtmManga|type=normal|user=Anabel|user1=Anabel's Snorlax|startcode=CBF6|startname=Final Battle: Versus The Salon Maiden|notes=Debut}}
 
 ===Pokémon Pocket Monsters===
 {{Movemanga|type=Normal|gen=The user jumps and lands on the opponent.|image1=Giovanni Slugma Body Slam PM.png|image1p=Slugma|image2=Spheal Body Slam PMRS.png|image2p=Spheal}}
-{{movep|type=Normal|ms=218|pkmn=Slugma|method=Slugma's jumps onto the opponent.}}
+{{movep|type=Normal|ms=0218|pkmn=Slugma|method=Slugma's jumps onto the opponent.}}
 {{movemid|type=Normal|user=Giovanni (Pocket Monsters)|user1=Giovanni's Slugma|startcode=PM073|startname=Escape From Magma!?|notes=Debut}}
-{{movep|type=Normal|ms=363|pkmn=Spheal|method=Spheal leans on the opponent.}}
+{{movep|type=Normal|ms=0363|pkmn=Spheal|method=Spheal leans on the opponent.}}
 {{movebtmManga|type=Normal|user=Spheal (Pokémon)|user1=A wild Spheal|startcode=PMRS18|startname=Another Spheal Boom?!}}
 
 ==In other generations==
@@ -1118,6 +1318,8 @@ Notes:
 {{Movegen
 |type=normal
 |PBR=Body Slam PBR
+|Champs=Body Slam Champs
+|Champs2=Body Slam Champs 2
 }}
 
 ===Spin-off series games===

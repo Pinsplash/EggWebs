@@ -132,6 +132,7 @@ Thunderbolt can be used as part of a [[Contest combination|Contest Spectacular c
 {{movedescentry|{{gameabbrev6|XYORAS}}<br>{{gameabbrev7|SMUSUMPE}}<br>{{gameabbrev8|SwShBDSP}}|A strong electric blast crashes down on the target. This may also leave the target with paralysis.}}
 {{movedescentry|{{gameabbrev8|LA}}<br>{{gameabbrev9|SV}}|The user attacks the target with a strong electric blast. This may also leave the target with paralysis.}}
 {{movedescentry|{{gameabbrev9|ZA}}|The user attacks with a strong electric blast. This may also leave targets paralyzed.}}
+{{movedescentry|{{gameabbrevss|CHP}}|Has a 10% chance of paralyzing the target.}}
 |}
 |}{{left clear}}
 
@@ -149,20 +150,20 @@ Thunderbolt can be used as part of a [[Contest combination|Contest Spectacular c
 {{Moveentry/13|0101|formsig=H|Electrode|type=Electric|type2=Grass|1|Mineral|Mineral|form=Hisuian Form|||||||||||29|−|STAB='''}}
 {{Moveentry/13|0125|Electabuzz|type=Electric|1|Human-Like|Human-Like|−|47|47|43|50{{sup/5|BW}}<br>49{{sup/5|B2W2}}|49|49|44|46|46|34|46|STAB='''}}
 {{Moveentry/13|0135|Jolteon|type=Electric|1|Field|Field|−|−|−|−|−|−|−|−|−|−|25|−|40|STAB='''}}
-{{Moveentry/13|0137|Porygon|type=Normal|1|Mineral|Mineral|−|−|−|−|−|−|−|−|−|−|29|−|}}
+{{Moveentry/13|0137|Porygon|type=Normal|1|Mineral|Mineral|−|−|−|−|−|−|−|−|−|−|29|−|−}}
 {{Moveentry/13|0145|Zapdos|type=Electric|type2=Flying|1|No Eggs Discovered|No Eggs Discovered|−|−|−|−|−|−|−|32|−|−||−|STAB='''}}
 {{Moveentry/13|0172|Pichu|type=Electric|1|No Eggs Discovered|No Eggs Discovered||−|−|−|−|−|−||−|−|−|−|25|STAB='''}}
 {{Moveentry/13|0179|Mareep|type=Electric|2|Monster|Field||−|−|−|−|−|−|||−||−|36|STAB='''}}
 {{Moveentry/13|0180|Flaaffy|type=Electric|2|Monster|Field||−|−|−|−|−|−|||−||−|36|STAB='''}}
 {{Moveentry/13|0181|Ampharos|type=Electric|2|Monster|Field||−|−|−|−|−|−|||−||−|36|STAB='''}}
-{{Moveentry/13|0233|Porygon2|type=Normal|1|Mineral|Mineral||−|−|−|−|−|−||−|−|29|−}}
+{{Moveentry/13|0233|Porygon2|type=Normal|1|Mineral|Mineral||−|−|−|−|−|−||−|−|29|−|−}}
 {{Moveentry/13|0239|Elekid|type=Electric|1|No Eggs Discovered|No Eggs Discovered||41|41|37|46{{sup/5|BW}}<br>40{{sup/5|B2W2}}|40|40||40|40|34|40|STAB='''}}
 {{Moveentry/13|0309|Electrike|type=Electric|1|Field|Field|||−|−|−|−|−||−|−|||40|STAB='''}}
 {{Moveentry/13|0310|Manectric|type=Electric|1|Field|Field|||−|−|−|−|−||−|−|||40|STAB='''}}
 {{Moveentry/13|0462|Magnezone|type=Electric|type2=Steel|1|Mineral|Mineral||||−|−|−|−||−|−|34|−|STAB='''}}
 {{Moveentry/13|0466|Electivire|type=Electric|1|Human-Like|Human-Like||||43|50{{sup/5|BW}}<br>49{{sup/5|B2W2}}|49|49||46|46|34|46|STAB='''}}
-{{Moveentry/13|0474|Porygon-Z|type=Normal|1|Mineral|Mineral||||−|−|−|−||−|−|29|−}}
-{{Moveentry/13|0479|Rotom|type=Electric|type2=Ghost|1|Amorphous|Amorphous|form=All forms||||−|−|−|−||−|−|34|−|STAB='''}}
+{{Moveentry/13|0474|Porygon-Z|type=Normal|1|Mineral|Mineral||||−|−|−|−||−|−|29|−|−}}
+{{Moveentry/13|0479|Rotom|type=Electric|type2=Ghost|1|Amorphous|Amorphous|form=All forms||||−|−|−|−||−|−|34|−|−|STAB='''}}
 {{Moveentry/13|0603|Eelektrik|type=Electric|1|Amorphous|Amorphous|||||44|44|44|||||44|44|STAB='''}}
 {{Moveentry/13|0604|Eelektross|type=Electric|1|Amorphous|Amorphous|||||−|−|−|||||−|44|STAB='''}}
 {{Moveentry/13|0618|Stunfisk|type=Ground|type2=Electric|2|Water 1|Amorphous|||||45|45|45||−||||−|STAB='''}}
@@ -473,6 +474,85 @@ Thunderbolt can be used as part of a [[Contest combination|Contest Spectacular c
 {{Moveentry/1|0135|Jolteon|type=Electric|1|Field|Field|[[Terastal phenomenon|Wild Tera Pokémon]] - [[West Province (Area One)]]{{sup/9|SV}}|STAB='''}}
 {{Movefoot|Electric|1}}
 
+===In {{g|Champions}}===
+{{Movehead/Champions|Electric}}
+{{Moveentry/Champions|0025|Pikachu|type=Electric|✔|STAB='''}}
+{{Moveentry/Champions|0026|Raichu|type=Electric|✔|STAB='''}}
+{{Moveentry/Champions|0026|formsig=A|Raichu|type=Electric|type2=Psychic|form=Alolan Form|✔|STAB='''}}
+{{Moveentry/Champions|0036|Clefable|type=Fairy|✔}}
+{{Moveentry/Champions|0040|Wigglytuff|type=Normal|type2=Fairy|✔}}
+{{Moveentry/Champions|0053|Persian|type=Normal|✔}}
+{{Moveentry/Champions|0053|formsig=A|Persian|form=Alolan Form|type=Dark|✔}}
+{{Moveentry/Champions|0094|Gengar|type=Ghost|type2=Poison|✔}}
+{{Moveentry/Champions|0115|Kangaskhan|type=Normal|✔}}
+{{Moveentry/Champions|0121|Starmie|type=Water|type2=Psychic|✔}}
+{{Moveentry/Champions|0122|Mr. Mime|type=Psychic|type2=Fairy|✔}}
+{{Moveentry/Champions|0128|Tauros|type=Normal|✔}}
+{{Moveentry/Champions|0130|Gyarados|type=Water|type2=Flying|✔}}
+{{Moveentry/Champions|0135|Jolteon|type=Electric|✔|STAB='''}}
+{{Moveentry/Champions|0143|Snorlax|type=Normal|✔}}
+{{Moveentry/Champions|0149|Dragonite|type=Dragon|type2=Flying|✔}}
+{{Moveentry/Champions|0181|Ampharos|type=Electric|✔|STAB='''}}
+{{Moveentry/Champions|0248|Tyranitar|type=Rock|type2=Dark|✔}}
+{{Moveentry/Champions|0282|Gardevoir|type=Psychic|type2=Fairy|✔}}
+{{Moveentry/Champions|0306|Aggron|type=Steel|type2=Rock|✔}}
+{{Moveentry/Champions|0310|Manectric|type=Electric|✔|STAB='''}}
+{{Moveentry/Champions|0335|Zangoose|type=Normal|✔}}
+{{Moveentry/Champions|0351|Castform|type=Normal|✔}}
+{{Moveentry/Champions|0352|Kecleon|type=Normal|✔}}
+{{Moveentry/Champions|0354|Banette|type=Ghost|✔}}
+{{Moveentry/Champions|0359|Absol|type=Dark|✔}}
+{{Moveentry/Champions|0377|Regirock|type=Rock|✔}}
+{{Moveentry/Champions|0378|Regice|type=Ice|✔}}
+{{Moveentry/Champions|0379|Registeel|type=Steel|✔}}
+{{Moveentry/Champions|0380|Latias|type=Dragon|type2=Psychic|✔}}
+{{Moveentry/Champions|0381|Latios|type=Dragon|type2=Psychic|✔}}
+{{Moveentry/Champions|0405|Luxray|type=Electric|✔|STAB='''}}
+{{Moveentry/Champions|0409|Rampardos|type=Rock|✔}}
+{{Moveentry/Champions|0411|Bastiodon|type=Rock|type2=Steel|✔}}
+{{Moveentry/Champions|0428|Lopunny|type=Normal|✔}}
+{{Moveentry/Champions|0464|Rhyperior|type=Ground|type2=Rock|✔}}
+{{Moveentry/Champions|0474|Porygon-Z|type=Normal|✔}}
+{{Moveentry/Champions|0475|Gallade|type=Psychic|type2=Fighting|✔}}
+{{Moveentry/Champions|0478|Froslass|type=Ice|type2=Ghost|✔}}
+{{Moveentry/Champions|0479|Rotom|type=Electric|type2=Ghost|form=All available forms|✔|STAB='''}}
+{{Moveentry/Champions|0486|Regigigas|type=Normal|✔}}
+{{Moveentry/Champions|0505|Watchog|type=Normal|✔}}
+{{Moveentry/Champions|0531|Audino|type=Normal|✔}}
+{{Moveentry/Champions|0569|Garbodor|type=Poison|✔}}
+{{Moveentry/Champions|0587|Emolga|type=Electric|type2=Flying|✔|STAB='''}}
+{{Moveentry/Champions|0604|Eelektross|type=Electric|✔|STAB='''}}
+{{Moveentry/Champions|0618|Stunfisk|type=Ground|type2=Electric|✔|STAB='''}}
+{{Moveentry/Champions|0623|Golurk|type=Ground|type2=Ghost|✔}}
+{{Moveentry/Champions|0678|Meowstic|type=Psychic|form=All forms|✔}}
+{{Moveentry/Champions|0683|Aromatisse|type=Fairy|✔}}
+{{Moveentry/Champions|0685|Slurpuff|type=Fairy|✔}}
+{{Moveentry/Champions|0687|Malamar|type=Dark|type2=Psychic|✔}}
+{{Moveentry/Champions|0691|Dragalge|type=Poison|type2=Dragon|✔}}
+{{Moveentry/Champions|0695|Heliolisk|type=Electric|type2=Normal|✔|STAB='''}}
+{{Moveentry/Champions|0699|Aurorus|type=Rock|type2=Ice|✔}}
+{{Moveentry/Champions|0702|Dedenne|type=Electric|type2=Fairy|✔|STAB='''}}
+{{Moveentry/Champions|0706|Goodra|type=Dragon|✔}}
+{{Moveentry/Champions|0706|formsig=H|Goodra|type=Steel|type2=Dragon|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0765|Oranguru|type=Normal|type2=Psychic|✔}}
+{{Moveentry/Champions|0778|Mimikyu|type=Ghost|type2=Fairy|✔}}
+{{Moveentry/Champions|0780|Drampa|type=Normal|type2=Dragon|✔}}
+{{Moveentry/Champions|0849|Toxtricity|form=All forms|type=Electric|type2=Poison|✔|STAB='''}}
+{{Moveentry/Champions|0863|Perrserker|type=Steel|✔}}
+{{Moveentry/Champions|0866|Mr. Rime|type=Ice|type2=Psychic|✔}}
+{{Moveentry/Champions|0871|Pincurchin|type=Electric|✔|STAB='''}}
+{{Moveentry/Champions|0877|Morpeko|type=Electric|type2=Dark|✔|STAB='''}}
+{{Moveentry/Champions|0887|Dragapult|type=Dragon|type2=Ghost|✔}}
+{{Moveentry/Champions|0894|Regieleki|type=Electric|✔|STAB='''}}
+{{Moveentry/Champions|0899|Wyrdeer|type=Normal|type2=Psychic|✔}}
+{{Moveentry/Champions|0923|Pawmot|type=Electric|type2=Fighting|✔|STAB='''}}
+{{Moveentry/Champions|0939|Bellibolt|type=Electric|✔|STAB='''}}
+{{Moveentry/Champions|0979|Annihilape|type=Fighting|type2=Ghost|✔}}
+{{Moveentry/Champions|0981|Farigiraf|type=Normal|type2=Psychic|✔}}
+{{Moveentry/Champions|1000|Gholdengo|type=Steel|type2=Ghost|✔}}
+{{Moveentry/Champions|1018|Archaludon|type=Steel|type2=Dragon|✔}}
+{{Movefoot/Champions|Electric}}
+
 ==In other games==
 ==={{g|Mystery Dungeon series}}===
 Thunderbolt inflicts damage and may leave the target {{DL|Status condition (Mystery Dungeon)|paralyzed}}.
@@ -525,7 +605,7 @@ Thunderbolt inflicts damage and may leave the target {{DL|Status condition (Myst
 {| class="roundy" style="margin:auto; background:#{{electric color}}; border:3px solid #{{electric color dark}}; text-align:center; width:80%"
 |- style="background: #{{electric color light}}"
 ! style="{{roundytl|5px}}" | Name
-! {{color2|000|Damage category|Category}}
+! {{color2|000|Move category|Category}}
 ! Move gauge cost
 ! MP<br>(uses)
 ! Base {{color2|000|power}}
@@ -585,7 +665,7 @@ Never misses. Lowers the target's Speed by two stat ranks. Has a chance (30%) of
 ! colspan=12 |{{color2|fff|Sync move|Sync moves}}
 |- style="background: #{{electric color light}}"
 !Name
-!{{color2|000|Damage category|Category}}
+!{{color2|000|Move category|Category}}
 !colspan="2" |State
 !Base {{color2|000|power}}
 !Max {{color2|000|power}}
@@ -696,7 +776,7 @@ The following table demonstrates the different powers that Best Buddies Thunderb
 {{MoveUNITE|move=Thunderbolt|pokemon=Pikachu|level=6|cooldown=7|description=Attacks with a strong electric blast, dealing damage to opposing Pokémon in the area of effect and leaving them unable to act.|upgradelevel=13|upgrade=Increases damage dealt by this move.}}
 {{MoveUNITE|move=Thunderbolt|pokemon=Alolan Raichu|level=7|cooldown=6|description=Has the user release a strong electric blast in the designated direction, dealing damage to opposing Pokémon it hits and leaving them paralyzed. If this moves hits an electric orb created by Electro Ball, the orb releases its electricity and deals damage to nearby opposing Pokémon.|upgradelevel=13|upgrade=Leaves opposing Pokémon unable to move instead of paralyzed.}}
 {{MoveUNITE|move=Thunderbolt|pokemon=Zapdos|level=5|cooldown=6|description=Has the user unleash a strong electric blast to the designated area, dealing damage and paralyzing opposing Pokémon. An electric field is left in the move’s area of effect.|upgradelevel=11|upgrade=Reduces this move’s cooldown based on the number of Pokémon it hits.}}
-|}</div></div>
+{{MoveUNITE/Footer}}
 
 ===[[Monopoly: Pokémon Kanto Edition|Monopoly: Pokémon Exclusive Kanto Edition]]===
 In the exclusive edition of Monopoly: Pokémon Kanto Edition, Thunderbolt is the [[Monopoly: Pokémon Kanto Edition#Power Cards|Power Card]] belonging to {{p|Pikachu}}. Once per game, the player using Pikachu may move every other player's token to {{p|Zapdos}}, then roll the dice, receiving quadruple the number rolled in [[Pokémon Dollar]]s from each player, regardless of whether or not they own Zapdos. If Zapdos is not owned by any player, the player using Pikachu is additionally given the opportunity to purchase it from the bank.
@@ -715,7 +795,7 @@ In the exclusive edition of Monopoly: Pokémon Kanto Edition, Thunderbolt is the
 
 ==In animation==
 ===Pokémon animated series===
-{{moveanime|exp=yes|type=electric|gen=The user attacks the target with a strong electric blast. This may also leave the target with paralysis.|image1=Raikou Thunderbolt.png|image1p=Raikou|image2=Rotom Thunderbolt.png|image2p=Rotom|image3=Johnny Thunderbolt.png|image3p=Delcatty|image4=Ash Pikachu Thunderbolt.png|image4p=Pikachu}}
+{{moveanime|exp=yes|type=electric|gen=The user attacks the target with a strong electric blast. This may also leave the target with paralysis.|image1=Pichu Thunderbolt.png|image1p=Pichu|image2=Rotom Thunderbolt.png|image2p=Rotom|image3=Johnny Thunderbolt.png|image3p=Delcatty|image4=Ash Pikachu Thunderbolt.png|image4p=Pikachu}}
 {{movep|type=electric|ms=025|pkmn=Pikachu|method=Pikachu releases multiple bolts of yellow electricity from its cheek sacs at the opponent; or, Pikachu releases a powerful bolt of yellow electricity from its body at the opponent. Sometimes, yellow sparks appear around Pikachu's tail and cheeks before launching the attack. On occasion, this will paralyze the opponent.}}
 {{movemid|type=electric|user=Ash's Pikachu|startcode=EP005|startname=Showdown in Pewter City|notes=Debut}}
 {{movemid|type=electric|user=Pokémon Trainer|user1=Trainers' multiple Pikachu|startcode=EP015|startname=Battle Aboard the St. Anne}}
@@ -749,6 +829,7 @@ In the exclusive edition of Monopoly: Pokémon Kanto Edition, Thunderbolt is the
 {{movemid|type=electric|user=Visquez|user1=Visquez's Raichu|startcode=JN018|startname=Destination: Coronation!}}
 {{movemid|type=electric|user=Goh's Raichu|startcode=JN035|startname=Gotta Catch a ''What?!'}}
 {{movemid|type=electric|user=Raichu (Pokémon)|user1=Multiple wild Raichu|startcode=JN035|startname=Gotta Catch a ''What?!'}}
+{{movemid|type=electric|user=Fake Rising Volt Tacklers|user1=Fake Dot's Raio|startcode=HZ138|startname=HZ138}}
 {{movep|type=electric|ms=125|pkmn=Electabuzz|method=Electabuzz releases powerful bolts of yellow lightning from its horns or its body, or Electabuzz puts its hands out and fires a blast of yellow lightning from its hands at the opponent.}}
 {{movemid|type=electric|user=Kaz|user1=Kaz's Electabuzz|startcode=EP042|startname=Showdown at Dark City}}
 {{movemid|type=electric|user=Pokémon Trainer|user1=A Trainer's Electabuzz|startcode=EP086|startname=Pikachu Re-Volts}}
@@ -772,7 +853,7 @@ In the exclusive edition of Monopoly: Pokémon Kanto Edition, Thunderbolt is the
 {{movemid|type=electric|user=Magneton (Pokémon)|user1=A wild Magneton|startcode=SM111|startname=Show Me the Metal!}}
 {{movep|type=electric|ms=081|pkmn=Magnemite|method=Magnemite releases a powerful bolt of yellow or white electricity from its magnet tips or its body at the opponent.}}
 {{movemid|type=electric|user=Magnemite (Pokémon)|user1=A wild Magnemite|startcode=EP086|startname=Pikachu Re-Volts}}
-{{movemid|type=electric|user=Ethan (EP101)|user1=Ethan's Magnemite|startcode=EP101|startname=Get Along, Little Pokémon}}
+{{movemid|type=electric|user=Ethan (EP101)|user1=Ethan's multiple Magnemite|startcode=EP101|startname=Get Along, Little Pokémon}}
 {{movemid|type=electric|user=Ethan (EP101)|user1=Ethan's Number 6|startcode=EP101|startname=Get Along, Little Pokémon}}
 {{movemid|type=electric|user=Magnemite (Pokémon)|user1=A wild Magnemite|startcode=EP242|startname=As Clear as Crystal}}
 {{movemid|type=electric|user=Anthony (AG010)|user1=Anthony's Magnemite|startcode=AG010|startname=You Said a Mouthful!}}
@@ -789,6 +870,7 @@ In the exclusive edition of Monopoly: Pokémon Kanto Edition, Thunderbolt is the
 {{movemid|type=electric|user=Jolteon (Pokémon)|user1=A wild Jolteon|startcode=EP242|startname=As Clear as Crystal}}
 {{movemid|type=electric|user=Volkner|user1=Volkner's Jolteon|startcode=DP179|startname=The Eighth Wonder of the Sinnoh World!}}
 {{movemid|type=electric|user=Virgil|user1=Virgil's Jolteon|startcode=BW102|startname=Team Eevee and the Pokémon Rescue Squad!}}
+{{movemid|type=electric|user=Penny|user1=Penny's Jolteon|startcode=HZ133|startname=The Final Battle Is Near}}
 {{movep|type=electric|ms=053|pkmn=Persian|method=Persian's eyes glow yellow. Then, it releases a powerful bolt of yellow electricity from its body at the opponent.}}
 {{movemid|type=electric|user=Pokémon Trainer|user1=A Trainer's Persian|startcode=EP099|startname=The Mandarin Island Miss Match}}
 {{movep|type=electric|ms=121|pkmn=Starmie|method=Starmie releases a powerful bolt of yellow lightning from its body at the opponent.}}
@@ -927,9 +1009,12 @@ In the exclusive edition of Monopoly: Pokémon Kanto Edition, Thunderbolt is the
 {{movep|type=electric|ms=025W|pkmn=Pikachu|method=Wearing {{color2|000|Ash Ketchum|its Trainer}}'s {{color2|000|Pikachu in a cap|World Cap}}, Pikachu releases a powerful bolt of yellow electricity from its body at the opponent.}}
 {{movemid|type=electric|user=Ash's Pikachu|startcode=JN142|startname=The Same Moon, Now and Forever!}}
 {{movep|type=electric|ms=606|pkmn=Beheeyem|method=Beheeyem's body sparks with electricity, and it releases a powerful bolt of yellow lightning from its body at the opponent.}}
-{{movebtm|type=electric|user=Spinel|user1=Spinel's Beheeyem|startcode=HZ086|startname=The Rising Volt Tacklers vs. The Explorers!}}
+{{movemid|type=electric|user=Spinel|user1=Spinel's Beheeyem|startcode=HZ086|startname=The Rising Volt Tacklers vs. The Explorers!}}
+{{movep|type=electric|ms=0026MY|pkmn=Raichu|method=Mega Raichu Y's body sparks with electricity, and it releases a powerful bolt of yellow lightning from its body at the opponent.}}
+{{movebtm|type=electric|user=Fake Rising Volt Tacklers|user1=Fake Dot's Raio|startcode=HZ138|startname=HZ138}}
 
 * In ''[[EP268|Tie One On!]]'', [[Macy]]'s {{p|Starmie}} was mentioned to have used Thunderbolt on [[Vincent|Jackson]]'s {{p|Poliwhirl}} off-screen.
+* In ''[[BW109|New Places... Familiar Faces!]]'', [[Nanette]] commanded her {{p|Tepig}} to use Thunderbolt, but as Tepig cannot learn the move, it couldn't be executed.
 * In ''[[JN030|Betrayed, Bothered, and Beleaguered!]]'', [[Steve and Tony|Tony]] commanded his {{p|Electabuzz}} to use Thunderbolt, but it was defeated by [[Ash's Riolu]] before it could execute the command.
 
 ===Pokémon Origins===
@@ -970,76 +1055,83 @@ In the exclusive edition of Monopoly: Pokémon Kanto Edition, Thunderbolt is the
 ==In the manga==
 ===Ash & Pikachu===
 {{movemanga|type=electric|exp=yes|gen=The user attacks the target with a strong electric blast.|image1=Ash Pikachu Thunderbolt SP.png|image1p=Pikachu|image2=Victor Zigzagoon Thunderbolt AP.png|image2p=Zigzagoon}}
-{{movep|type=electric|ms=025|pkmn=Pikachu|method=Pikachu releases a burst of electricity from its body at the opponent.}}
+{{movep|type=electric|ms=0025|pkmn=Pikachu|method=Pikachu releases a burst of electricity from its body at the opponent.}}
 {{movemid|type=electric|user=Ash's Pikachu|startcode=SP01|startname=Hoppip, the Wind Calls!|notes=Debut}}
-{{movep|type=electric|ms=263|pkmn=Zigzagoon|method=Zigzagoon releases a burst of electricity from its body at the opponent.}}
+{{movep|type=electric|ms=0263|pkmn=Zigzagoon|method=Zigzagoon releases a burst of electricity from its body at the opponent.}}
 {{movebtmManga|type=electric|user=Winstrate family|user1=Victor's Zigzagoon|startcode=SP22|startname=A Pokémon Battle Against An Entire Family?!}}
 
 ===The Electric Tale of Pikachu===
 {{movemanga|type=electric|exp=yes|gen=The user releases a burst of electricity from its body at the opponent.|image1=Rudy Starmie Thunderbolt EToP.png|image1p=Starmie}}
-{{movep|type=electric|ms=121|pkmn=Starmie|method=Starmie releases a burst of electricity from its body at the opponent.}}
+{{movep|type=electric|ms=0121|pkmn=Starmie|method=Starmie releases a burst of electricity from its body at the opponent.}}
 {{movebtmManga|type=electric|user=Rudy|user1=Rudy's Starmie|startcode=ET16|startname=You Bet Your Wife|notes=Debut}}
 
 ===Movie adaptations===
 {{movemanga|type=electric|exp=yes|gen=The user zaps the foe with electricity.|image1=Ash Pikachu Thunderbolt M10 manga.png|image1p=Pikachu}}
-{{movep|type=electric|ms=025|pkmn=Pikachu|method=Pikachu zaps the opponent with electricity.}}
-{{movemid|type=electric|user=Ash's Pikachu|startcode=Pokémon Ranger and the Temple of the Sea (manga)|startname=Pokémon Ranger and the Temple of the Sea|notes=Debut}}
+{{movep|type=electric|ms=0025|pkmn=Pikachu|method=Pikachu zaps the opponent with electricity.}}
+{{movemid|type=electric|user=Ash's Pikachu|startcode=Emperor of the Crystal Tower: Entei (manga)|startname=Emperor of the Crystal Tower: Entei|notes=Debut}}
 {{movebtmManga|type=electric|user=Ash's Pikachu (M20)|startcode=I Choose You! (manga)|startname=I Choose You!}}
 
 ===Pokémon Adventures===
 {{Movemanga|type=electric|exp=yes|gen=The user sends a strong electric blast crashing down on the target. This may also leave the target with paralysis.|image1=Lt Surge Electabuzz Thunderbolt Adventures.png|image1p=Electabuzz|image2=Pika Thunderbolt.png|image2p=Pikachu|image3=Kanga Thunderbolt.png|image3p=Kangaskhan|image4=Li'l Kanga Thunderbolt.png|image4p=Mega Kangaskhan}}
-{{movep|type=electric|ms=125|pkmn=Electabuzz|method=Electabuzz releases a powerful electric blast at the opponent from its body.}}
+{{movep|type=electric|ms=0125|pkmn=Electabuzz|method=Electabuzz releases a powerful electric blast at the opponent from its body.}}
 {{Movemid|type=electric|user=Lt. Surge|user1=Lt. Surge's Electabuzz|startcode=PS011|startname=Buzz Off, Electabuzz!|notes=Debut}}
-{{movep|type=electric|ms=025|pkmn=Pikachu|method=A bolt of lightning comes down from above Pikachu and strikes it. When the lightning hits Pikachu, it causes a large explosion of electricity around itself, or an orb of electricity appears in front of Pikachu's tail and it fires multiple lightning bolts from the orb at the opponent.}}
+{{movep|type=electric|ms=0025|pkmn=Pikachu|method=A bolt of lightning comes down from above Pikachu and strikes it. When the lightning hits Pikachu, it causes a large explosion of electricity around itself, or an orb of electricity appears in front of Pikachu's tail and it fires multiple lightning bolts from the orb at the opponent.}}
 {{movemid|type=electric|user=Pika|user1=Red's Pika|startcode=PS028|startname=Peace of Mime}}
-{{movep|type=electric|ms=082|pkmn=Magneton|method=Magneton releases powerful bolts of electricity from its magnet tips at the opponent.}}
+{{movep|type=electric|ms=0082|pkmn=Magneton|method=Magneton releases powerful bolts of electricity from its magnet tips at the opponent.}}
 {{movemid|type=electric|user=Lt. Surge|user1=Lt. Surge's Magneton|startcode=PS121|startname=Off Course with Corsola}}
-{{movep|type=electric|ms=092|pkmn=Gastly|method=Gastly releases multiple lightning bolts from its body at the opponent. On occasion, this will paralyze the opponent.}}
+{{movep|type=electric|ms=0092|pkmn=Gastly|method=Gastly releases multiple lightning bolts from its body at the opponent. On occasion, this will paralyze the opponent.}}
 {{movemid|type=electric|user=Morty|user1=Morty's Gastly|startcode=PS125|startname=Misdreavus Misgivings}}
-{{movep|type=electric|ms=121|pkmn=Starmie|method=Starmie points one of its appendages at the opponent and releases a beam of electricity from the tip of it at the opponent.}}
+{{movep|type=electric|ms=0121|pkmn=Starmie|method=Starmie points one of its appendages at the opponent and releases a beam of electricity from the tip of it at the opponent.}}
 {{movemid|type=electric|user=Crystal (Adventures)|user1=Crystal's Starmie|startcode=PS309|startname=Moving Past Milotic}}
-{{movep|type=electric|ms=026|pkmn=Raichu|method=Raichu releases a blast of electricity from its body at the opponent.}}
+{{movep|type=electric|ms=0026|pkmn=Raichu|method=Raichu releases a blast of electricity from its body at the opponent.}}
 {{movemid|type=electric|user=Volkner|user1=Volkner's Raichu|startcode=PS405|startname=Shorting Out Electivire}}
-{{movep|type=electric|ms=115|pkmn=Kangaskhan|method=The mother Kangaskhan raises her arms, creating an electric storm that is unleashed on the opponent.}}
+{{movep|type=electric|ms=0115|pkmn=Kangaskhan|method=The mother Kangaskhan raises her arms, creating an electric storm that is unleashed on the opponent.}}
 {{movemid|type=electric|user=Kanga and Li'l Kanga|user1=X's Kanga|startcode=PS555|startname=The Aegislash Agenda}}
-{{movep|type=electric|ms=115M|pkmn=Kangaskhan|method=Mega Kangaskhan and her child both raise their arms, creating electric storms that are unleashed on the opponent.}}
+{{movep|type=electric|ms=0115M|pkmn=Kangaskhan|method=Mega Kangaskhan and her child both raise their arms, creating electric storms that are unleashed on the opponent.}}
 {{movebtmManga|type=electric|user=Kanga and Li'l Kanga|user1=X's Kanga and Li'l Kanga|startcode=PS557|startname=Noibat Stands in the Way|notes=Enhanced by {{acolor|Parental Bond|000}}}}
 
 ===Pokémon Battrio: Aim to be Battrio Master!===
 {{movemanga|type=electric|exp=yes|gen=The user attacks the target with a strong electric blast.|image1=Bashō Electivire Thunderbolt.png|image1p=Electivire}}
-{{movep|type=electric|ms=466|pkmn=Electivire|method=Electivire punches the ground, sending a blast of electricity from the ground at the opponent.}}
+{{movep|type=electric|ms=0466|pkmn=Electivire|method=Electivire punches the ground, sending a blast of electricity from the ground at the opponent.}}
 {{movebtmManga|type=electric|user=Bashō Shinra|user1=Bashō's Electivire|startcode=ABM10|notes=Debut}}
 
 ===Pokémon Colosseum Snatchers===
 {{movemanga|type=electric|exp=yes|gen=The user attacks the target with a strong electric blast.|image1=Wes Plusle Thunderbolt PCS.png|image1p=Plusle}}
-{{movep|type=electric|ms=311|pkmn=Plusle|method=Plusle fires a bolt of electricity from its body at the opponent.}}
+{{movep|type=electric|ms=0311|pkmn=Plusle|method=Plusle fires a bolt of electricity from its body at the opponent.}}
 {{movebtmManga|type=electric|user=Wes|user1=Wes's Plusle|startcode=PCS3|notes=Debut}}
 
 ===Pocket Monsters Diamond & Pearl===
 {{movemanga|type=electric|exp=yes|gen=The user attacks the target with a strong electric blast.|image1=Ash Pikachu Thunderbolt PDP.png|image1p=Pikachu}}
-{{movep|type=electric|ms=025|pkmn=Pikachu|method=Pikachu releases a powerful blast of electricity from its body at the opponent.}}
+{{movep|type=electric|ms=0025|pkmn=Pikachu|method=Pikachu releases a powerful blast of electricity from its body at the opponent.}}
 {{movebtmManga|type=electric|user=Ash's Pikachu|startcode=PDP04|startname=Hurry Up! Dawn's Pinch!!|notes=Debut}}
 
 ===Pokémon Gold & Silver: The Golden Boys===
 {{movemanga|type=electric|exp=yes|gen=The user attacks the target with a strong electric blast.|image1=Gold Pikachu Thunderbolt Golden Boys.png|image1p=Pikachu}}
-{{movep|type=electric|ms=025|pkmn=Pikachu|method=Pikachu releases a powerful bolt of electricity from its body at the opponent.}}
+{{movep|type=electric|ms=0025|pkmn=Pikachu|method=Pikachu releases a powerful bolt of electricity from its body at the opponent.}}
 {{movebtmManga|type=electric|user=Gold's Pikachu|startcode=GB20|startname=A Serious Crisis!! The Battle With The Lugia|notes=Debut}}
 
 ===Pokémon: Yeah! I Got Pokémon!===
 {{movemanga|type=electric|exp=yes|gen=The user attacks the target with a strong electric blast.|image1=Shu Pikachu Thunderbolt.png|image1p=Pikachu}}
-{{movep|type=electric|ms=025|pkmn=Pikachu|method=Pikachu releases a powerful blast of electricity from its body at the opponent.}}
+{{movep|type=electric|ms=0025|pkmn=Pikachu|method=Pikachu releases a powerful blast of electricity from its body at the opponent.}}
 {{movemid|type=electric|user=Shu's Pikachu|startcode=GDZ01|startname=Shu and Pikachu's Debut!|notes=Debut}}
-{{movep|type=electric|ms=132|pkmn=Ditto|method=Ditto releases a powerful blast of electricity from its body at the opponent.}}
+{{movep|type=electric|ms=0132|pkmn=Ditto|method=Ditto releases a powerful blast of electricity from its body at the opponent.}}
 {{movebtmManga|type=electric|user=Shu|user1=Shu's Ditto|startcode=GDZ15|notes=Used via {{mcolor|Transform|000}}}}
+
+===Pokémon Journeys===
+{{movemanga|type=electric|exp=yes|gen=The user attacks the target with a strong electric blast.|image1=Ash Pikachu Thunderbolt JNM.png|image1p=Pikachu|image2=Visquez Raichu Thunderbolt JNM.png|image2p=Raichu}}
+{{movep|type=electric|ms=0025|pkmn=Pikachu|method=Pikachu releases a powerful bolt of electricity from its body at the opponent.}}
+{{movemid|type=electric|user=Ash's Pikachu|startcode=JNM01|startname=Legend? Check! Friends? Check!|notes=Debut}}
+{{movep|type=electric|ms=0026|pkmn=Raichu|method=Raichu releases a powerful bolt of electricity from its body at the opponent.}}
+{{movebtmManga|type=electric|user=Visquez|user1=Visquez's Raichu|startcode=JNM09|startname=Destination: Coronation!}}
 
 ===Pokémon Pocket Monsters===
 {{movemanga|type=electric|exp=yes|gen=The user attacks the target with a strong electric blast.|image1=Red Pikachu Thunderbolt PM.png|image1p=Pikachu}}
-{{movep|type=electric|ms=025|pkmn=Pikachu|method=Pikachu releases a powerful blast of electricity from its body at the opponent.}}
+{{movep|type=electric|ms=0025|pkmn=Pikachu|method=Pikachu releases a powerful blast of electricity from its body at the opponent.}}
 {{movebtmManga|type=electric|user=Red's Pikachu (Pocket Monsters)|user1=Red's Pikachu|startcode=PM044|startname=The Fake Pikachu!!|notes=Debut}}
 
 ===Pokémon Zensho===
 {{movemanga|type=electric|exp=yes|gen=The user attacks the target with a strong electric blast.|image1=Satoshi Pikachu Thunderbolt Zensho.png|image1p=Pikachu}}
-{{movep|type=electric|ms=025|pkmn=Pikachu|method=Pikachu releases a powerful blast of electricity from its body at the opponent.}}
+{{movep|type=electric|ms=0025|pkmn=Pikachu|method=Pikachu releases a powerful blast of electricity from its body at the opponent.}}
 {{movebtmManga|type=electric|user=Satoshi (Zensho)|user1=Satoshi's Pikachu|startcode=PZ03|startname=Cerulean City|notes=Debut}}
 
 ==In other generations==
@@ -1072,8 +1164,10 @@ In the exclusive edition of Monopoly: Pokémon Kanto Edition, Thunderbolt is the
 }}
 {{Movegen
 |type=Electric
-|genVIII=Thunderbolt VIII
-|genVIII2=Thunderbolt VIII 2
+|SwSh=Thunderbolt VIII
+|SwSh2=Thunderbolt VIII 2
+|BDSP=Thunderbolt BDSP
+|BDSP2=Thunderbolt BDSP 2
 |LA=Thunderbolt LA
 |ZA=Thunderbolt ZA
 }}

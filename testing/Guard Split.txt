@@ -53,6 +53,7 @@ Guard Split will fail if used in a [[Tera Raid Battle]] (on Boss and allies alik
 {{movedesc|psychic}}
 {{movedescentry|{{gameabbrev5|BWB2W2}}|The user employs its psychic power to average its Defense and Sp. Def stats with those of its target's.}}
 {{movedescentry|{{gameabbrev6|XYORAS}}<br>{{gameabbrev7|SMUSUMPE}}<br>{{gameabbrev8|SwShBDSPLA}}<br>{{gameabbrev9|SV}}|The user employs its psychic power to average its Defense and Sp. Def stats with those of the target.}}
+{{movedescentry|{{gameabbrevss|Champs}}|The user adds its Defense stat to the target's Defense stat, then splits the total in half for them to share. It does the same with each of their Sp. Def stats.}}
 |}
 |}{{left clear}}
 
@@ -92,6 +93,17 @@ Guard Split will fail if used in a [[Tera Raid Battle]] (on Boss and allies alik
 {{Movehead/Special|Psychic}}
 {{Moveentry/1|0111|Rhyhorn|type=Ground|type2=Rock|2|Monster|Field|{{DL|QR Scanner|Island Scan}} - [[Blush Mountain]]{{sup/7|USUM}}}}
 {{Movefoot|Psychic|1}}
+
+===In {{g|Champions}}===
+{{Movehead/Champions|Psychic}}
+{{Moveentry/Champions|0065|Alakazam|type=Psychic|✔}}
+{{Moveentry/Champions|0380|Latias|type=Dragon|type2=Psychic|✔}}
+{{Moveentry/Champions|0411|Bastiodon|type=Rock|type2=Steel|✔}}
+{{Moveentry/Champions|0464|Rhyperior|type=Ground|type2=Rock|✔}}
+{{Moveentry/Champions|0563|Cofagrigus|type=Ghost|✔}}
+{{Moveentry/Champions|0867|Runerigus|type=Ground|type2=Ghost|✔}}
+{{Moveentry/Champions|0876|formsig=F|Indeedee|form=Female|type=Psychic|type2=Normal|✔}}
+{{Movefoot/Champions|Psychic}}
 
 ==In other games==
 ===[[Pokémon Mystery Dungeon series]]===
