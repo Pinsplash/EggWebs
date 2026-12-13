@@ -66,7 +66,7 @@ function ProcessMove(ReadFile)
 		{
 			if (TextLine.includes("Movefoot"))
 			{
-				LevelupSection = LevelupSectionInside = TMTutorSection = TMTutorSectionInside = BreedSection = BreedSectionInside = SpecialSectionInside = EventSectionInside = MoveTableHeader = false;
+				LevelupSection = LevelupSectionInside = TMTutorSection = TMTutorSectionInside = BreedSection = BreedSectionInside = SpecialSection = SpecialSectionInside = EventSection = EventSectionInside = MoveTableHeader = false;
 				GamesToColumns = [];
 				//console.log("GamesToColumns cleared (" + MoveName + ") A\n";
 				GameForSpecialSection = -1;
@@ -85,15 +85,9 @@ function ProcessMove(ReadFile)
 			else if (!BreedSection && TextLine === "===By {{pkmn|breeding}}===")
 				BreedSection = true;
 			else if (!SpecialSection && TextLine === "===Special move===")
-			{
 				SpecialSection = true;
-				EventSection = false;
-			}
 			else if (!EventSection && TextLine === "===By {{pkmn2|event}}===")
-			{
 				EventSection = true;
-				SpecialSection = false;
-			}
 			else if (SpecialSection && TextLine.includes("====[["))
 			{
 				SpecialSectionInside = true;
@@ -101,7 +95,7 @@ function ProcessMove(ReadFile)
 					if (TextLine === GetGeneration(g_Games[iGame])["BulbaHeader"])
 						GameForSpecialSection = GetGeneration(g_Games[iGame])["GameCombo"];
 				if (GameForSpecialSection === -1)
-					alert("An error happened. Please report it as a bug that you encountered message #013 (didn't find game for special encounter section)");
+					alert("An error happened. Please report it as a bug that you encountered message #013 (didn't find game for special encounter section) (" + TextLine + ")");
 			}
 			else if (EventSection && TextLine.includes("====[["))
 			{
@@ -110,7 +104,7 @@ function ProcessMove(ReadFile)
 					if (TextLine === GetGeneration(g_Games[iGame])["BulbaHeader"])
 						GameForSpecialSection = GetGeneration(g_Games[iGame])["GameCombo"];
 				if (GameForSpecialSection === -1)
-					alert("An error happened. Please report it as a bug that you encountered message #014 (didn't find game for event encounter section)");
+					alert("An error happened. Please report it as a bug that you encountered message #014 (didn't find game for event encounter section) (" + TextLine + ")");
 			}
 			else if (LevelupSection || TMTutorSection || BreedSection || SpecialSectionInside || EventSectionInside)
 			{
