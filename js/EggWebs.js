@@ -327,14 +327,14 @@ async function ProcessFiles(Files)
 		const text = await file.text();
 		let OldLearnCount = g_MoveLearners.length;
 		ProcessMove(text);
-		if (+OldLearnCount === +g_MoveLearners.length || +g_MoveLearners.length === 0)
+		let MoveName = g_MovesToLearn[g_MovesToLearn.length - 1];
+		if (!IsUniversalTM(MoveName, g_TargetGame) && (+OldLearnCount === +g_MoveLearners.length || +g_MoveLearners.length === 0))
 		{
-			alert("Did not get any data from a file. This is probably a bug.");//no data obtained from file
+			alert("Did not get any data from " + file.name + ". This is probably a bug.");
 		}
-		else if (!g_MoveLearners[g_MoveLearners.length - 1]["MoveName"])
+		else if (!MoveName)// || !g_MoveLearners[g_MoveLearners.length - 1]["MoveName"])
 		{
-			//didn't find move name
-			alert("An error happened. Please report it as a bug that you encountered message #017 (didn't find name of move)");
+			alert("An error happened. Please report it as a bug that you encountered message #017 (didn't find name of move in " + file.name + ")");
 		}
 		//if (Files.length > 1) console.log("finished " + Files[iFile] + "\n");
 	}
