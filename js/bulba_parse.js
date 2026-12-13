@@ -414,8 +414,6 @@ function ProcessMove(ReadFile)
 														Learner = AddLearnerToMainListGame(MoveLearner(Form, MoveName, Info, []), Inst, LearnersGame);
 													else
 														AddInstanceToLearnerGame(Learner, Inst, LearnersGame);
-													if (Learner)
-														MakeSmeargleLearn(MoveName, LearnersGame);
 												}
 											}
 										}
@@ -801,47 +799,9 @@ function MakeArbitraryLearn(PokemonName, MoveName, GameNum, GameInCombo, GameFor
 				AddInstanceToLearnerGame(Learner, Inst, LearnersGame);
 			if (!Learner)
 				return IterateGameCombo(GameInCombo, GameForSpecialSection);
-			MakeSmeargleLearn(MoveName, LearnersGame);
 		}
 	}
 	return IterateGameCombo(GameInCombo, GameForSpecialSection);
-}
-
-function MakeSmeargleLearn(WantedMoveName, Game)
-{
-	if (!IsSketchableMove(WantedMoveName, Game))
-		return;
-
-	let RealGame = Game;
-	if (RealGame["GenerationNum"] === GENERATION_1)
-	{
-		//TODO: this work should be done for both gs and crystal
-		if (g_Games[GAME_GOLD_SILVER]["GameIsAllowed"])
-			RealGame = g_Games[GAME_GOLD_SILVER];
-		else if (g_Games[GAME_CRYSTAL]["GameIsAllowed"])
-			RealGame = g_Games[GAME_CRYSTAL];
-		else
-			return;
-	}
-
-	let Info = GetSpeciesInfo(GetGeneration(RealGame), "Smeargle");
-	let Inst = LearnInstance("", LEARNBY_SKETCH, RealGame);
-	let Learner = GetLearner(Info["SpeciesName"], WantedMoveName, null);
-
-	if (!Learner)
-		Learner = AddLearnerToMainListGame(MoveLearner(null, WantedMoveName, Info, []), Inst, Game);
-	else
-	{
-		//already made a smeargle learn for this move in this game?
-		for (let iInst = 0; iInst < Learner["Instances"].length; iInst++)
-		{
-			let Inst = Learner["Instances"][iInst];
-			if (Inst["LearnMethod"] === LEARNBY_SKETCH && Learner["MoveName"] === WantedMoveName && Inst["LearnsInGame"] === Game)
-				return Learner;
-		}
-		AddInstanceToLearnerGame(Learner, Inst, Game);
-	}
-	return Learner;
 }
 
 //sometimes there are annotations inside a cell to say that the value varies by game

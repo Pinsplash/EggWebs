@@ -25,6 +25,7 @@ async function main(Files, ExcludeList)
 		await ProcessFiles(Files);
 		SplitMultiLevelLearns();
 		GenerateUniversalTMLearns(g_TargetGame);
+		GenerateSketchLearns();
 		FindTMsOfInterest();
 		ParseGameAnnotations();
 		CreatePriorEvolutionLearns();
@@ -734,6 +735,59 @@ function CopyLearnsToNewSpecies(OldLearner, TargetSpecies, TargetForm)
 				AddInstanceToLearnerGame(TargetLearner, NewInst, NewInst["LearnsInGame"]);
 		}
 	}
+}
+
+function GenerateSketchLearns()
+{
+	//for every allowed game and every move we want
+	for (let iToLearn = 0; iToLearn < g_MovesToLearn.length; iToLearn++)
+	{
+		let ToLearn = g_MovesToLearn[iToLearn];
+		for (let iGame = 0; iGame < g_Games.length; iGame++)
+		{
+			let Game = g_Games[iGame];
+			if (!Game["GameIsAllowed"])
+				continue;
+
+			MakeSmeargleLearn(ToLearn, Game)
+		}
+	}
+}
+function MakeSmeargleLearn(WantedMoveName, Game)
+{
+	if (!IsSketchableMove(WantedMoveName, Game))
+		return;
+
+	let RealGame = Game;
+	if (RealGame["GenerationNum"] === GENERATION_1)
+	{
+		//TODO: this work should be done for both gs and crystal
+		if (g_Games[GAME_GOLD_SILVER]["GameIsAllowed"])
+			RealGame = g_Games[GAME_GOLD_SILVER];
+		else if (g_Games[GAME_CRYSTAL]["GameIsAllowed"])
+			RealGame = g_Games[GAME_CRYSTAL];
+		else
+			return;
+	}
+
+	let Info = GetSpeciesInfo(GetGeneration(RealGame), "Smeargle");
+	let Inst = LearnInstance("", LEARNBY_SKETCH, RealGame);
+	let Learner = GetLearner(Info["SpeciesName"], WantedMoveName, null);
+
+	if (!Learner)
+		Learner = AddLearnerToMainListGame(MoveLearner(null, WantedMoveName, Info, []), Inst, Game);
+	else
+	{
+		//already made a smeargle learn for this move in this game?
+		for (let iInst = 0; iInst < Learner["Instances"].length; iInst++)
+		{
+			let Inst = Learner["Instances"][iInst];
+			if (Inst["LearnMethod"] === LEARNBY_SKETCH && Learner["MoveName"] === WantedMoveName && Inst["LearnsInGame"] === Game)
+				return Learner;
+		}
+		AddInstanceToLearnerGame(Learner, Inst, Game);
+	}
+	return Learner;
 }
 
 //we must tell evolved pokemon about moves that only their prior evolutions could learn
