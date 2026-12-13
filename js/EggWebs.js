@@ -637,20 +637,25 @@ function GetAnyHatchableInstance(Learner)
 
 function GenerateUniversalTMLearns(Game)
 {
+	//get list of universal TMs that user cares about
 	let TMNames = [];
-	for (let iLearn = 0; iLearn < g_MoveLearners.length; iLearn++)
+	//search the target moves
+	for (let iToLearn = 0; iToLearn < g_MovesToLearn.length; iToLearn++)
 	{
-		let Learn = g_MoveLearners[iLearn];
-		for (let iInst = 0; iInst < Learn["Instances"].length; iInst++)
+		let ToLearn = g_MovesToLearn[iToLearn];
+		//make sure it's a universal TM in specific games user wants
+		for (let iGame = 0; iGame < g_Games.length; iGame++)
 		{
-			let LearnInst = Learn["Instances"][iInst];
-			if (!IsUniversalTM(Learn["MoveName"], LearnInst["LearnsInGame"]))
+			if (!g_Games[iGame]["GameIsAllowed"])
 				continue;
 
-			if (TMNames.includes(Learn["MoveName"]))
+			if (!IsUniversalTM(ToLearn, g_Games[iGame]))
+				continue;
+
+			if (TMNames.includes(ToLearn))
 				continue;
 			else
-				TMNames.push(Learn["MoveName"]);
+				TMNames.push(ToLearn);
 		}
 	}
 	let MonData = GetGeneration(Game)["MonData"];
