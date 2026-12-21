@@ -233,14 +233,14 @@ function AddInstanceToLearnerGame(Learner, NewInstance, Game)
 function ForEachInEvolutionFamily(BaseSpecies, SearchDepth, FuncToCall)
 {
 	let iEvo = 0;
-	for (let iRetVal1 = IterateEvolutions(iEvo, BaseSpecies, g_TargetGame); iRetVal1 && iRetVal1[0]; iRetVal1 = IterateEvolutions(iEvo, BaseSpecies, g_TargetGame))
+	for (let iRetVal1 = IterateEvolutions(iEvo, BaseSpecies, g_TargetGame); iRetVal1 && iRetVal1[0]; iRetVal1 = IterateEvolutions(iEvo + 1, BaseSpecies, g_TargetGame))
 	{
 		let EvolvedInfo = iRetVal1[0];
 		iEvo = iRetVal1[1];
 		if (SearchDepth > 1)
 		{
 			let i2ndEvo = 0;
-			for (let iRetVal2 = IterateEvolutions(i2ndEvo, EvolvedInfo, g_TargetGame); iRetVal2 && iRetVal2[0]; iRetVal2 = IterateEvolutions(i2ndEvo, EvolvedInfo, g_TargetGame))
+			for (let iRetVal2 = IterateEvolutions(i2ndEvo, EvolvedInfo, g_TargetGame); iRetVal2 && iRetVal2[0]; iRetVal2 = IterateEvolutions(i2ndEvo + 1, EvolvedInfo, g_TargetGame))
 			{
 				let Evolved2ndInfo = iRetVal2[0];
 				i2ndEvo = iRetVal2[1];
@@ -261,7 +261,7 @@ function IterateEvolutions(iEvo, OriginalSpecies, Game)
 	if (!Evolutions[iEvo])
 		return;
 	let TargetOffset = Evolutions[iEvo]["EvoOffset"];
-	return [GetGeneration(Game)["MonData"][iInfo + TargetOffset], iEvo + 1];
+	return [GetGeneration(Game)["MonData"][iInfo + TargetOffset], iEvo];
 }
 
 function GetBaseForm(Species, Game)
@@ -275,10 +275,10 @@ function GetBaseForm(Species, Game)
 	return GetGeneration(Game)["MonData"][iInfo + TargetOffset];
 }
 
-function GetLearner(WantedSpecies, WantedMove, WantedForm)
+function GetLearner(WantedSpeciesName, WantedMove, WantedForm)
 {
 	for (let iLearn = 0; iLearn < g_MoveLearners.length; iLearn++)
-		if (GetLearnerSpecies(g_MoveLearners[iLearn]) === WantedSpecies &&
+		if (GetLearnerSpecies(g_MoveLearners[iLearn]) === WantedSpeciesName &&
 			g_MoveLearners[iLearn]["MoveName"] === WantedMove &&
 			g_MoveLearners[iLearn]["Form"] == WantedForm)//intentional weak equality
 			return g_MoveLearners[iLearn];
@@ -309,6 +309,11 @@ function MakeMovelessLearn(WantedMoveName, iSpecies, Game)
 	let Learner = MoveLearner(null, WantedMoveName, GetGeneration(Game)["MonData"][iSpecies], []);
 	AddLearnerToMainListGame(Learner, LearnInstance(), Game);
 	return Learner;
+}
+
+function GetLearnerGame(Learner)
+{
+	return Learner["Instances"][0]["LearnsInGame"];
 }
 
 function GetFormByName(Info, FormName)

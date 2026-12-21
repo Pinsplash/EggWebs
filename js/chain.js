@@ -1,4 +1,4 @@
-//group crawl results
+﻿//group crawl results
 const CR_SUCCESS = 0;
 const CR_FAIL = 1;
 
@@ -37,14 +37,14 @@ function SpeciesShareEvoLine(Mother, Father)
 	if (Species1 === Species2)
 		return true;
 
-	OriginalSpecies1 = GetBaseForm(Species1, Mother["Instances"][0]["LearnsInGame"]);
+	OriginalSpecies1 = GetBaseForm(Species1, GetLearnerGame(Mother));
 	if (!OriginalSpecies1)
 		alert("An error happened. Please report it as a bug that you encountered message #006 (mother species data not found for " + Species1 + ")");
 
 	if (OriginalSpecies1["SpeciesName"] === Species2)
 		return true;
 
-	OriginalSpecies2 = GetBaseForm(Species2, Father["Instances"][0]["LearnsInGame"]);
+	OriginalSpecies2 = GetBaseForm(Species2, GetLearnerGame(Father));
 	if (!OriginalSpecies2)
 		alert("An error happened. Please report it as a bug that you encountered message #007 (father species data not found for " + Species2 + ")");
 
@@ -82,7 +82,7 @@ function ValidateMatchup(ClosedList, ParentList, Mother, Child, Father, BottomCh
 		return [FAIL_NO_EGGS_DISCOVERED, "Pokemon in the \"No Eggs Discovered\" Egg Group can't breed"];
 
 	//this has to come after NewCommonEggGroup check so that legendaries don't appear in slow mode
-	//Gender-unknown Pok�mon can only breed with Ditto. this makes them uninteresting for EggWebs (aside from Shedinja MAYBE because the offspring Nincada is gender known)
+	//Gender-unknown Pokémon can only breed with Ditto. this makes them uninteresting for EggWebs (aside from Shedinja MAYBE because the offspring Nincada is gender known)
 	if (GetLearnerGenderRatio(Father) === GR_UNKNOWN)
 		return [NONBINARY_POINTLESS, "Gender unknown Pokemon cannot pass moves to another evolution line"];
 
@@ -114,6 +114,27 @@ function ValidateMatchup(ClosedList, ParentList, Mother, Child, Father, BottomCh
 			FatherForceTopLevel = true;
 		else
 			return [NO_NEW_EGG_GROUP, "Redundant: No new Egg Group and the father can't be a top-level ancestor"];
+	}
+
+	//breed with unevolved pokemon unless needed
+	if (Child["LearnMonInfo"]["BaseFormOffset"] !== 0)
+	{
+		//maybe on the list of exceptions
+		let FoundMatch = false;
+		for (let iSpecies = 0; iSpecies < EvolvedBreeders.length; iSpecies++)
+		{
+			if (Child["LearnMonInfo"]["SpeciesName"] === EvolvedBreeders[iSpecies])
+			{
+				FoundMatch = true;
+				break;
+			}
+		}
+		if (!FoundMatch)
+		{
+			//ReasonList.push(CHILD_NOT_HATCHABLE, "Child " + Child["LearnMonInfo"]["SpeciesName"] + " can't hatch from an egg");
+			//continue;
+			return [CHILD_NOT_HATCHABLE, "Child " + Child["LearnMonInfo"]["SpeciesName"] + " can't hatch from an egg"];
+		}
 	}
 
 	//make sure father wasn't already in the family tree (incest is redundant and leads to recursion)
@@ -243,7 +264,7 @@ function ValidateMatchup(ClosedList, ParentList, Mother, Child, Father, BottomCh
 				//egg moves already take care of this naturally because bulba lists base forms in their tables and we call CreatePriorEvolutionLearns().
 				if (ChildInst["LearnMethod"] !== LEARNBY_EGG)
 				{
-					if ((!InstanceCanBeTopLevel(ChildInst, Child)) && !ChildInst["OriginalLearn"])
+					if (!InstanceCanBeTopLevel(ChildInst, Child) && !ChildInst["OriginalLearn"])
 					{
 						if (Child["LearnMonInfo"]["BaseFormOffset"] !== 0)
 						{
@@ -255,7 +276,7 @@ function ValidateMatchup(ClosedList, ParentList, Mother, Child, Father, BottomCh
 
 				if (!GenerationsCompatible(FatherInst["LearnsInGame"]["GenerationNum"], ChildInst["LearnsInGame"]["GenerationNum"]))
 				{
-					ReasonList.push(FATHER_GEN_PAST_MAX, "The game the father learns the move in (" + FatherInst["LearnsInGame"]["UIName"] + ")  game the child learns the move in (" + ChildInst["LearnsInGame"]["UIName"] + ")");
+					ReasonList.push(FATHER_GEN_PAST_MAX, "The game the father learns the move in (" + FatherInst["LearnsInGame"]["UIName"] + ") is in a later generation than the game the child learns the move in (" + ChildInst["LearnsInGame"]["UIName"] + ")");
 					continue;
 				}
 
@@ -679,6 +700,35 @@ function TryAlternateMothers(Chains, Learner, ClosedList, ParentList, Father, Bo
 	return Result;
 }
 
+function LearnerSpeciesIsHatchable(Learner)
+{
+	//have we evolved?
+	if (Learner["LearnMonInfo"]["BaseFormOffset"] !== 0)
+	{
+		//maybe on the list of exceptions
+		let FoundMatch = false;
+		for (let iLearnInst = 0; !FoundMatch && iLearnInst < Learner["Instances"].length; iLearnInst++)
+		{
+			let LearnInst = Learner["Instances"][iLearnInst];
+			//in gen 9 incense items no longer have an effect in breeding. baby forms are always produced.
+			if (LearnInst["LearnsInGame"]["GenerationNum"] < GENERATION_9)
+			{
+				for (let iSpecies = 0; iSpecies < ExtraHatchables.length; iSpecies++)
+				{
+					if (Learner["LearnMonInfo"]["SpeciesName"] === ExtraHatchables[iSpecies])
+					{
+						FoundMatch = true;
+						break;
+					}
+				}
+			}
+		}
+		return FoundMatch;
+	}
+	else
+		return true;//unevolved pokemon are an easy yes
+}
+
 function MatchupResultIsBoring(MatchupResult)
 {
 	for (let iResult = 0; iResult < MatchupResult.length; iResult += 2)
@@ -730,13 +780,21 @@ function LogChainClear(Chains, Depth, MaxDepth, MacroDepth, CodeLocation)
 */
 let g_MainLoopDebug = true;
 
-function FindNextChainSegment(Chains, BottomChild, pMove, Depth, MaxDepth, MacroDepth, MaxGen)
+function FindNextChainSegment(Chains, BottomChild, ConnectLearner, Depth, MaxDepth, MacroDepth, MaxGen)
 {
 	let NewChains = [];
+	let Result;
 	ComboSetSatisfied(BottomChild["MoveName"], true, "A");
-	let RetVal = SearchRetryLoop(NewChains, pMove, true, MaxDepth, MacroDepth, MaxGen);
-	NewChains = RetVal[0];
-	let Result = RetVal[1];
+	if (LearnerSpeciesIsHatchable(ConnectLearner))
+	{
+		let RetVal = SearchRetryLoop(NewChains, ConnectLearner, true, MaxDepth, MacroDepth, MaxGen);
+		NewChains = RetVal[0];
+		Result = RetVal[1];
+	}
+	else
+	{
+		Result = CR_FAIL;
+	}
 	if (Result === CR_SUCCESS)
 	{
 		for (let iNewChain = 0; iNewChain < NewChains.length; iNewChain++)
@@ -752,6 +810,83 @@ function FindNextChainSegment(Chains, BottomChild, pMove, Depth, MaxDepth, Macro
 	}
 	else
 	{
+		//try with an earlier evo stage
+		if (ConnectLearner["LearnMonInfo"]["BaseFormOffset"] !== 0)
+		{
+			//TODO: FUCK. This code probably can't handle a gen transfer that sits right between chains.
+			let BaseSpecies = GetBaseForm(ConnectLearner["LearnMonInfo"]["SpeciesName"], GetLearnerGame(ConnectLearner));
+			if (BaseSpecies["EggGroup1"] === "NED")
+			{
+				//we're a baby pokemon. try all the 2nd stages we have.
+				//this code works on the assumption that there are no baby pokemon with forms. if there ever is one, i expect trouble.
+				let iEvo = 0;
+				for (let iEvoRetVal = IterateEvolutions(iEvo, BaseSpecies, g_TargetGame); iEvoRetVal && iEvoRetVal[0]; iEvoRetVal = IterateEvolutions(iEvo + 1, BaseSpecies, g_TargetGame))
+				{
+					let EvolvedInfo = iEvoRetVal[0];
+					iEvo = iEvoRetVal[1];
+					let EvoLearner = GetLearner(EvolvedInfo["SpeciesName"], ConnectLearner["MoveName"], null);
+
+					//if (ConnectLearner === EvoLearner)
+						//continue;//we already tried this one above
+
+					let EvoRetVal = SearchRetryLoop(NewChains, EvoLearner, true, MaxDepth, MacroDepth, MaxGen);
+					let EvoNewChains = EvoRetVal[0];
+					let EvoResult = EvoRetVal[1];
+					if (EvoResult === CR_SUCCESS)
+					{
+						//alert("Found a case for debugging. Put whatever this chain is in devtest. (baby pokemon evolving for chains)");
+						return [EvoNewChains, EvoResult];
+					}
+				}
+			}
+			else
+			{
+				//4 different possibilities
+				//1 & 2. if base mon has no form, no work to be done (eg raichu)
+				let WantedForm = null;
+				if (BaseSpecies["Forms"].length)
+				{
+					//iterate through base species forms to find which one corresponds to the evolved pokemon
+					let Forms = BaseSpecies["Forms"];
+
+					//if we don't find anything in here then just go with the first form?
+					WantedForm = Forms[0];
+
+					if (ConnectLearner["LearnMonInfo"]["Forms"].length)
+					{
+						//3. if base mon does have a form and so does evo mon (eg vulpix & ninetales), we need to find a base form with a form name matching that of the evo mon's form
+						for (let iForm = 0; iForm < Forms.length; iForm++)
+						{
+							let Form = Forms[iForm];
+							if (Form["FormName"] === ConnectLearner["Form"]["FormName"])
+							{
+								alert("Found a case for debugging. Put whatever this chain is in devtest. (vulpix & ninetales style form association)");
+								WantedForm = Form;
+								break;
+							}
+						}
+					}
+					else
+					{
+						//4. if base mon does have a form but evo mon does not (eg sneasel & sneasler), we need to search the evolutions to find the evo mon, then that EvolveData's RequiredForm field is the form we want
+						let iEvo = 0;
+						for (let iEvoRetVal = IterateEvolutions(iEvo, BaseSpecies, g_TargetGame); iEvoRetVal && iEvoRetVal[0]; iEvoRetVal = IterateEvolutions(iEvo + 1, BaseSpecies, g_TargetGame))
+						{
+							let EvolvedInfo = iEvoRetVal[0];
+							iEvo = iEvoRetVal[1];
+							if (EvolvedInfo === ConnectLearner["LearnMonInfo"])
+							{
+								alert("Found a case for debugging. Put whatever this chain is in devtest. (sneasel & sneasler style form association)");
+								WantedForm = BaseSpecies["Evolutions"][iEvo]["RequiredForm"];
+								break;
+							}
+						}
+					}
+				}
+				let BaseLearner = GetLearner(BaseSpecies["SpeciesName"], ConnectLearner["MoveName"], WantedForm);
+				return FindNextChainSegment(Chains, BottomChild, BaseLearner, Depth, MaxDepth, MacroDepth, MaxGen);
+			}
+		}
 		if (!g_SlowMode)
 			ComboSetSatisfied(BottomChild["MoveName"], false, "B");
 		return [Chains, CR_FAIL];
@@ -786,7 +921,7 @@ function ComboSetSatisfied(WantedMove, Satisfied, CodeLocation)
 }
 
 //search in list to see if father has a learn for this move
-//return value: -1 = all good, any other number = the entry in g_ComboData was not satisfied
+//return value: -1 = all good, any other number = the entry in g_ComboData that was not satisfied
 function FatherSatisfiesMoves(Father, Learns)
 {
 	for (let iMove = 0; iMove < g_Combo; iMove++)

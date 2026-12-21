@@ -225,6 +225,8 @@ function CreatePokemonInfoBox(Child, Father, LearnInst, Chain, iLearner, Matchup
 			for (let iParent = 0; iParent < AltParents.length; iParent += 2)
 				if (GetLearnerSpecies(NextLearner) === AltParents[iParent])
 					MotherSpecies = AltParents[iParent + 1];
+			if (MotherSpecies !== "Ditto")
+				alert("Found a case for debugging. Put whatever this chain is in devtest. (non-standard mother)");
 			DittoImage.src = "images/pokemon/" + MotherSpecies + ".png";
 			DittoImage.title = MotherSpecies;
 			DittoImage.className = "dittoicon pokeboxicon";
@@ -321,7 +323,7 @@ function ExcludeFormOfSpecies(SpeciesInfo, Form)
 
 function ExcludeEvolutionFamily(Learner)
 {
-	let BaseSpecies = GetBaseForm(GetLearnerSpecies(Learner), Learner["Instances"][0]["LearnsInGame"]);
+	let BaseSpecies = GetBaseForm(GetLearnerSpecies(Learner), GetLearnerGame(Learner));
 	ForEachInEvolutionFamily(BaseSpecies, 2, ExcludeSpecies);
 	ExcludeSpecies(BaseSpecies);
 	RestartSearchByDataChange();

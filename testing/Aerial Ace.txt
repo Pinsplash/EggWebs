@@ -1,0 +1,1091 @@
+{{MoveInfobox
+|n=332
+|name=Aerial Ace
+|jname=つばめがえし
+|jtrans=Swallow Return
+|jtranslit=Tsubame Gaeshi
+|gameimage=Aerial Ace IX.png
+|gameimagewidth=300
+|type=Flying
+|damagecategory=Physical
+|basepp=20
+|maxpp=32
+|power=60
+|accuracy=—
+|gen=III
+|tm3=yes
+|tm#3=40
+|tm4=yes
+|tm#4=40
+|tm5=yes
+|tm#5=40
+|tm6=yes
+|tm#6=40
+|tm7=yes
+|tm#7=40
+|tmbdsp=yes
+|tm#bdsp=40
+|mtla=yes
+|tm9=yes
+|tm#9=027
+|tmza=yes
+|tm#za=022
+|na=no
+|category=Cool
+|appeal=2
+|jam=0
+|cdesc=The appeal works great if performed first.
+|appealsc=2
+|scdesc=Earn +2 if the Pokémon performs first in the turn.
+|appeal6=2
+|jam6=0
+|cdesc6=Works great if the user goes first this turn.
+|pokefordex=Aerial%20Ace
+|touches=yes
+|protect=yes
+|magiccoat=no
+|snatch=no
+|mirrormove=yes
+|kingsrock=yes
+|flag7=no
+|flag8=no
+|sound=no
+|target=any
+|footnotes= }}
+'''Aerial Ace''' (Japanese: '''つばめがえし''' ''{{wp|Sasaki Kojirō#Swallow cut|Swallow Return}}'') is a damage-dealing {{type|Flying}} [[move]] introduced in [[Generation III]].
+
+It is:
+* [[TM40]] from Generation III to {{g|Ultra Sun and Ultra Moon}} as well as in {{g|Brilliant Diamond and Shining Pearl}}.
+* [[TM027]] in {{g|Scarlet and Violet}}.
+* [[TM022]] in [[Pokémon Legends: Z-A]].
+
+==Effect==
+Aerial Ace inflicts damage and bypasses {{stat|accuracy}} checks to always hit, unless the target is in the [[semi-invulnerable turn]] of a move such as {{m|Dig}} or {{m|Fly}}. Aerial Ace can hit non-adjacent opponents in [[Triple Battle]]s. If used by a Pokémon with {{a|Sharpness}}, its power is increased by 50%.
+
+===Generation VIII===
+====Pokémon Legends: Arceus====
+{{LegendsMove
+|type=Flying
+|damagecategory=Physical
+|basepp=20
+|power=60
+|power-agile=45
+|power-strong=75
+|actionspeed-user=0
+|actionspeed-user-agile=0
+|actionspeed-user-strong=+5
+|actionspeed-target=0
+|actionspeed-target-agile=+3
+|effect=Never misses}}
+
+===Generation IX===
+====Pokémon Legends: Z-A====
+{{LegendsZAMove
+|type=Flying
+|damagecategory=Physical
+|power=60
+|cooldown=9
+|charge-time=1
+}}
+
+==Description==
+{{movedesc|Flying}}
+{{movedescentry|{{gameabbrev3|RSE}}{{gameabbrevss|Colo}}{{gameabbrevss|XD}}|An extremely speedy and unavoidable attack. <small>(move)</small><br>An extremely fast attack that can't be avoided. <small>(TM)</small>}}
+{{movedescentry|{{gameabbrev3|FRLG}}|An extremely fast attack against one target. It can't be evaded.}}
+{{movedescentry|{{gameabbrev4|DPPtHGSS}}|The user confounds the foe with speed, then slashes. The attack lands without fail. <small>(move)</small><br>The user confounds the foe with speed, then strikes. The attack lands without fail. <small>(TM)</small>}}
+{{movedescentry|{{gameabbrevss|PBR}}|The user confounds the foe with speed, then slashes. The attack lands without fail.}}
+{{movedescentry|{{gameabbrev5|BWB2W2}}|The user confounds the target with speed, then slashes. The attack lands without fail.}}
+{{movedescentry|{{gameabbrev6|XYORAS}}<br>{{gameabbrev7|SMUSUMPE}}<br>{{gameabbrev8|SwShBDSPLA}}<br>{{gameabbrev9|SV}}|The user confounds the target with speed, then slashes. This attack never misses.}}
+{{movedescentry|{{gameabbrev9|ZA}}|The user attacks by confounding targets with swift movements before slashing.}}
+{{movedescentry|{{gameabbrevss|CHP}}|This move never misses.}}
+|}
+|}{{left clear}}
+
+==Learnset==
+===By [[Level|leveling up]]===
+{{Movehead/Games|Flying|g1=none|g2=none|g7=1|g7g={{gameabbrev7|SMUSUM}}|g8=3|g9=2}}
+{{Moveentry/10|0016|Pidgey|type=Normal|type2=Flying|1|Flying|Flying|−|−|−|−|−||45|||−|STAB='''}}
+{{Moveentry/10|0017|Pidgeotto|type=Normal|type2=Flying|1|Flying|Flying|−|−|−|−|−||52|||−|STAB='''}}
+{{Moveentry/10|0018|Pidgeot|type=Normal|type2=Flying|1|Flying|Flying|−|−|−|−|−||56|||−|STAB='''}}
+{{Moveentry/10|0021|Spearow|type=Normal|type2=Flying|1|Flying|Flying|25|17|17|17|15||15|STAB='''}}
+{{Moveentry/10|0022|Fearow|type=Normal|type2=Flying|1|Flying|Flying|−|17|17|17|15||15|STAB='''}}
+{{Moveentry/10|0083|Farfetch'd|type=Normal|type2=Flying|2|Flying|Field|−|13|13|9|9|20|20|||16|STAB='''}}
+{{Moveentry/10|0083|formsig=G|Farfetch'd|type=Fighting|2|Flying|Field|form=Galarian Form||||||−||||16}}
+{{Moveentry/10|0123|Scyther|type=Bug|type2=Flying|1|Bug|Bug|−|−|−|−|−|−|−|11|−|−|STAB='''}}
+{{Moveentry/10|0193|Yanma|type=Bug|type2=Flying|1|Bug|Bug|−|−|−|−|−||14|−|−|STAB='''}}
+{{Moveentry/10|0198|Murkrow|type=Dark|type2=Flying|1|Flying|Flying|−|−|−|−|−||−|18|−|STAB='''}}
+{{Moveentry/10|0207|Gligar|type=Ground|type2=Flying|1|Bug|Bug|−|−|−|−|−||−|11|−|STAB='''}}
+{{Moveentry/10|0212|Scizor|type=Bug|type2=Steel|1|Bug|Bug|−|−|−|−|−|−|−|11|−|−}}
+{{Moveentry/10|0214|Heracross|type=Bug|type2=Fighting|1|Bug|Bug|−|13|13{{sup/5|BW}}<br>10{{sup/5|B2W2}}|10|10|15|15|−|15|15}}
+{{Moveentry/10|0225|Delibird|type=Ice|type2=Flying|2|Water 1|Field|−|−|−|−|−|−|−|−|−|18|STAB='''}}
+{{Moveentry/10|0226|Mantine|type=Water|type2=Flying|1|Water 1|Water 1|−|−|−|−|−|−|−|9|STAB='''}}
+{{Moveentry/10|0255|Torchic|type=Fire|1|Field|Field|−|−|−|−|−|18|18||18|18}}
+{{Moveentry/10|0256|Combusken|type=Fire|type2=Fighting|1|Field|Field|−|−|−|−|−|20|20||20|18}}
+{{Moveentry/10|0257|Blaziken|type=Fire|type2=Fighting|1|Field|Field|−|−|−|−|−|20|20||20|18}}
+{{Moveentry/10|0276|Taillow|type=Normal|type2=Flying|1|Flying|Flying|34|34|34|34{{sup/6|XY}}<br>21{{sup/6|ORAS}}|21||21|STAB='''}}
+{{Moveentry/10|0277|Swellow|type=Normal|type2=Flying|1|Flying|Flying|38|38|38|38{{sup/6|XY}}<br>21{{sup/6|ORAS}}|21||21|STAB='''}}
+{{Moveentry/10|0278|Wingull|type=Water|type2=Flying|2|Water 1|Flying|−|42|42|42{{sup/6|XY}}<br>29{{sup/6|ORAS}}|29|−|−||−|STAB='''}}
+{{Moveentry/10|0291|Ninjask|type=Bug|type2=Flying|1|Bug|Bug|−|−|−|−|−|1|1|STAB='''}}
+{{Moveentry/10|0335|Zangoose|type=Normal|1|Field|Field|−|−|−|−|−||15||−|−|STAB='''}}
+{{Moveentry/10|0393|Piplup|type=Water|2|Water 1|Field||−|−|−|−|−||11|−}}
+{{Moveentry/10|0394|Prinplup|type=Water|2|Water 1|Field||−|−|−|−|−||11|−}}
+{{Moveentry/10|0395|Empoleon|type=Water|type2=Steel|2|Water 1|Field||−|−|−|−|−||11|−}}
+{{Moveentry/10|0396|Starly|type=Normal|type2=Flying|1|Flying|Flying||25|25|25|25||25|9|25|28|STAB='''}}
+{{Moveentry/10|0397|Staravia|type=Normal|type2=Flying|1|Flying|Flying||28|28|28|28||28|9|28|28|STAB='''}}
+{{Moveentry/10|0398|Staraptor|type=Normal|type2=Flying|1|Flying|Flying||28|28|28|28||28|9|28|28|STAB='''}}
+{{Moveentry/10|0402|Kricketune|type=Bug|1|Bug|Bug||−|−|−|−||−|9|−}}
+{{Moveentry/10|0430|Honchkrow|type=Dark|type2=Flying|1|Flying|Flying||−|−|−|−||−|18|−|STAB='''}}
+{{Moveentry/10|0431|Glameow|type=Normal|1|Field|Field||−|−|−|−||17|−|STAB='''}}
+{{Moveentry/10|0432|Purugly|type=Normal|1|Field|Field||−|−|−|−||17|−|STAB='''}}
+{{Moveentry/10|0458|Mantyke|type=Water|type2=Flying|1|No Eggs Discovered|No Eggs Discovered||−|−|−|−|−|−|9|STAB='''}}
+{{Moveentry/10|0469|Yanmega|type=Bug|type2=Flying|1|Bug|Bug||−|−|−|−||14|−|−|STAB='''}}
+{{Moveentry/10|0472|Gliscor|type=Ground|type2=Flying|1|Bug|Bug||−|−|−|−||−|11|−|STAB='''}}
+{{Moveentry/10|0475|Gallade|type=Psychic|type2=Fighting|2|Human-Like|Amorphous||−|−|−|17|18|18|−|18|18}}
+{{Moveentry/10|0501|Oshawott|type=Water|1|Field|Field|||−|−|−|||−|25}}
+{{Moveentry/10|0502|Dewott|type=Water|1|Field|Field|||−|−|−|||−|29}}
+{{Moveentry/10|0503|Samurott|type=Water|1|Field|Field|||−|−|−||||29}}
+{{Moveentry/10|0503|formsig=H|Samurott|type=Water|type2=Dark|1|Field|Field|form=Hisuian Form||||||||−|29}}
+{{Moveentry/10|0580|Ducklett|type=Water|type2=Flying|2|Water 1|Flying|||15|15|15||||15|STAB='''}}
+{{Moveentry/10|0581|Swanna|type=Water|type2=Flying|2|Water 1|Flying|||15|15|15||||15|STAB='''}}
+{{Moveentry/10|0627|Rufflet|type=Normal|type2=Flying|1|Flying|Flying|||23|23|23|30||6|30|STAB='''}}
+{{Moveentry/10|0628|Braviary|type=Normal|type2=Flying|1|Flying|Flying|||23|23|23|30|||30|STAB='''}}
+{{Moveentry/10|0628|formsig=H|Braviary|type=Psychic|type2=Flying|1|Flying|Flying|form=Hisuian Form||||||||6|30|STAB='''}}
+{{Moveentry/10|0657|Frogadier|type=Water|1|Water 1|Water 1||||−|−||||−|23}}
+{{Moveentry/10|0658|Greninja|type=Water|type2=Dark|1|Water 1|Water 1|form=All available forms||||−|−||||33|23}}
+{{Moveentry/10|0661|Fletchling|type=Normal|type2=Flying|1|Flying|Flying||||−|−|30|||30|−|STAB='''}}
+{{Moveentry/10|0662|Fletchinder|type=Fire|type2=Flying|1|Flying|Flying||||−|−|36|||36|−|STAB='''}}
+{{Moveentry/10|0663|Talonflame|type=Fire|type2=Flying|1|Flying|Flying||||−|−|38|||38|−|STAB='''}}
+{{Moveentry/10|0673|Gogoat|type=Grass|1|Field|Field||||1, 65|1, {{tt|Evo.|Learned upon evolving}}||||{{tt|Evo.|Learned upon evolving}}|{{tt|Evo.|Learned upon evolving}}}}
+{{Moveentry/10|0679|Honedge|type=Steel|type2=Ghost|1|Mineral|Mineral||||22|22|12||||12}}
+{{Moveentry/10|0680|Doublade|type=Steel|type2=Ghost|1|Mineral|Mineral||||22|22|12||||12}}
+{{Moveentry/10|0681|Aegislash|type=Steel|type2=Ghost|1|Mineral|Mineral||||1|1|1||||12}}
+{{Moveentry/10|0701|Hawlucha|type=Fighting|type2=Flying|2|Flying|Human-Like||||16|16|12|||12|12|STAB='''}}
+{{Moveentry/10|0722|Rowlet|type=Grass|type2=Flying|1|Flying|Flying|||||−|−||18|−|STAB='''}}
+{{Moveentry/10|0723|Dartrix|type=Grass|type2=Flying|1|Flying|Flying|||||−|−||18|−|STAB='''}}
+{{Moveentry/10|0724|formsig=H|Decidueye|type=Grass|type2=Fighting|1|Flying|Flying|form=Hisuian Form||||||||18|−}}
+{{Moveentry/10|0772|Type: Null|type=Normal|1|No Eggs Discovered|No Eggs Discovered|||||20|5}}
+{{Moveentry/10|0773|Silvally|type=Normal|1|No Eggs Discovered|No Eggs Discovered|form=All forms|||||20|1|STAB=''}}
+{{Moveentry/10|0798|Kartana|type=Grass|type2=Steel|1|No Eggs Discovered|No Eggs Discovered|||||23|25}}
+{{Moveentry/10|0865|Sirfetch'd|type=Fighting|2|Flying|Field||||||−||||16}}
+{{Moveentry/10|0880|Dracozolt|type=Electric|type2=Dragon|1|No Eggs Discovered|No Eggs Discovered||||||14}}
+{{Moveentry/10|0891|Kubfu|type=Fighting|1|No Eggs Discovered|No Eggs Discovered||||||12|||12}}
+{{Moveentry/10|0892|Urshifu|type=Fighting|type2=Dark|1|No Eggs Discovered|No Eggs Discovered|form=Single Strike Style||||||12|||12}}
+{{Moveentry/10|0892|Urshifu|type=Fighting|type2=Water|1|No Eggs Discovered|No Eggs Discovered|form=Rapid Strike Style||||||12|||12}}
+{{Moveentry/10|0900|Kleavor|type=Bug|type2=Rock|1|Bug|Bug||||||||11|−}}
+{{Moveentry/10|0931|Squawkabilly|type=Normal|type2=Flying|1|Flying|Flying|form=All forms|||||||||13|13|STAB='''}}
+{{Movefoot|Flying|10}}
+
+===By [[TM]]/[[Move Tutor]]===
+{{Movehead/TMGames|Flying|g1=none|g2=none
+|g3tm=40
+|g4tm=40
+|g5tm=40
+|g6tm=40
+|g7=1|g7tm=40|g7g={{gameabbrev7|SMUSUM}}
+|g8=2|g8tm-1=40|g8g-1={{gameabbrev8|BDSP}}|g8tm-2=tutor|g8g-2={{gameabbrev8|LA}}
+|g9=2|g9tm-1=027|g9tm-2=022}}
+{{Moveentry/9|0004|Charmander|type=Fire|2|Monster|Dragon|✔|✔|✔|✔|✔|✔||−|−|STAB=''}}
+{{Moveentry/9|0005|Charmeleon|type=Fire|2|Monster|Dragon|✔|✔|✔|✔|✔|✔||−|−|STAB=''}}
+{{Moveentry/9|0006|Charizard|type=Fire|type2=Flying|2|Monster|Dragon|✔|✔|✔|✔|✔|✔||✔|−|STAB='''}}
+{{Moveentry/9|0012|Butterfree|type=Bug|type2=Flying|1|Bug|Bug|✔|✔|✔|✔|✔|✔|||STAB='''}}
+{{Moveentry/9|0015|Beedrill|type=Bug|type2=Poison|1|Bug|Bug|✔|✔|✔|✔|✔|✔|||✔}}
+{{Moveentry/9|0016|Pidgey|type=Normal|type2=Flying|1|Flying|Flying|✔|✔|✔|✔|✔|✔|||✔|STAB='''}}
+{{Moveentry/9|0017|Pidgeotto|type=Normal|type2=Flying|1|Flying|Flying|✔|✔|✔|✔|✔|✔|||✔|STAB='''}}
+{{Moveentry/9|0018|Pidgeot|type=Normal|type2=Flying|1|Flying|Flying|✔|✔|✔|✔|✔|✔|||✔|STAB='''}}
+{{Moveentry/9|0021|Spearow|type=Normal|type2=Flying|1|Flying|Flying|✔|✔|✔|✔|✔|✔|||STAB='''}}
+{{Moveentry/9|0022|Fearow|type=Normal|type2=Flying|1|Flying|Flying|✔|✔|✔|✔|✔|✔|||STAB='''}}
+{{Moveentry/9|0027|Sandshrew|type=Ground|1|Field|Field|✔|✔|✔|✔|✔|✔||✔}}
+{{Moveentry/9|0027|formsig=A|Sandshrew|type=Ice|type2=Steel|1|Field|Field|form=Alolan Form|||||✔|||✔}}
+{{Moveentry/9|0028|Sandslash|type=Ground|1|Field|Field|✔|✔|✔|✔|✔|✔||✔}}
+{{Moveentry/9|0028|formsig=A|Sandslash|type=Ice|type2=Steel|1|Field|Field|form=Alolan Form|||||✔|||✔}}
+{{Moveentry/9|0029|Nidoran♀|type=Poison|2|Monster|Field|✔|✔|✔|✔|✔|✔||}}
+{{Moveentry/9|0030|Nidorina|type=Poison|1|No Eggs Discovered|No Eggs Discovered|✔|✔|✔|✔|✔|✔||}}
+{{Moveentry/9|0031|Nidoqueen|type=Poison|type2=Ground|1|No Eggs Discovered|No Eggs Discovered|✔|✔|✔|✔|✔|✔||}}
+{{Moveentry/9|0041|Zubat|type=Poison|type2=Flying|1|Flying|Flying|✔|✔|✔|✔|✔|✔|✔||−|STAB='''}}
+{{Moveentry/9|0042|Golbat|type=Poison|type2=Flying|1|Flying|Flying|✔|✔|✔|✔|✔|✔|✔||✔|STAB='''}}
+{{Moveentry/9|0046|Paras|type=Bug|type2=Grass|2|Bug|Grass|✔|✔|✔|✔|✔|✔|✔|}}
+{{Moveentry/9|0047|Parasect|type=Bug|type2=Grass|2|Bug|Grass|✔|✔|✔|✔|✔|✔|✔|}}
+{{Moveentry/9|0049|Venomoth|type=Bug|type2=Poison|1|Bug|Bug|✔|✔|✔|✔|✔|✔||−}}
+{{Moveentry/9|0050|Diglett|type=Ground|1|Field|Field|✔|✔|✔|✔|✔|✔||−}}
+{{Moveentry/9|0050|formsig=A|Diglett|type=Ground|type2=Steel|1|Field|Field|form=Alolan Form|||||✔|||−}}
+{{Moveentry/9|0051|Dugtrio|type=Ground|1|Field|Field|✔|✔|✔|✔|✔|✔||−}}
+{{Moveentry/9|0051|formsig=A|Dugtrio|type=Ground|type2=Steel|1|Field|Field|form=Alolan Form|||||✔|||−}}
+{{Moveentry/9|0052|Meowth|type=Normal|1|Field|Field|✔|✔|✔|✔|✔|✔||✔|✔}}
+{{Moveentry/9|0052|formsig=A|Meowth|type=Dark|1|Field|Field|form=Alolan Form|||||✔|||✔|✔}}
+{{Moveentry/9|0052|formsig=G|Meowth|type=Steel|1|Field|Field|form=Galarian Form||||||||✔|✔}}
+{{Moveentry/9|0053|Persian|type=Normal|1|Field|Field|✔|✔|✔|✔|✔|✔||✔|✔}}
+{{Moveentry/9|0053|formsig=A|Persian|type=Dark|1|Field|Field|form=Alolan Form|||||✔|||✔|✔}}
+{{Moveentry/9|0054|Psyduck|type=Water|2|Water 1|Field|✔|✔|✔|✔|✔|✔|✔|−}}
+{{Moveentry/9|0055|Golduck|type=Water|2|Water 1|Field|✔|✔|✔|✔|✔|✔|✔|−}}
+{{Moveentry/9|0056|Mankey|type=Fighting|1|Field|Field|✔|✔|✔|✔|✔|✔||−|−}}
+{{Moveentry/9|0057|Primeape|type=Fighting|1|Field|Field|✔|✔|✔|✔|✔|✔||−|−}}
+{{Moveentry/9|0058|Growlithe|type=Fire|1|Field|Field|✔|✔|✔|✔|✔|✔||−}}
+{{Moveentry/9|0058|formsig=H|Growlithe|type=Fire|type2=Rock|1|Field|Field|form=Hisuian Form|||||||✔|−}}
+{{Moveentry/9|0059|Arcanine|type=Fire|1|Field|Field|✔|✔|✔|✔|✔|✔||✔}}
+{{Moveentry/9|0059|formsig=H|Arcanine|type=Fire|type2=Rock|1|Field|Field|form=Hisuian Form|||||||✔|✔}}
+{{Moveentry/9|0080|Slowbro|type=Water|type2=Psychic|2|Monster|Water 1|−|−|✔|✔|✔|✔||−|−}}
+{{Moveentry/9|0083|Farfetch'd|type=Normal|type2=Flying|2|Flying|Field|✔|✔|✔|✔|✔|✔|||✔|STAB='''}}
+{{Moveentry/9|0083|formsig=G|Farfetch'd|type=Fighting|2|Flying|Field|form=Galarian Form|||||||||✔}}
+{{Moveentry/9|0084|Doduo|type=Normal|type2=Flying|1|Flying|Flying|✔|✔|✔|✔|✔|✔||✔|STAB='''}}
+{{Moveentry/9|0085|Dodrio|type=Normal|type2=Flying|1|Flying|Flying|✔|✔|✔|✔|✔|✔||✔|STAB='''}}
+{{Moveentry/9|0104|Cubone|type=Ground|1|Monster|Monster|✔|✔|✔|✔|✔|✔|||−}}
+{{Moveentry/9|0105|Marowak|type=Ground|1|Monster|Monster|✔|✔|✔|✔|✔|✔|||−}}
+{{Moveentry/9|0105|formsig=A|Marowak|type=Fire|type2=Ghost|1|Monster|Monster|form=Alolan Form|||||✔||||−}}
+{{Moveentry/9|0115|Kangaskhan|type=Normal|1|Monster|Monster|✔|✔|✔|✔|✔|✔|||✔}}
+{{Moveentry/9|0122|Mr. Mime|type=Psychic|type2=Fairy|1|Human-Like|Human-Like|−|✔|✔|✔|✔|✔|✔||−}}
+{{Moveentry/9|0123|Scyther|type=Bug|type2=Flying|1|Bug|Bug|✔|✔|✔|✔|✔|✔|✔|✔|✔|STAB='''}}
+{{Moveentry/9|0127|Pinsir|type=Bug|1|Bug|Bug|−|−|−|−|−|−|||✔|STAB=''}}
+{{Moveentry/9|0137|Porygon|type=Normal|1|Mineral|Mineral|✔|✔|✔|✔|✔|✔|✔|−|−}}
+{{Moveentry/9|0140|Kabuto|type=Rock|type2=Water|2|Water 1|Water 3|✔|−|−|✔{{sup/6|ORAS}}|✔|✔||}}
+{{Moveentry/9|0141|Kabutops|type=Rock|type2=Water|2|Water 1|Water 3|✔|✔|✔|✔|✔|✔||}}
+{{Moveentry/9|0142|Aerodactyl|type=Rock|type2=Flying|1|Flying|Flying|✔|✔|✔|✔|✔|✔|||−|STAB='''}}
+{{Moveentry/9|0144|Articuno|type=Ice|type2=Flying|1|No Eggs Discovered|No Eggs Discovered|✔|✔|✔|✔|✔|✔||✔|STAB='''}}
+{{Moveentry/9|0145|Zapdos|type=Electric|type2=Flying|1|No Eggs Discovered|No Eggs Discovered|✔|✔|✔|✔|✔|✔||✔|STAB='''}}
+{{Moveentry/9|0145|formsig=G|Zapdos|type=Fighting|type2=Flying|1|No Eggs Discovered|No Eggs Discovered|form=Galarian Form||||||||✔|STAB='''}}
+{{Moveentry/9|0146|Moltres|type=Fire|type2=Flying|1|No Eggs Discovered|No Eggs Discovered|✔|✔|✔|✔|✔|✔||✔|STAB='''}}
+{{Moveentry/9|0146|formsig=G|Moltres|type=Dark|type2=Flying|1|No Eggs Discovered|No Eggs Discovered|form=Galarian Form||||||||✔|STAB='''}}
+{{Moveentry/9|0149|Dragonite|type=Dragon|type2=Flying|2|Water 1|Dragon|✔|✔|✔|✔|✔|✔||✔|✔|STAB='''}}
+{{Moveentry/9|0150|Mewtwo|type=Psychic|1|No Eggs Discovered|No Eggs Discovered|✔|✔|✔|✔|✔|✔||−|✔}}
+{{Moveentry/9|0151|Mew|type=Psychic|1|No Eggs Discovered|No Eggs Discovered|✔|✔|✔|✔|✔|✔||✔}}
+{{Moveentry/9|0155|Cyndaquil|type=Fire|1|Field|Field|✔|✔|✔|✔|✔|✔|✔|✔}}
+{{Moveentry/9|0156|Quilava|type=Fire|1|Field|Field|✔|✔|✔|✔|✔|✔|✔|✔}}
+{{Moveentry/9|0157|Typhlosion|type=Fire|1|Field|Field|✔|✔|✔|✔|✔|✔||✔}}
+{{Moveentry/9|0157|formsig=H|Typhlosion|type=Fire|type2=Ghost|1|Field|Field|form=Hisuian Form|||||||✔|✔}}
+{{Moveentry/9|0158|Totodile|type=Water|2|Monster|Water 1|✔|✔|✔|✔|✔|✔||✔|−}}
+{{Moveentry/9|0159|Croconaw|type=Water|2|Monster|Water 1|✔|✔|✔|✔|✔|✔||✔|−}}
+{{Moveentry/9|0160|Feraligatr|type=Water|2|Monster|Water 1|✔|✔|✔|✔|✔|✔||✔|−}}
+{{Moveentry/9|0163|Hoothoot|type=Normal|type2=Flying|1|Flying|Flying|✔|✔|✔|✔|✔|✔||✔|STAB='''}}
+{{Moveentry/9|0164|Noctowl|type=Normal|type2=Flying|1|Flying|Flying|✔|✔|✔|✔|✔|✔||✔|STAB='''}}
+{{Moveentry/9|0165|Ledyba|type=Bug|type2=Flying|1|Bug|Bug|✔|✔|✔|✔|✔|✔|||STAB='''}}
+{{Moveentry/9|0166|Ledian|type=Bug|type2=Flying|1|Bug|Bug|✔|✔|✔|✔|✔|✔|||STAB='''}}
+{{Moveentry/9|0169|Crobat|type=Poison|type2=Flying|1|Flying|Flying|✔|✔|✔|✔|✔|✔|✔||✔|STAB='''}}
+{{Moveentry/9|0175|Togepi|type=Fairy|1|No Eggs Discovered|No Eggs Discovered|−|−|−|−|−|−|✔||STAB=''}}
+{{Moveentry/9|0176|Togetic|type=Fairy|type2=Flying|2|Flying|Fairy|✔|✔|✔|✔|✔|✔|✔||STAB='''}}
+{{Moveentry/9|0177|Natu|type=Psychic|type2=Flying|1|Flying|Flying|✔|✔|✔|✔|✔|✔|||STAB='''}}
+{{Moveentry/9|0178|Xatu|type=Psychic|type2=Flying|1|Flying|Flying|✔|✔|✔|✔|✔|✔|||STAB='''}}
+{{Moveentry/9|0187|Hoppip|type=Grass|type2=Flying|2|Fairy|Grass|✔|✔|✔|✔|✔|✔||✔|STAB='''}}
+{{Moveentry/9|0188|Skiploom|type=Grass|type2=Flying|2|Fairy|Grass|✔|✔|✔|✔|✔|✔||✔|STAB='''}}
+{{Moveentry/9|0189|Jumpluff|type=Grass|type2=Flying|2|Fairy|Grass|✔|✔|✔|✔|✔|✔||✔|STAB='''}}
+{{Moveentry/9|0190|Aipom|type=Normal|1|Field|Field|✔|✔|✔|✔|✔|✔|✔|✔}}
+{{Moveentry/9|0193|Yanma|type=Bug|type2=Flying|1|Bug|Bug|✔|✔|✔|✔|✔|✔|−|✔|STAB='''}}
+{{Moveentry/9|0198|Murkrow|type=Dark|type2=Flying|1|Flying|Flying|✔|✔|✔|✔|✔|✔|✔|✔|STAB='''}}
+{{Moveentry/9|0200|Misdreavus|type=Ghost|1|Amorphous|Amorphous|✔|✔|✔|✔|✔|✔|✔|−}}
+{{Moveentry/9|0207|Gligar|type=Ground|type2=Flying|1|Bug|Bug|✔|✔|✔|✔|✔|✔|✔|✔|STAB='''}}
+{{Moveentry/9|0212|Scizor|type=Bug|type2=Steel|1|Bug|Bug|✔|✔|✔|✔|✔|✔|✔|✔|✔}}
+{{Moveentry/9|0214|Heracross|type=Bug|type2=Fighting|1|Bug|Bug|−|✔|✔|✔|✔|✔|✔|✔|✔}}
+{{Moveentry/9|0215|Sneasel|type=Dark|type2=Ice|1|Field|Field|✔|✔|✔|✔|✔|✔|✔|✔}}
+{{Moveentry/9|0215|formsig=H|Sneasel|type=Fighting|type2=Poison|1|Field|Field|form=Hisuian Form|||||||✔|✔}}
+{{Moveentry/9|0216|Teddiursa|type=Normal|1|Field|Field|✔|✔|✔|✔|✔|✔|✔|✔}}
+{{Moveentry/9|0217|Ursaring|type=Normal|1|Field|Field|✔|✔|✔|✔|✔|✔|✔|✔}}
+{{Moveentry/9|0225|Delibird|type=Ice|type2=Flying|2|Water 1|Field|✔|✔|✔|✔|✔|✔||✔|✔|STAB='''}}
+{{Moveentry/9|0226|Mantine|type=Water|type2=Flying|1|Water 1|Water 1|✔|✔|✔|✔|✔|✔|✔||STAB='''}}
+{{Moveentry/9|0227|Skarmory|type=Steel|type2=Flying|1|Flying|Flying|✔|✔|✔|✔|✔|✔||✔|✔|STAB='''}}
+{{Moveentry/9|0233|Porygon2|type=Normal|1|Mineral|Mineral|✔|✔|✔|✔|✔|✔|✔|−|−}}
+{{Moveentry/9|0237|Hitmontop|type=Fighting|1|Human-Like|Human-Like|−|✔|✔|✔|✔|✔||✔}}
+{{Moveentry/9|0247|Pupitar|type=Rock|type2=Ground|1|Monster|Monster|−|−|−|−|−|−||✔|✔}}
+{{Moveentry/9|0248|Tyranitar|type=Rock|type2=Dark|1|Monster|Monster|✔|✔|✔|✔|✔|✔||✔|✔}}
+{{Moveentry/9|0249|Lugia|type=Psychic|type2=Flying|1|No Eggs Discovered|No Eggs Discovered|✔|✔|✔|✔|✔|✔||✔|STAB='''}}
+{{Moveentry/9|0250|Ho-Oh|type=Fire|type2=Flying|1|No Eggs Discovered|No Eggs Discovered|✔|✔|✔|✔|✔|✔||✔|STAB='''}}
+{{Moveentry/9|0251|Celebi|type=Psychic|type2=Grass|1|No Eggs Discovered|No Eggs Discovered|✔|✔|✔|✔|✔|✔||}}
+{{Moveentry/9|0252|Treecko|type=Grass|2|Monster|Dragon|✔|✔|✔|✔|✔|✔||✔|✔}}
+{{Moveentry/9|0253|Grovyle|type=Grass|2|Monster|Dragon|✔|✔|✔|✔|✔|✔||✔|✔}}
+{{Moveentry/9|0254|Sceptile|type=Grass|2|Monster|Dragon|✔|✔|✔|✔|✔|✔||✔|✔}}
+{{Moveentry/9|0255|Torchic|type=Fire|1|Field|Field|✔|✔|✔|✔|✔|✔||✔|✔}}
+{{Moveentry/9|0256|Combusken|type=Fire|type2=Fighting|1|Field|Field|✔|✔|✔|✔|✔|✔||✔|✔}}
+{{Moveentry/9|0257|Blaziken|type=Fire|type2=Fighting|1|Field|Field|✔|✔|✔|✔|✔|✔||✔|✔}}
+{{Moveentry/9|0267|Beautifly|type=Bug|type2=Flying|1|Bug|Bug|✔|✔|✔|✔|✔|✔|✔||STAB='''}}
+{{Moveentry/9|0269|Dustox|type=Bug|type2=Poison|1|Bug|Bug|✔|✔|✔|✔|✔|✔|✔|}}
+{{Moveentry/9|0275|Shiftry|type=Grass|type2=Dark|2|Field|Grass|✔|✔|✔|✔|✔|✔||✔}}
+{{Moveentry/9|0276|Taillow|type=Normal|type2=Flying|1|Flying|Flying|✔|✔|✔|✔|✔|✔|||STAB='''}}
+{{Moveentry/9|0277|Swellow|type=Normal|type2=Flying|1|Flying|Flying|✔|✔|✔|✔|✔|✔|||STAB='''}}
+{{Moveentry/9|0278|Wingull|type=Water|type2=Flying|2|Water 1|Flying|✔|✔|✔|✔|✔|✔||✔|STAB='''}}
+{{Moveentry/9|0279|Pelipper|type=Water|type2=Flying|2|Water 1|Flying|✔|✔|✔|✔|✔|✔||✔|STAB='''}}
+{{Moveentry/9|0284|Masquerain|type=Bug|type2=Flying|2|Water 1|Bug|✔|✔|✔|✔|✔|✔||✔|STAB='''}}
+{{Moveentry/9|0286|Breloom|type=Grass|type2=Fighting|2|Fairy|Grass|−|−|−|−|−|−||✔}}
+{{Moveentry/9|0287|Slakoth|type=Normal|1|Field|Field|✔|✔|✔|✔|✔|✔||✔}}
+{{Moveentry/9|0288|Vigoroth|type=Normal|1|Field|Field|✔|✔|✔|✔|✔|✔||✔}}
+{{Moveentry/9|0289|Slaking|type=Normal|1|Field|Field|✔|✔|✔|✔|✔|✔||✔}}
+{{Moveentry/9|0290|Nincada|type=Bug|type2=Ground|1|Bug|Bug|✔|✔|✔|✔|✔|✔|||STAB=''}}
+{{Moveentry/9|0291|Ninjask|type=Bug|type2=Flying|1|Bug|Bug|✔|✔|✔|✔|✔|✔|||STAB='''}}
+{{Moveentry/9|0292|Shedinja|type=Bug|type2=Ghost|1|Mineral|Mineral|✔|✔|✔|✔|✔|✔||}}
+{{Moveentry/9|0302|Sableye|type=Dark|type2=Ghost|1|Human-Like|Human-Like|✔|✔|✔|✔|✔|✔||✔|✔}}
+{{Moveentry/9|0304|Aron|type=Steel|type2=Rock|1|Monster|Monster|✔|✔|✔|✔|✔|✔|||−}}
+{{Moveentry/9|0305|Lairon|type=Steel|type2=Rock|1|Monster|Monster|✔|✔|✔|✔|✔|✔|||−}}
+{{Moveentry/9|0306|Aggron|type=Steel|type2=Rock|1|Monster|Monster|✔|✔|✔|✔|✔|✔|||−}}
+{{Moveentry/9|0307|Meditite|type=Fighting|type2=Psychic|1|Human-Like|Human-Like|−|−|−|−|−|−||✔|✔}}
+{{Moveentry/9|0308|Medicham|type=Fighting|type2=Psychic|1|Human-Like|Human-Like|−|−|−|−|−|−||✔|✔}}
+{{Moveentry/9|0313|Volbeat|type=Bug|2|Bug|Human-Like|✔|✔|✔|✔|✔|✔||✔}}
+{{Moveentry/9|0314|Illumise|type=Bug|2|Bug|Human-Like|✔|✔|✔|✔|✔|✔||✔}}
+{{Moveentry/9|0329|Vibrava|type=Ground|type2=Dragon|2|Bug|Dragon|−|−|−|−|−|−||✔}}
+{{Moveentry/9|0330|Flygon|type=Ground|type2=Dragon|2|Bug|Dragon|−|✔|✔|✔|✔|✔||✔}}
+{{Moveentry/9|0333|Swablu|type=Normal|type2=Flying|2|Flying|Dragon|✔|✔|✔|✔|✔|✔||✔|✔|STAB='''}}
+{{Moveentry/9|0334|Altaria|type=Dragon|type2=Flying|2|Flying|Dragon|✔|✔|✔|✔|✔|✔||✔|✔|STAB='''}}
+{{Moveentry/9|0335|Zangoose|type=Normal|1|Field|Field|✔|✔|✔|✔|✔|✔||✔|✔}}
+{{Moveentry/9|0340|Whiscash|type=Water|type2=Ground|1|Water 2|Water 2|−|−|−|−|−|−|✔|−}}
+{{Moveentry/9|0341|Corphish|type=Water|2|Water 1|Water 3|✔|✔|✔|✔|✔|✔||−}}
+{{Moveentry/9|0342|Crawdaunt|type=Water|type2=Dark|2|Water 1|Water 3|✔|✔|✔|✔|✔|✔||−}}
+{{Moveentry/9|0347|Anorith|type=Rock|type2=Bug|1|Water 3|Water 3|✔|✔|✔|✔|✔|✔||}}
+{{Moveentry/9|0348|Armaldo|type=Rock|type2=Bug|1|Water 3|Water 3|✔|✔|✔|✔|✔|✔||}}
+{{Moveentry/9|0352|Kecleon|type=Normal|1|Field|Field|✔|✔|✔|✔|✔|✔|||✔}}
+{{Moveentry/9|0357|Tropius|type=Grass|type2=Flying|2|Monster|Grass|✔|✔|✔|✔|✔|✔||✔|STAB='''}}
+{{Moveentry/9|0359|Absol|type=Dark|1|Field|Field|✔|✔|✔|✔|✔|✔|||✔}}
+{{Moveentry/9|0371|Bagon|type=Dragon|1|Dragon|Dragon|✔|✔|✔|✔|✔|✔||−|−|STAB=''}}
+{{Moveentry/9|0372|Shelgon|type=Dragon|1|Dragon|Dragon|✔|✔|✔|✔|✔|✔||−|−|STAB=''}}
+{{Moveentry/9|0373|Salamence|type=Dragon|type2=Flying|1|Dragon|Dragon|✔|✔|✔|✔|✔|✔||✔|✔|STAB='''}}
+{{Moveentry/9|0375|Metang|type=Steel|type2=Psychic|1|Mineral|Mineral|✔|✔|✔|✔|✔|✔||✔|−}}
+{{Moveentry/9|0376|Metagross|type=Steel|type2=Psychic|1|Mineral|Mineral|✔|✔|✔|✔|✔|✔||✔|−}}
+{{Moveentry/9|0379|Registeel|type=Steel|1|No Eggs Discovered|No Eggs Discovered|✔|✔|✔|✔|✔|✔||−}}
+{{Moveentry/9|0380|Latias|type=Dragon|type2=Psychic|1|No Eggs Discovered|No Eggs Discovered|✔|✔|✔|✔|✔|✔||✔|✔}}
+{{Moveentry/9|0381|Latios|type=Dragon|type2=Psychic|1|No Eggs Discovered|No Eggs Discovered|✔|✔|✔|✔|✔|✔||✔|✔}}
+{{Moveentry/9|0383|Groudon|type=Ground|1|No Eggs Discovered|No Eggs Discovered|✔|✔|✔|✔|✔|✔||✔|✔}}
+{{Moveentry/9|0384|Rayquaza|type=Dragon|type2=Flying|1|No Eggs Discovered|No Eggs Discovered|✔|✔|✔|✔|✔|✔||✔|✔|STAB='''}}
+{{Moveentry/9|0385|Jirachi|type=Steel|type2=Psychic|1|No Eggs Discovered|No Eggs Discovered|✔|✔|✔|✔|✔|✔||−}}
+{{Moveentry/9|0386|Deoxys|type=Psychic|1|No Eggs Discovered|No Eggs Discovered|form=All forms|✔|✔|✔|✔|✔|✔||✔}}
+{{Moveentry/9|0390|Chimchar|type=Fire|2|Field|Human-Like||✔|✔|✔|✔|✔|✔|−}}
+{{Moveentry/9|0391|Monferno|type=Fire|type2=Fighting|2|Field|Human-Like||✔|✔|✔|✔|✔|✔|−}}
+{{Moveentry/9|0392|Infernape|type=Fire|type2=Fighting|2|Field|Human-Like||✔|✔|✔|✔|✔|✔|✔}}
+{{Moveentry/9|0393|Piplup|type=Water|2|Water 1|Field||✔|✔|✔|✔|✔|✔|✔}}
+{{Moveentry/9|0394|Prinplup|type=Water|2|Water 1|Field||✔|✔|✔|✔|✔|✔|✔}}
+{{Moveentry/9|0395|Empoleon|type=Water|type2=Steel|2|Water 1|Field||✔|✔|✔|✔|✔|✔|✔}}
+{{Moveentry/9|0396|Starly|type=Normal|type2=Flying|1|Flying|Flying||✔|✔|✔|✔|✔|✔|✔|✔|STAB='''}}
+{{Moveentry/9|0397|Staravia|type=Normal|type2=Flying|1|Flying|Flying||✔|✔|✔|✔|✔|✔|✔|✔|STAB='''}}
+{{Moveentry/9|0398|Staraptor|type=Normal|type2=Flying|1|Flying|Flying||✔|✔|✔|✔|✔|✔|✔|✔|STAB='''}}
+{{Moveentry/9|0402|Kricketune|type=Bug|1|Bug|Bug||✔|✔|✔|✔|✔|✔|✔}}
+{{Moveentry/9|0414|Mothim|type=Bug|type2=Flying|1|Bug|Bug||✔|✔|✔|✔|✔|✔||STAB='''}}
+{{Moveentry/9|0416|Vespiquen|type=Bug|type2=Flying|1|Bug|Bug||✔|✔|✔|✔|✔|✔|✔|STAB='''}}
+{{Moveentry/9|0417|Pachirisu|type=Electric|2|Field|Fairy||−|−|−|−|−|−|✔}}
+{{Moveentry/9|0424|Ambipom|type=Normal|1|Field|Field||✔|✔|✔|✔|✔|✔|✔}}
+{{Moveentry/9|0425|Drifloon|type=Ghost|type2=Flying|1|Amorphous|Amorphous||−|−|−|−|−|−|✔|STAB='''}}
+{{Moveentry/9|0426|Drifblim|type=Ghost|type2=Flying|1|Amorphous|Amorphous||−|−|−|−|−|−|✔|STAB='''}}
+{{Moveentry/9|0429|Mismagius|type=Ghost|1|Amorphous|Amorphous||✔|✔|✔|✔|✔|✔|−}}
+{{Moveentry/9|0430|Honchkrow|type=Dark|type2=Flying|1|Flying|Flying||✔|✔|✔|✔|✔|✔|✔|STAB='''}}
+{{Moveentry/9|0431|Glameow|type=Normal|1|Field|Field||✔|✔|✔|✔|✔|✔|}}
+{{Moveentry/9|0432|Purugly|type=Normal|1|Field|Field||✔|✔|✔|✔|✔|✔|}}
+{{Moveentry/9|0441|Chatot|type=Normal|type2=Flying|1|Flying|Flying||✔|✔|✔|✔|✔|✔||STAB='''}}
+{{Moveentry/9|0443|Gible|type=Dragon|type2=Ground|2|Monster|Dragon||✔|✔|✔|✔|✔|✔|−|−}}
+{{Moveentry/9|0444|Gabite|type=Dragon|type2=Ground|2|Monster|Dragon||✔|✔|✔|✔|✔|✔|✔|✔}}
+{{Moveentry/9|0445|Garchomp|type=Dragon|type2=Ground|2|Monster|Dragon||✔|✔|✔|✔|✔|✔|✔|✔}}
+{{Moveentry/9|0447|Riolu|type=Fighting|1|No Eggs Discovered|No Eggs Discovered||−|−|−|−|−|−|✔|✔}}
+{{Moveentry/9|0448|Lucario|type=Fighting|type2=Steel|2|Field|Human-Like||−|−|−|−|−|−|✔|✔}}
+{{Moveentry/9|0451|Skorupi|type=Poison|type2=Bug|2|Bug|Water 3||✔|✔|✔|✔|✔|✔|}}
+{{Moveentry/9|0452|Drapion|type=Poison|type2=Dark|2|Bug|Water 3||✔|✔|✔|✔|✔|✔|}}
+{{Moveentry/9|0453|Croagunk|type=Poison|type2=Fighting|1|Human-Like|Human-Like||−|−|−|−|−|−|✔}}
+{{Moveentry/9|0454|Toxicroak|type=Poison|type2=Fighting|1|Human-Like|Human-Like||−|−|−|−|−|−|✔}}
+{{Moveentry/9|0457|Lumineon|type=Water|1|Water 2|Water 2||−|−|−|−|−|✔|−}}
+{{Moveentry/9|0458|Mantyke|type=Water|type2=Flying|1|No Eggs Discovered|No Eggs Discovered||✔|✔|✔|✔|✔|✔||STAB='''}}
+{{Moveentry/9|0461|Weavile|type=Dark|type2=Ice|1|Field|Field||✔|✔|✔|✔|✔|✔|✔}}
+{{Moveentry/9|0465|Tangrowth|type=Grass|1|Grass|Grass||✔|✔|✔|✔|✔|−|}}
+{{Moveentry/9|0468|Togekiss|type=Fairy|type2=Flying|2|Flying|Fairy||✔|✔|✔|✔|✔|✔||STAB='''}}
+{{Moveentry/9|0469|Yanmega|type=Bug|type2=Flying|1|Bug|Bug||✔|✔|✔|✔|✔|✔|✔|STAB='''}}
+{{Moveentry/9|0470|Leafeon|type=Grass|1|Field|Field||✔|✔|✔|✔|✔|✔|✔|✔}}
+{{Moveentry/9|0472|Gliscor|type=Ground|type2=Flying|1|Bug|Bug||✔|✔|✔|✔|✔|✔|✔|STAB='''}}
+{{Moveentry/9|0474|Porygon-Z|type=Normal|1|Mineral|Mineral||✔|✔|✔|✔|✔|✔|−|−}}
+{{Moveentry/9|0475|Gallade|type=Psychic|type2=Fighting|2|Human-Like|Amorphous||✔|✔|✔|✔|✔|✔|✔|✔}}
+{{Moveentry/9|0483|Dialga|type=Steel|type2=Dragon|1|No Eggs Discovered|No Eggs Discovered|form=All available forms||✔|✔|✔|✔|✔|✔|−}}
+{{Moveentry/9|0484|Palkia|type=Water|type2=Dragon|1|No Eggs Discovered|No Eggs Discovered|form=All available forms||✔|✔|✔|✔|✔|✔|✔}}
+{{Moveentry/9|0486|Regigigas|type=Normal|1|No Eggs Discovered|No Eggs Discovered||✔|✔|✔|✔|✔|✔|−}}
+{{Moveentry/9|0487|Giratina|type=Ghost|type2=Dragon|1|No Eggs Discovered|No Eggs Discovered|form=All available forms||✔|✔|✔|✔|✔|✔|−}}
+{{Moveentry/9|0491|Darkrai|type=Dark|1|No Eggs Discovered|No Eggs Discovered||✔|✔|✔|✔|✔|✔|−|−}}
+{{Moveentry/9|0492|Shaymin|type=Grass|1|No Eggs Discovered|No Eggs Discovered|form=All forms||−|−|−|−|−|✔|−|STAB=''}}
+{{Moveentry/9|0493|Arceus|type=Normal|1|No Eggs Discovered|No Eggs Discovered|form=All available forms||✔|✔|✔|✔|✔|✔|−|STAB=''}}
+{{Moveentry/9|0495|Snivy|type=Grass|2|Field|Grass|||✔|✔|✔|||✔}}
+{{Moveentry/9|0496|Servine|type=Grass|2|Field|Grass|||✔|✔|✔|||✔}}
+{{Moveentry/9|0497|Serperior|type=Grass|2|Field|Grass|||✔|✔|✔|||✔}}
+{{Moveentry/9|0501|Oshawott|type=Water|1|Field|Field|||✔|✔|✔||✔|✔}}
+{{Moveentry/9|0502|Dewott|type=Water|1|Field|Field|||✔|✔|✔||✔|✔}}
+{{Moveentry/9|0503|Samurott|type=Water|1|Field|Field|||✔|✔|✔|||✔}}
+{{Moveentry/9|0503|formsig=H|Samurott|type=Water|type2=Dark|1|Field|Field|form=Hisuian Form|||||||✔|✔}}
+{{Moveentry/9|0506|Lillipup|type=Normal|1|Field|Field|||✔|✔|✔|||}}
+{{Moveentry/9|0507|Herdier|type=Normal|1|Field|Field|||✔|✔|✔|||}}
+{{Moveentry/9|0508|Stoutland|type=Normal|1|Field|Field|||✔|✔|✔|||}}
+{{Moveentry/9|0509|Purrloin|type=Dark|1|Field|Field|||✔|✔|✔||||−}}
+{{Moveentry/9|0510|Liepard|type=Dark|1|Field|Field|||✔|✔|✔||||−}}
+{{Moveentry/9|0519|Pidove|type=Normal|type2=Flying|1|Flying|Flying|||✔|✔|✔||||STAB='''}}
+{{Moveentry/9|0520|Tranquill|type=Normal|type2=Flying|1|Flying|Flying|||✔|✔|✔||||STAB='''}}
+{{Moveentry/9|0521|Unfezant|type=Normal|type2=Flying|1|Flying|Flying|form=All forms|||✔|✔|✔||||STAB='''}}
+{{Moveentry/9|0527|Woobat|type=Psychic|type2=Flying|2|Field|Flying|||✔|✔|✔||||STAB='''}}
+{{Moveentry/9|0528|Swoobat|type=Psychic|type2=Flying|2|Field|Flying|||✔|✔|✔||||STAB='''}}
+{{Moveentry/9|0529|Drilbur|type=Ground|1|Field|Field|||✔|✔|✔|||✔|−}}
+{{Moveentry/9|0530|Excadrill|type=Ground|type2=Steel|1|Field|Field|||✔|✔|✔|||✔|−}}
+{{Moveentry/9|0542|Leavanny|type=Bug|type2=Grass|1|Bug|Bug|||✔|✔|✔|||−}}
+{{Moveentry/9|0549|formsig=H|Lilligant|type=Grass|type2=Fighting|1|Grass|Grass|form=Hisuian Form|||||||✔|✔}}
+{{Moveentry/9|0551|Sandile|type=Ground|type2=Dark|1|Field|Field|||−|−|−|||−|✔}}
+{{Moveentry/9|0552|Krokorok|type=Ground|type2=Dark|1|Field|Field|||−|−|−|||✔|✔}}
+{{Moveentry/9|0553|Krookodile|type=Ground|type2=Dark|1|Field|Field|||✔|✔|✔|||✔|✔}}
+{{Moveentry/9|0556|Maractus|type=Grass|1|Grass|Grass|||✔|✔|✔|||}}
+{{Moveentry/9|0557|Dwebble|type=Bug|type2=Rock|2|Bug|Mineral|||✔|✔|✔|||}}
+{{Moveentry/9|0558|Crustle|type=Bug|type2=Rock|2|Bug|Mineral|||✔|✔|✔|||}}
+{{Moveentry/9|0561|Sigilyph|type=Psychic|type2=Flying|1|Flying|Flying|||✔|✔|✔||||STAB='''}}
+{{Moveentry/9|0566|Archen|type=Rock|type2=Flying|2|Flying|Water 3|||✔|✔|✔||||STAB='''}}
+{{Moveentry/9|0567|Archeops|type=Rock|type2=Flying|2|Flying|Water 3|||✔|✔|✔||||STAB='''}}
+{{Moveentry/9|0570|Zorua|type=Dark|1|Field|Field|||✔|✔|✔|||−}}
+{{Moveentry/9|0570|formsig=H|Zorua|type=Normal|type2=Ghost|1|Field|Field|form=Hisuian Form|||||||✔|−}}
+{{Moveentry/9|0571|Zoroark|type=Dark|1|Field|Field|||✔|✔|✔|||✔}}
+{{Moveentry/9|0571|formsig=H|Zoroark|type=Normal|type2=Ghost|1|Field|Field|form=Hisuian Form|||||||✔|✔}}
+{{Moveentry/9|0580|Ducklett|type=Water|type2=Flying|2|Water 1|Flying|||✔|✔|✔|||✔|STAB='''}}
+{{Moveentry/9|0581|Swanna|type=Water|type2=Flying|2|Water 1|Flying|||✔|✔|✔|||✔|STAB='''}}
+{{Moveentry/9|0587|Emolga|type=Electric|type2=Flying|1|Field|Field|||✔|✔|✔||||−|STAB='''}}
+{{Moveentry/9|0588|Karrablast|type=Bug|1|Bug|Bug|||✔|✔|✔|||}}
+{{Moveentry/9|0589|Escavalier|type=Bug|type2=Steel|1|Bug|Bug|||✔|✔|✔|||}}
+{{Moveentry/9|0598|Ferrothorn|type=Grass|type2=Steel|2|Grass|Mineral|||✔|✔|✔|||}}
+{{Moveentry/9|0610|Axew|type=Dragon|2|Monster|Dragon|||✔|✔|✔|||✔}}
+{{Moveentry/9|0611|Fraxure|type=Dragon|2|Monster|Dragon|||✔|✔|✔|||✔}}
+{{Moveentry/9|0612|Haxorus|type=Dragon|2|Monster|Dragon|||✔|✔|✔|||✔}}
+{{Moveentry/9|0613|Cubchoo|type=Ice|1|Field|Field|||✔|✔|✔|||✔}}
+{{Moveentry/9|0614|Beartic|type=Ice|1|Field|Field|||✔|✔|✔|||✔}}
+{{Moveentry/9|0619|Mienfoo|type=Fighting|2|Field|Human-Like|||✔|✔|✔|||✔}}
+{{Moveentry/9|0620|Mienshao|type=Fighting|2|Field|Human-Like|||✔|✔|✔|||✔}}
+{{Moveentry/9|0621|Druddigon|type=Dragon|2|Dragon|Monster|||✔|✔|✔|||}}
+{{Moveentry/9|0624|Pawniard|type=Dark|type2=Steel|1|Human-Like|Human-Like|||✔|✔|✔|||✔}}
+{{Moveentry/9|0625|Bisharp|type=Dark|type2=Steel|1|Human-Like|Human-Like|||✔|✔|✔|||✔}}
+{{Moveentry/9|0626|Bouffalant|type=Normal|1|Field|Field|||✔|✔|✔|||}}
+{{Moveentry/9|0627|Rufflet|type=Normal|type2=Flying|1|Flying|Flying|||✔|✔|✔||✔|✔|STAB='''}}
+{{Moveentry/9|0628|Braviary|type=Normal|type2=Flying|1|Flying|Flying|||✔|✔|✔|||✔|STAB='''}}
+{{Moveentry/9|0628|formsig=H|Braviary|type=Psychic|type2=Flying|1|Flying|Flying|form=Hisuian Form|||||||✔|✔|STAB='''}}
+{{Moveentry/9|0629|Vullaby|type=Dark|type2=Flying|1|Flying|Flying|||✔|✔|✔|||−|STAB='''}}
+{{Moveentry/9|0630|Mandibuzz|type=Dark|type2=Flying|1|Flying|Flying|||✔|✔|✔|||✔|STAB='''}}
+{{Moveentry/9|0631|Heatmor|type=Fire|1|Field|Field|||✔|✔|✔|||}}
+{{Moveentry/9|0632|Durant|type=Bug|type2=Steel|1|Bug|Bug|||✔|✔|✔|||}}
+{{Moveentry/9|0637|Volcarona|type=Bug|type2=Fire|1|Bug|Bug|||✔|✔|✔|||−}}
+{{Moveentry/9|0638|Cobalion|type=Steel|type2=Fighting|1|No Eggs Discovered|No Eggs Discovered|||✔|✔|✔|||✔|✔}}
+{{Moveentry/9|0639|Terrakion|type=Rock|type2=Fighting|1|No Eggs Discovered|No Eggs Discovered|||✔|✔|✔|||✔|✔}}
+{{Moveentry/9|0640|Virizion|type=Grass|type2=Fighting|1|No Eggs Discovered|No Eggs Discovered|||✔|✔|✔|||✔|✔}}
+{{Moveentry/9|0641|Tornadus|type=Flying|1|No Eggs Discovered|No Eggs Discovered|form=All available forms|||✔|✔|✔||✔|−|STAB='''}}
+{{Moveentry/9|0646|Kyurem|type=Dragon|type2=Ice|1|No Eggs Discovered|No Eggs Discovered|form=All forms|||−|−|−|||✔}}
+{{Moveentry/9|0647|Keldeo|type=Water|type2=Fighting|1|No Eggs Discovered|No Eggs Discovered|form=All available forms|||✔|✔|✔|||✔|✔}}
+{{Moveentry/9|0649|Genesect|type=Bug|type2=Steel|1|No Eggs Discovered|No Eggs Discovered|form=All forms|||✔|✔|✔||||−}}
+{{Moveentry/9|0650|Chespin|type=Grass|1|Field|Field||||✔|✔|||✔|✔}}
+{{Moveentry/9|0651|Quilladin|type=Grass|1|Field|Field||||✔|✔|||✔|✔}}
+{{Moveentry/9|0652|Chesnaught|type=Grass|type2=Fighting|1|Field|Field||||✔|✔|||✔|✔}}
+{{Moveentry/9|0656|Froakie|type=Water|1|Water 1|Water 1||||✔|✔|||✔|✔}}
+{{Moveentry/9|0657|Frogadier|type=Water|1|Water 1|Water 1||||✔|✔|||✔|✔}}
+{{Moveentry/9|0658|Greninja|type=Water|type2=Dark|1|Water 1|Water 1|form=All available forms||||✔|✔|||✔|✔}}
+{{Moveentry/9|0661|Fletchling|type=Normal|type2=Flying|1|Flying|Flying||||✔|✔|||✔|✔|STAB='''}}
+{{Moveentry/9|0662|Fletchinder|type=Fire|type2=Flying|1|Flying|Flying||||✔|✔|||✔|✔|STAB='''}}
+{{Moveentry/9|0663|Talonflame|type=Fire|type2=Flying|1|Flying|Flying||||✔|✔|||✔|✔|STAB='''}}
+{{Moveentry/9|0666|Vivillon|type=Bug|type2=Flying|1|Bug|Bug|form=All forms||||✔|✔|||−|−|STAB='''}}
+{{Moveentry/9|0673|Gogoat|type=Grass|1|Field|Field||||✔|✔|||✔|✔}}
+{{Moveentry/9|0674|Pancham|type=Fighting|2|Field|Human-Like||||✔|✔||||−}}
+{{Moveentry/9|0675|Pangoro|type=Fighting|type2=Dark|2|Field|Human-Like||||✔|✔||||−}}
+{{Moveentry/9|0679|Honedge|type=Steel|type2=Ghost|1|Mineral|Mineral||||✔|✔||||✔}}
+{{Moveentry/9|0680|Doublade|type=Steel|type2=Ghost|1|Mineral|Mineral||||✔|✔||||✔}}
+{{Moveentry/9|0681|Aegislash|type=Steel|type2=Ghost|1|Mineral|Mineral||||✔|✔||||✔}}
+{{Moveentry/9|0686|Inkay|type=Dark|type2=Psychic|2|Water 1|Water 2||||✔|✔|||✔|−}}
+{{Moveentry/9|0687|Malamar|type=Dark|type2=Psychic|2|Water 1|Water 2||||✔|✔|||✔|−}}
+{{Moveentry/9|0688|Binacle|type=Rock|type2=Water|1|Water 3|Water 3||||✔|✔||||−}}
+{{Moveentry/9|0689|Barbaracle|type=Rock|type2=Water|1|Water 3|Water 3||||✔|✔||||−}}
+{{Moveentry/9|0696|Tyrunt|type=Rock|type2=Dragon|2|Monster|Dragon||||✔|✔||||−}}
+{{Moveentry/9|0697|Tyrantrum|type=Rock|type2=Dragon|2|Monster|Dragon||||✔|✔||||−}}
+{{Moveentry/9|0701|Hawlucha|type=Fighting|type2=Flying|2|Flying|Human-Like||||✔|✔|||✔|✔|STAB='''}}
+{{Moveentry/9|0702|Dedenne|type=Electric|type2=Fairy|2|Field|Fairy||||✔|✔|||−|−}}
+{{Moveentry/9|0714|Noibat|type=Flying|type2=Dragon|2|Flying|Dragon||||✔|✔|||✔|✔|STAB='''}}
+{{Moveentry/9|0715|Noivern|type=Flying|type2=Dragon|2|Flying|Dragon||||✔|✔|||✔|✔|STAB='''}}
+{{Moveentry/9|0717|Yveltal|type=Dark|type2=Flying|1|No Eggs Discovered|No Eggs Discovered||||✔|✔||||−|STAB='''}}
+{{Moveentry/9|0722|Rowlet|type=Grass|type2=Flying|1|Flying|Flying|||||−||✔|✔|STAB='''}}
+{{Moveentry/9|0723|Dartrix|type=Grass|type2=Flying|1|Flying|Flying|||||−||✔|✔|STAB='''}}
+{{Moveentry/9|0724|Decidueye|type=Grass|type2=Ghost|1|Flying|Flying|||||−|||✔}}
+{{Moveentry/9|0724|formsig=H|Decidueye|type=Grass|type2=Fighting|1|Flying|Flying|form=Hisuian Form|||||||✔|✔}}
+{{Moveentry/9|0727|Incineroar|type=Fire|type2=Dark|1|Field|Field|||||−|−||✔}}
+{{Moveentry/9|0731|Pikipek|type=Normal|type2=Flying|1|Flying|Flying|||||✔|||✔|STAB='''}}
+{{Moveentry/9|0732|Trumbeak|type=Normal|type2=Flying|1|Flying|Flying|||||✔|||✔|STAB='''}}
+{{Moveentry/9|0733|Toucannon|type=Normal|type2=Flying|1|Flying|Flying|||||✔|||✔|STAB='''}}
+{{Moveentry/9|0741|Oricorio|type=Fire|type2=Flying|1|Flying|Flying|form=All forms|||||✔|||✔|STAB='''}}
+{{Moveentry/9|0742|Cutiefly|type=Bug|type2=Fairy|2|Bug|Fairy|||||✔|||−}}
+{{Moveentry/9|0743|Ribombee|type=Bug|type2=Fairy|2|Bug|Fairy|||||✔|||−}}
+{{Moveentry/9|0754|Lurantis|type=Grass|1|Grass|Grass|||||✔|||−}}
+{{Moveentry/9|0759|Stufful|type=Normal|type2=Fighting|1|Field|Field|||||✔|||}}
+{{Moveentry/9|0760|Bewear|type=Normal|type2=Fighting|1|Field|Field|||||✔|||}}
+{{Moveentry/9|0766|Passimian|type=Fighting|1|Field|Field|||||✔|||−}}
+{{Moveentry/9|0768|Golisopod|type=Bug|type2=Water|2|Bug|Water 3|||||✔||||−}}
+{{Moveentry/9|0772|Type: Null|type=Normal|1|No Eggs Discovered|No Eggs Discovered|||||✔|||}}
+{{Moveentry/9|0773|Silvally|type=Normal|1|No Eggs Discovered|No Eggs Discovered|form=All forms|||||✔||||STAB=''}}
+{{Moveentry/9|0779|Bruxish|type=Water|type2=Psychic|1|Water 2|Water 2|||||✔|||−}}
+{{Moveentry/9|0781|Dhelmise|type=Ghost|type2=Grass|1|Mineral|Mineral|||||✔|||}}
+{{Moveentry/9|0782|Jangmo-o|type=Dragon|1|Dragon|Dragon|||||✔|||−}}
+{{Moveentry/9|0783|Hakamo-o|type=Dragon|type2=Fighting|1|Dragon|Dragon|||||✔|||✔}}
+{{Moveentry/9|0784|Kommo-o|type=Dragon|type2=Fighting|1|Dragon|Dragon|||||✔|||✔}}
+{{Moveentry/9|0785|Tapu Koko|type=Electric|type2=Fairy|1|No Eggs Discovered|No Eggs Discovered|||||✔|||}}
+{{Moveentry/9|0792|Lunala|type=Psychic|type2=Ghost|1|No Eggs Discovered|No Eggs Discovered|||||✔|||✔}}
+{{Moveentry/9|0798|Kartana|type=Grass|type2=Steel|1|No Eggs Discovered|No Eggs Discovered|||||✔|||}}
+{{Moveentry/9|0800|Necrozma|type=Psychic|1|No Eggs Discovered|No Eggs Discovered|form=All available forms|||||✔|||✔}}
+{{Moveentry/9|0804|Naganadel|type=Poison|type2=Dragon|1|No Eggs Discovered|No Eggs Discovered|||||✔{{sup/7|USUM}}|||}}
+{{Moveentry/9|0807|Zeraora|type=Electric|1|No Eggs Discovered|No Eggs Discovered|||||✔{{sup/7|USUM}}||||✔}}
+{{Moveentry/9|0821|Rookidee|type=Flying|1|Flying|Flying||||||||✔|✔|STAB='''}}
+{{Moveentry/9|0822|Corvisquire|type=Flying|1|Flying|Flying||||||||✔|✔|STAB='''}}
+{{Moveentry/9|0823|Corviknight|type=Flying|type2=Steel|1|Flying|Flying||||||||✔|✔|STAB='''}}
+{{Moveentry/9|0841|Flapple|type=Grass|type2=Dragon|2|Grass|Dragon||||||||✔}}
+{{Moveentry/9|0845|Cramorant|type=Flying|type2=Water|2|Water 1|Flying||||||||✔|STAB='''}}
+{{Moveentry/9|0863|Perrserker|type=Steel|1|Field|Field||||||||✔<sup>2.0.1+</sup>|✔}}
+{{Moveentry/9|0865|Sirfetch'd|type=Fighting|2|Flying|Field|||||||||✔}}
+{{Moveentry/9|0891|Kubfu|type=Fighting|1|No Eggs Discovered|No Eggs Discovered||||||||✔}}
+{{Moveentry/9|0892|Urshifu|type=Fighting|type2=Dark|1|No Eggs Discovered|No Eggs Discovered|form=Single Strike Style||||||||✔}}
+{{Moveentry/9|0892|Urshifu|type=Fighting|type2=Water|1|No Eggs Discovered|No Eggs Discovered|form=Rapid Strike Style||||||||✔}}
+{{Moveentry/9|0893|Zarude|type=Dark|type2=Grass|1|No Eggs Discovered|No Eggs Discovered|form=All forms||||||||✔}}
+{{Moveentry/9|0900|Kleavor|type=Bug|type2=Rock|1|Bug|Bug|||||||✔|✔|✔}}
+{{Moveentry/9|0901|Ursaluna|type=Ground|type2=Normal|1|Field|Field|||||||✔|✔}}
+{{Moveentry/9|0903|Sneasler|type=Fighting|type2=Poison|1|Field|Field|||||||✔|✔}}
+{{Moveentry/9|0907|Floragato|type=Grass|2|Field|Grass||||||||✔}}
+{{Moveentry/9|0908|Meowscarada|type=Grass|type2=Dark|2|Field|Grass||||||||✔}}
+{{Moveentry/9|0912|Quaxly|type=Water|2|Flying|Water 1||||||||✔}}
+{{Moveentry/9|0913|Quaxwell|type=Water|2|Flying|Water 1||||||||✔}}
+{{Moveentry/9|0914|Quaquaval|type=Water|type2=Fighting|2|Flying|Water 1||||||||✔}}
+{{Moveentry/9|0918|Spidops|type=Bug|1|Bug|Bug||||||||✔}}
+{{Moveentry/9|0920|Lokix|type=Bug|type2=Dark|1|Bug|Bug||||||||✔}}
+{{Moveentry/9|0924|Tandemaus|type=Normal|2|Field|Fairy||||||||✔}}
+{{Moveentry/9|0925|Maushold|type=Normal|2|Field|Fairy|form=All forms||||||||✔}}
+{{Moveentry/9|0931|Squawkabilly|type=Normal|type2=Flying|1|Flying|Flying|form=All forms||||||||✔|✔|STAB='''}}
+{{Moveentry/9|0940|Wattrel|type=Electric|type2=Flying|2|Water 1|Flying||||||||✔|STAB='''}}
+{{Moveentry/9|0941|Kilowattrel|type=Electric|type2=Flying|2|Water 1|Flying||||||||✔|STAB='''}}
+{{Moveentry/9|0956|Espathra|type=Psychic|1|Flying|Flying||||||||✔}}
+{{Moveentry/9|0962|Bombirdier|type=Flying|type2=Dark|1|Flying|Flying||||||||✔|STAB='''}}
+{{Moveentry/9|0967|Cyclizar|type=Dragon|type2=Normal|1|Field|Field||||||||✔|✔}}
+{{Moveentry/9|0973|Flamigo|type=Flying|type2=Fighting|1|Flying|Flying||||||||✔|✔|STAB='''}}
+{{Moveentry/9|0983|Kingambit|type=Dark|type2=Steel|1|Human-Like|Human-Like||||||||✔}}
+{{Moveentry/9|0988|Slither Wing|type=Bug|type2=Fighting|1|No Eggs Discovered|No Eggs Discovered||||||||✔}}
+{{Moveentry/9|0997|Arctibax|type=Dragon|type2=Ice|2|Dragon|Mineral||||||||✔|✔}}
+{{Moveentry/9|0998|Baxcalibur|type=Dragon|type2=Ice|2|Dragon|Mineral||||||||✔|✔}}
+{{Moveentry/9|1002|Chien-Pao|type=Dark|type2=Ice|1|No Eggs Discovered|No Eggs Discovered||||||||✔}}
+{{Moveentry/9|1005|Roaring Moon|type=Dragon|type2=Dark|1|No Eggs Discovered|No Eggs Discovered||||||||✔}}
+{{Moveentry/9|1006|Iron Valiant|type=Fairy|type2=Fighting|1|No Eggs Discovered|No Eggs Discovered||||||||✔}}
+{{Moveentry/9|1010|Iron Leaves|type=Grass|type2=Psychic|1|No Eggs Discovered|No Eggs Discovered||||||||✔}}
+{{Moveentry/9|1016|Fezandipiti|type=Poison|type2=Fairy|1|No Eggs Discovered|No Eggs Discovered||||||||✔}}
+{{Moveentry/9|1022|Iron Boulder|type=Rock|type2=Psychic|1|No Eggs Discovered|No Eggs Discovered||||||||✔}}
+{{Movefoot|Flying|9}}
+
+===By {{pkmn|breeding}}===
+{{Movehead/Games|Flying|Egg Move|g1=none|g2=none|g3=none|g4=none|g5=none|g6=none|g7=none|g8=1|g8g={{gameabbrev8|SwSh}}|g9=1|g9g={{gameabbrev9|SV}}}}
+{{Moveentry/2|0175|Togepi|type=Fairy|2|Flying|Fairy|✔|STAB=''}}
+{{Moveentry/2|0278|Wingull|type=Water|type2=Flying|2|Water 1|Flying|✔|✔|STAB='''}}
+{{Moveentry/2|0845|Cramorant|type=Flying|type2=Water|2|Water 1|Flying|✔|✔|STAB='''}}
+{{Movefoot|Flying|2}}
+
+===Special move===
+====[[Generation IV]]====
+{{Movehead/Special|Flying}}
+{{Moveentry/1|0142|Aerodactyl|type=Rock|type2=Flying|1|Flying|Flying|[[Hayley's trades#Aerodactyl|My Pokémon Ranch]]|STAB='''}}
+{{Movefoot|Flying|1}}
+
+====[[Generation IX]]====
+{{Movehead/Special|Flying}}
+{{Moveentry/1|0052|Meowth|type=Normal|1|Field|Field|[[Terastal phenomenon|Wild Tera Pokémon]] - [[South Province (Area Two)]]{{sup/9|SV}}}}
+{{Moveentry/1|0149|Dragonite|type=Dragon|type2=Flying|2|Water 1|Dragon|[[Terastal phenomenon|Wild Tera Pokémon]] - [[North Province (Area Two)]]{{sup/9|SV}}|STAB='''}}
+{{Moveentry/1|0217|Ursaring|type=Normal|1|Field|Field|[[Terastal phenomenon|Wild Tera Pokémon]] - [[Dalizapa Passage]]{{sup/9|SV}}}}
+{{Moveentry/1|0470|Leafeon|type=Grass|1|Field|Field|[[Terastal phenomenon|Wild Tera Pokémon]] - [[South Province (Area Four)]]{{sup/9|SV}}}}
+{{Movefoot|Flying|1}}
+
+===In {{g|Champions}}===
+{{Movehead/Champions|Flying}}
+{{Moveentry/Champions|0006|Charizard|type=Fire|type2=Flying|✔|STAB='''}}
+{{Moveentry/Champions|0015|Beedrill|type=Bug|type2=Poison|✔}}
+{{Moveentry/Champions|0018|Pidgeot|type=Normal|type2=Flying|✔|STAB='''}}
+{{Moveentry/Champions|0053|Persian|type=Normal|✔}}
+{{Moveentry/Champions|0053|formsig=A|Persian|type=Dark|form=Alolan Form|✔}}
+{{Moveentry/Champions|0059|Arcanine|type=Fire|✔}}
+{{Moveentry/Champions|0059|formsig=H|Arcanine|type=Fire|type2=Rock|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0080|Slowbro|type=Water|type2=Psychic|−}}
+{{Moveentry/Champions|0083|Farfetch'd|type=Normal|type2=Flying|✔|STAB='''}}
+{{Moveentry/Champions|0115|Kangaskhan|type=Normal|−}}
+{{Moveentry/Champions|0122|Mr. Mime|type=Psychic|type2=Fairy|−}}
+{{Moveentry/Champions|0127|Pinsir|type=Bug|✔|STAB=''}}
+{{Moveentry/Champions|0142|Aerodactyl|type=Rock|type2=Flying|✔|STAB='''}}
+{{Moveentry/Champions|0149|Dragonite|type=Dragon|type2=Flying|✔|STAB='''}}
+{{Moveentry/Champions|0157|Typhlosion|type=Fire|✔}}
+{{Moveentry/Champions|0157|formsig=H|Typhlosion|type=Fire|type2=Ghost|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0160|Feraligatr|type=Water|✔}}
+{{Moveentry/Champions|0212|Scizor|type=Bug|type2=Steel|✔}}
+{{Moveentry/Champions|0214|Heracross|type=Bug|type2=Fighting|✔}}
+{{Moveentry/Champions|0227|Skarmory|type=Steel|type2=Flying|✔|STAB='''}}
+{{Moveentry/Champions|0248|Tyranitar|type=Rock|type2=Dark|✔}}
+{{Moveentry/Champions|0254|Sceptile|type=Grass|✔}}
+{{Moveentry/Champions|0257|Blaziken|type=Fire|type2=Fighting|✔}}
+{{Moveentry/Champions|0279|Pelipper|type=Water|type2=Flying|✔|STAB='''}}
+{{Moveentry/Champions|0302|Sableye|type=Dark|type2=Ghost|✔}}
+{{Moveentry/Champions|0306|Aggron|type=Steel|type2=Rock|−}}
+{{Moveentry/Champions|0308|Medicham|type=Fighting|type2=Psychic|✔}}
+{{Moveentry/Champions|0330|Flygon|type=Ground|type2=Dragon|✔}}
+{{Moveentry/Champions|0334|Altaria|type=Dragon|type2=Flying|✔|STAB='''}}
+{{Moveentry/Champions|0335|Zangoose|type=Normal|✔}}
+{{Moveentry/Champions|0352|Kecleon|type=Normal|✔}}
+{{Moveentry/Champions|0359|Absol|type=Dark|✔}}
+{{Moveentry/Champions|0373|Salamence|type=Dragon|type2=Flying|✔|STAB='''}}
+{{Moveentry/Champions|0376|Metagross|type=Steel|type2=Psychic|✔}}
+{{Moveentry/Champions|0392|Infernape|type=Fire|type2=Fighting|✔}}
+{{Moveentry/Champions|0395|Empoleon|type=Water|type2=Steel|✔}}
+{{Moveentry/Champions|0398|Staraptor|type=Normal|type2=Flying|✔|STAB='''}}
+{{Moveentry/Champions|0445|Garchomp|type=Dragon|type2=Ground|✔}}
+{{Moveentry/Champions|0448|Lucario|type=Fighting|type2=Steel|✔}}
+{{Moveentry/Champions|0454|Toxicroak|type=Poison|type2=Fighting|✔}}
+{{Moveentry/Champions|0461|Weavile|type=Dark|type2=Ice|✔}}
+{{Moveentry/Champions|0379|Registeel|type=Steel|−}}
+{{Moveentry/Champions|0380|Latias|type=Dragon|type2=Psychic|✔}}
+{{Moveentry/Champions|0381|Latios|type=Dragon|type2=Psychic|✔}}
+{{Moveentry/Champions|0470|Leafeon|type=Grass|✔}}
+{{Moveentry/Champions|0472|Gliscor|type=Ground|type2=Flying|✔|STAB='''}}
+{{Moveentry/Champions|0474|Porygon-Z|type=Normal|−}}
+{{Moveentry/Champions|0475|Gallade|type=Psychic|type2=Fighting|✔}}
+{{Moveentry/Champions|0486|Regigigas|type=Normal|−}}
+{{Moveentry/Champions|0497|Serperior|type=Grass|✔}}
+{{Moveentry/Champions|0503|Samurott|type=Water|✔}}
+{{Moveentry/Champions|0503|formsig=H|Samurott|type=Water|type2=Dark|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0510|Liepard|type=Dark|−}}
+{{Moveentry/Champions|0530|Excadrill|type=Ground|type2=Steel|✔}}
+{{Moveentry/Champions|0553|Krookodile|type=Ground|type2=Dark|✔}}
+{{Moveentry/Champions|0571|Zoroark|type=Dark|✔}}
+{{Moveentry/Champions|0571|formsig=H|Zoroark|type=Normal|type2=Ghost|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0587|Emolga|type=Electric|type2=Flying|−|STAB='''}}
+{{Moveentry/Champions|0614|Beartic|type=Ice|✔}}
+{{Moveentry/Champions|0637|Volcarona|type=Bug|type2=Fire|−}}
+{{Moveentry/Champions|0638|Cobalion|type=Steel|type2=Fighting|✔}}
+{{Moveentry/Champions|0639|Terrakion|type=Rock|type2=Fighting|✔}}
+{{Moveentry/Champions|0640|Virizion|type=Grass|type2=Fighting|✔}}
+{{Moveentry/Champions|0652|Chesnaught|type=Grass|type2=Fighting|✔}}
+{{Moveentry/Champions|0658|Greninja|type=Water|type2=Dark|form=All forms|✔}}
+{{Moveentry/Champions|0663|Talonflame|type=Fire|type2=Flying|✔|STAB='''}}
+{{Moveentry/Champions|0666|Vivillon|type=Bug|type2=Flying|form=All forms|−|STAB='''}}
+{{Moveentry/Champions|0673|Gogoat|type=Grass|✔}}
+{{Moveentry/Champions|0675|Pangoro|type=Fighting|type2=Dark|−}}
+{{Moveentry/Champions|0681|Aegislash|type=Steel|type2=Ghost|✔}}
+{{Moveentry/Champions|0687|Malamar|type=Dark|type2=Psychic|✔}}
+{{Moveentry/Champions|0689|Barbaracle|type=Rock|type2=Water|−}}
+{{Moveentry/Champions|0697|Tyrantrum|type=Rock|type2=Dragon|−}}
+{{Moveentry/Champions|0701|Hawlucha|type=Fighting|type2=Flying|✔|STAB='''}}
+{{Moveentry/Champions|0702|Dedenne|type=Electric|type2=Fairy|−}}
+{{Moveentry/Champions|0715|Noivern|type=Flying|type2=Dragon|✔|STAB='''}}
+{{Moveentry/Champions|0724|Decidueye|type=Grass|type2=Ghost|✔}}
+{{Moveentry/Champions|0724|formsig=H|Decidueye|type=Grass|type2=Fighting|form=Hisuian Form|✔}}
+{{Moveentry/Champions|0727|Incineroar|type=Fire|type2=Dark|✔}}
+{{Moveentry/Champions|0733|Toucannon|type=Normal|type2=Flying|✔|STAB='''}}
+{{Moveentry/Champions|0766|Passimian|type=Fighting|−}}
+{{Moveentry/Champions|0768|Golisopod|type=Bug|type2=Water|−}}
+{{Moveentry/Champions|0784|Kommo-o|type=Dragon|type2=Fighting|✔}}
+{{Moveentry/Champions|0823|Corviknight|type=Flying|type2=Steel|✔|STAB='''}}
+{{Moveentry/Champions|0841|Flapple|type=Grass|type2=Dragon|✔}}
+{{Moveentry/Champions|0863|Perrserker|type=Steel|✔}}
+{{Moveentry/Champions|0865|Sirfetch'd|type=Fighting|✔}}
+{{Moveentry/Champions|0900|Kleavor|type=Bug|type2=Rock|✔}}
+{{Moveentry/Champions|0903|Sneasler|type=Fighting|type2=Poison|✔}}
+{{Moveentry/Champions|0908|Meowscarada|type=Grass|type2=Dark|✔}}
+{{Moveentry/Champions|0914|Quaquaval|type=Water|type2=Fighting|✔}}
+{{Moveentry/Champions|0925|Maushold|type=Normal|form=All forms|✔}}
+{{Moveentry/Champions|0931|Squawkabilly|type=Normal|type2=Flying|form=All forms|✔|STAB='''}}
+{{Moveentry/Champions|0956|Espathra|type=Psychic|✔}}
+{{Moveentry/Champions|0973|Flamigo|type=Flying|type2=Fighting|✔|STAB='''}}
+{{Moveentry/Champions|0979|Annihilape|type=Fighting|type2=Ghost|−}}
+{{Moveentry/Champions|0983|Kingambit|type=Dark|type2=Steel|✔}}
+{{Moveentry/Champions|0998|Baxcalibur|type=Dragon|type2=Ice|✔}}
+{{Movefoot/Champions|Flying}}
+
+==In other games==
+===[[Pokémon GO]]===
+{{GoChargedAttack
+|id=45
+|move=Aerial Ace
+|type=Flying
+|pow=55
+|energy=33
+|duration=2.4
+|damage_window=1.9 - 2.2
+|pow_trainer=60
+|energy_trainer=45
+|users={{MSP/GO|0015|Beedrill}}{{MSP/GO|0016|Pidgey}}{{MSP/GO|0017|Pidgeotto}}{{MSP/GO|0018|Pidgeot}}{{MSP/GO|0021|Spearow}}{{MSP/GO|0022|Fearow}}{{MSP/GO|0028A|Sandslash|Alolan Form}}{{MSP/GO|0083|Farfetch'd}}{{MSP/GO|0084|Doduo}}{{MSP/GO|0085|Dodrio}}{{MSP/GO|0123|Scyther}}{{MSP/GO|0163|Hoothoot}}{{MSP/GO|0165|Ledyba}}{{MSP/GO|0166|Ledian}}{{MSP/GO|0176|Togetic}}{{MSP/GO|0178|Xatu}}{{MSP/GO|0189|Jumpluff}}{{MSP/GO|0190|Aipom}}{{MSP/GO|0193|Yanma}}{{MSP/GO|0207|Gligar}}{{MSP/GO|0215H|Sneasel|Hisuian Form}}{{MSP/GO|0225|Delibird}}{{MSP/GO|0226|Mantine}}{{MSP/GO|0252|Treecko}}{{MSP/GO|0253|Grovyle}}{{MSP/GO|0254|Sceptile}}{{MSP/GO|0276|Taillow}}{{MSP/GO|0277|Swellow}}{{MSP/GO|0290|Nincada}}{{MSP/GO|0291|Ninjask}}{{MSP/GO|0292|Shedinja}}{{MSP/GO|0333|Swablu}}{{MSP/GO|0352|Kecleon}}{{MSP/GO|0357|Tropius}}{{MSP/GO|0384|Rayquaza}}{{MSP/GO|0396|Starly}}{{MSP/GO|0397|Staravia}}{{MSP/GO|0402|Kricketune}}{{MSP/GO|0414|Mothim}}{{MSP/GO|0424|Ambipom}}{{MSP/GO|0431|Glameow}}{{MSP/GO|0432|Purugly}}{{MSP/GO|0458|Mantyke}}{{MSP/GO|0468|Togekiss}}{{MSP/GO|0469|Yanmega}}{{MSP/GO|0472|Gliscor}}{{MSP/GO|0497|Serperior}}{{MSP/GO|0519|Pidove}}{{MSP/GO|0520|Tranquill}}{{MSP/GO|0527|Woobat}}{{MSP/GO|0528|Swoobat}}{{MSP/GO|0556|Maractus}}{{MSP/GO|0570|Zorua}}{{MSP/GO|580|Ducklett}}{{MSP/GO|0587|Emolga}}{{MSP/GO|0588|Karrablast}}{{MSP/GO|0589|Escavalier}}{{MSP/GO|0627|Rufflet}}{{MSP/GO|0630|Mandibuzz}}{{MSP/GO|0656|Froakie}}{{MSP/GO|0657|Frogadier}}{{MSP/GO|658|Greninja}}{{MSP/GO|0661|Fletchling}}{{MSP/GO|0662|Fletchinder}}{{MSP/GO|0666|Vivillon}}{{MSP/GO|0701|Hawlucha}}{{MSP/GO|0724H|Decidueye|Hisuian Form}}{{MSP/GO|0731|Pikipek}}{{MSP/GO|0741|Oricorio|Baile Style}}{{MSP/GO|0741Po|Oricorio|Pom-Pom Style}}{{MSP/GO|0741Pa|Oricorio|Pa'u Style}}{{MSP/GO|0741Se|Oricorio|Sensu Style}}{{MSP/GO|0768|Golisopod}}{{MSP/GO|0798|Kartana}}{{MSP/GO|0901|Ursaluna}}{{MSP/GO|0903|Sneasler}}{{MSP/GO|0912|Quaxly}}{{MSP/GO|0913|Quaxwell}}{{MSP/GO|0914|Quaquaval}}{{MSP/GO|0940|Wattrel}}{{MSP/GO|0941|Kilowattrel}}{{MSP/GO|0962|Bombirdier}}{{MSP/GO|0973|Flamigo}}
+|snapshot_users={{MSP/GO|0235|Smeargle}}
+|updates=}}
+====Updates====
+;Gyms & Raids
+* '''July 30, 2016'''
+** '''Power''': 25 → 30
+* '''February 16, 2017'''
+** '''Power''': 30 → 55
+** '''Energy cost''': 25 → 33
+** '''Duration''': 2.9 → 2.4 seconds
+** '''Damage window''': 2 - 2.6 → 1.9 - 2.2 seconds
+
+;Trainer Battles	
+* '''September 1, 2023'''	
+** '''Energy cost''': 45 → 40
+* '''September 2, 2025'''
+** '''Power''': 55 → 60
+** '''Energy cost''': 40 → 45
+
+===[[Pokémon Masters EX]]===
+<big>'''Regular [[List of moves in Pokémon Masters EX|move]]'''</big>
+{|class="roundy expandable" style="margin:auto; background:#{{flying color}}; border:3px solid #{{flying color dark}}; text-align:center"
+|- style="background: #{{flying color light}}"
+! rowspan=2|{{color2|000|Move category|Category}}
+! rowspan=2|<small><small>Cost in<br>move-gauge slots</small></small>
+! style="width: 30px" rowspan=2|MP
+! style="{{roundytl|5px}}" colspan=5|{{color2|000|Power}} at each move level
+! rowspan=2|{{color2|000|Accuracy}}
+! style="width: 65px" rowspan=2|Target
+! style="width: 50px" rowspan=2|Effect<br>tag(s)
+! style="width: 210px" rowspan=2|Additional effect(s)
+|- style="background: #{{flying color light}}"
+! 1
+! 2
+! 3
+! 4
+! 5
+|- style="background:#fff"
+{{statustable|Physical}}
+|[[File:Move gauge slot icon.png|24px]][[File:Move gauge slot icon.png|24px]]
+|—
+|45
+|47
+|49
+|51
+|54
+|100%
+|An opponent
+|Sure Hit
+|Never misses.
+|- class="expandable"
+! colspan=12 style="background: #{{flying color light}}" | Learnset
+|- style="background: #{{flying color dark}}; color: white"
+! colspan=8 |Playable {{color2|fff|Sync pair|sync pair(s)}}
+! {{color2|fff|Type}}
+! Role
+! colspan=2 |{{color2|fff|Sync pair|Sync pair's}} related {{color2|fff|Skill (Masters)|passive skill(s)}}
+|- style="background:#fff"
+| colspan=8 |{{MastersIcon/Table|trainer=Kahili|pokemon=Mandibuzz}}
+|[[File:FlyingIC Masters.png|20px]]<br>{{t|Flying}}
+|{{MastersRoleCell|Tech}}
+| colspan=2 |{{sk|Gobsmack|9}}: Leaves the target confused when the user's attack move against it is successful.
+|- style="background:#fff"
+| colspan=8 |{{MastersIcon/Table|trainer=Nate|pokemon=Braviary}}
+|[[File:FlyingIC Masters.png|20px]]<br>{{t|Flying}}
+|{{MastersRoleCell|Physical Strike}}
+| colspan=2 |{{sk|Power Flux|3}}: The fuller the move gauge when moves are selected, the more this powers up moves.<br><small>(Applies to the user's moves only; powers up by percentage = 3 × number of the user's move-gauge slots filled when their move is chosen, max 18%)<ref name="How Power Flux works in Pokémon Masters EX">[https://docs.google.com/document/d/1f5jJSZx4vkGIle2oiVWdbwQ82fl7RqYi84jPgaWbIKE/edit#heading=h.bdk97793yim ''Pokémon Masters Damage Formula'' by StDk]</ref>]</small><hr>{{sk|Quick Combo|3}}: Has a chance (40%) of restoring one MP for the user's moves that have the quick move effect tag when its attack move is successful.
+|- style="background:#fff"
+| colspan=8 |{{MastersIcon/Table|trainer=Perrin|alt=Academy|pokemon=Noctowl}}
+|[[File:FlyingIC Masters.png|20px]]<br>{{t|Flying}}
+|{{MastersRoleCell|Sprint}}
+| colspan=2 |{{sk|Turning On the Flash!}}: Lowers the target's Defense and Speed by two stat ranks when the user's attack move against it is successful. Has a chance (30%) of making the target flinch when the user's attack move against it is successful.
+|- style="background:#fff"
+| colspan=8 |{{MastersIcon/Table|trainer=Rosa|alt=Holiday 2019|pokemon=Delibird}}
+|[[File:FlyingIC Masters.png|20px]]<br>{{t|Flying}}
+|{{MastersRoleCell|Support}}
+| colspan=2 |{{sk|Healing Hail|1}}: Restores the user's [[HP]] whenever its Pokémon takes an action during a [[Hail (weather condition)|hailstorm]].<br><small>(Healing amount = 10% of their maximum [[HP]])</small>
+|- style="background:#fff"
+| colspan=8 | [[File:VSScottie Masters.png|32px]][[File:VSBettie Masters.png|32px]][[File:MastersIcon0083.png|32px]]<br>{{sync/player|egg|Farfetch'd}}
+|[[File:FlyingIC Masters.png|20px]]<br>{{t|Flying}}
+|{{MastersRoleCell|Support}}
+| colspan=2 |—
+|- style="background:#fff"
+| colspan=8 |{{MastersIcon/Table|trainer=Skyla|pokemon=Swanna}}
+|[[File:FlyingIC Masters.png|20px]]<br>{{t|Flying}}
+|{{MastersRoleCell|Support}}
+| colspan=2 |—
+|- style="background:#fff"
+| colspan=8 |{{MastersIcon/Table|trainer=Skyla|pokemon=Unfezant|pokemonnum=0521 f}}
+|[[File:FlyingIC Masters.png|20px]]<br>{{t|Flying}}
+|{{MastersRoleCell|Physical Strike}}
+| colspan=2 |—
+|- style="background:#fff"
+| colspan=8 |{{MastersIcon/Table|trainer=Winona|pokemon=Altaria}}
+|[[File:FlyingIC Masters.png|20px]]<br>{{t|Flying}}
+|{{MastersRoleCell|Support}}
+| colspan=2 |{{sk|Feel the Breeze Up High}}: Powers up the Flying-type moves of all allied sync pairs. Increases the Physical Moves ↑ Next effect and Special Moves ↑ Next effect of all allied sync pairs by one rank when the user applies a circle to the allied field of play.
+|- style="background:#fff"
+| colspan=8 |{{MastersIcon/Table|trainer=Zinnia|pokemon=Rayquaza}}<small>Only before {{mas|Mega Evolution|Mega Evolving}}</small>
+|[[File:DragonIC Masters.png|20px]]<br>{{t|Dragon}}
+|{{MastersRoleCell|Special Strike}}
+| colspan=2 |{{sk|Weather Surge|3}}: Powers up moves when {{mas|weather}} conditions are in effect.<br><small>(Applies to the user's moves only;<br>powers up by percentage = 30%)</small>
+|}
+
+<br><big>'''{{color2|000|Sync move|Sync move(s)}}'''</big>
+{| class="roundy" style="margin:auto; background:#{{flying color}}; border:3px solid #{{flying color dark}}; text-align:center"
+|- style="background:#{{flying color light}}"
+! colspan=13 |<big>Magnificent Winds Aerial Ace</big>
+|- style="background:#{{flying color dark}}; color:white"
+! rowspan=2 |Playable<br>{{color2|fff|Sync pair|sync pair}}
+! style="width: 45px" rowspan=2 |Role
+! rowspan=2 |{{color2|fff|Move category|Category}}
+! rowspan=2 |State
+! style="{{roundytl|5px}}" colspan=5|{{color2|fff|Power}} at each move level
+! rowspan=2 |Target
+! rowspan=2 |Effect<br>tag
+! style="width: 200px" rowspan=2 |Additional effect(s)
+|- style="background: #{{flying color dark}}; color:white"
+! 1
+! 2
+! 3
+! 4
+! 5
+|- style="background:#fff"
+|rowspan="2" |{{MastersIcon/Table|trainer=Falkner|pokemon=Swellow}}
+|rowspan="2" |[[File:Masters Support.png|30px]]<br>Support
+|rowspan="2" align="center" style="background:#{{Physical color}}"|{{color2|{{Physical textcolor}}|Physical move|Physical}}
+|Default
+|rowspan="2" |250
+|rowspan="2" |262
+|rowspan="2" |275
+|rowspan="2" |287
+|rowspan="2" |300
+|rowspan="2" |An<br>opponent
+|rowspan="2" |—
+|No additional effect.
+|- style="background:#fff"
+|[[File:Masters EX star.png|32px]]<br>'''[[6★ EX]]'''
+|'''Additional Effects:</small><br>The sync buff is doubled the first time a [[sync move]] is used.'''
+|}
+<center>•Description of the additional effect from [[6★ EX]] prior to Version 2.18.5: "Additional Effects: The <u>stat increase after a [[sync move]]</u> is doubled <u>once per battle.</u>"</center>
+
+===[[Pokémon Mystery Dungeon series]]===
+{{MDMoveheader|type=flying}}
+{{MDMoveRow|game=RB|pow=10|pp=8|acc=—%|range=Front|target=Enemy|cuts=No}}
+{{MDMoveRow|game=TDS|pow=10|pp=8|acc=—%|range=Front|target=Enemy|cuts=No}}
+{{MDMoveRow|game=BSL|pow=10|pp=8|acc=—%|range=Front|target=Enemy|cuts=No}}
+{{MDMoveRow|game=GTI|pow=7|powmax=99|pp=17|ppmax=50|acc=—%|range=Front|target=Enemy|cuts=No}}
+{{MDMoveRow|game=SMD|pow=7|powmax=99|pp=13|ppmax=30|acc=—%|range=Front|target=Enemy|cuts=No}}
+{{MDMovefoot|type=flying|RB=yes|TDS=yes|BSL=yes|GTI=yes|SMD=yes|RTDX=yes}}
+
+===[[Pokémon Rumble Rush]]===
+{{RumbleRushPhysicalAttack|move=Aerial Ace|type=Flying
+|stars=3
+|pow=53.65974
+|charge=0.92
+|range=Arc (melee)
+|hits=1
+|projectiles=1
+|crit=1.5
+|effect=None}}
+
+===[[Pokémon UNITE]]===
+{{MoveUNITE/Header|move=Aerial Ace|type=Flying}}
+{{MoveUNITE|move=Aerial Ace|pokemon=Blaziken|level=1 or 3|cooldown=7.5|description=Has the user dash in the designated direction, slashing in front of itself and dealing damage to opposing Pokémon it hits. When the user hits an opposing Pokémon with this move, for a short time, this move can be used again once only.}}
+{{MoveUNITE|move=Aerial Ace|pokemon=Leafeon|level=6|cooldown=5|description=Has the user move with speed and slash, dealing damage to opposing Pokémon it hits. The user's next basic attack after using this move deals increased damage. A maximum of two uses can be kept in reserve for this move.|upgradelevel=12|upgrade=Decreases the time it takes to store a use of this move.}}
+{{MoveUNITE|move=Aerial Ace|pokemon=Talonflame|level=5|cooldown=5|description=Has the user fly at the designated opposing Pokémon, dealing damage. When this move hits, it restores a certain amount of the user's HP. Also makes the user's next basic attack a boosted attack.|upgradelevel=11|upgrade=Increases damage dealt by this move.}}
+{{MoveUNITE/Footer}}
+
+===Description===
+{{movedesc|Flying}}
+{{movedescentry|{{gameabbrevmd|RB}}|Inflicts damage on the target. It never misses. <small>(move)</small><br>It inflicts damage on the target. It never misses. <small>(TM)</small>}}
+{{movedescentry|{{gameabbrevmd|TDS}}|Inflicts damage on the target. It never misses.}}
+{{movedescentry|{{gameabbrevmd|BSL}}|{{tt|てきポケモンに ダメージをあたえる かならず めいちゅうする|Inflicts damage on the target. It never misses}}}}
+{{movedescentry|{{gameabbrevmd|GTI}}<br>{{gameabbrevmd|SMD}}<br>{{gameabbrevmd|RTDX}}|It damages an enemy. It never misses.}}
+|}
+|}
+
+==In animation==
+===Pokémon animated series===
+{{moveanime|type=flying|exp=yes|gen=The user confounds the target with speed, then attacks.|image1=Ash Unfezant Aerial Ace.png|image1p=Unfezant|image2=Kiawe Charizard Aerial Ace.png|image2p=Charizard|image3=Winona Swellow Aerial Ace.png|image3p=Swellow|image4=Roy Mega Lucario Z Aerial Ace.png|image4p=Mega Lucario Z}}
+{{movep|type=flying|ms=0277|pkmn=Swellow|method=Swellow flies at the opponent and flips in the air. It then becomes engulfed in streaks of white light and flies into the opponent, disappearing before hitting it.}}
+{{movemid|type=flying|user=Winona|user1=Winona's Swellow|startcode=AG085|startname=Sky High Gym Battle!|notes=Debut}}
+{{movemid|type=flying|user=Ash's Swellow|startcode=AG091|startname=Lessons in Lilycove}}
+{{movep|type=flying|ms=0017|pkmn=Pidgeotto|method=Pidgeotto flies at the opponent and flips in the air. It then becomes engulfed in streaks of white light and flies into the opponent, disappearing before hitting it.}}
+{{movemid|type=flying|user=Vladimir|user1=Vladimir's Pidgeotto|startcode=AG090|startname=Pokéblock, Stock, and Berry}}
+{{movep|type=flying|ms=0334|pkmn=Altaria|method=Altaria disappears, then reappears behind the opponent.}}
+{{movemid|type=flying|user=Drake|user1=Drake's Altaria|startcode=AG101|startname=Vanity Affair}}
+{{movep|type=flying|ms=0059|pkmn=Arcanine|method=Arcanine runs at the opponent and its body becomes surrounded in white streaks of energy. It then jumps into the air and tackles the opponent.}}
+{{movemid|type=flying|user=Tucker|user1=Tucker's Arcanine|startcode=AG153|startname=Tactics Theatrics!!}}
+{{movep|type=flying|ms=0275|pkmn=Shiftry|method=Shiftry jumps at the opponent and its body becomes surrounded by white streaks of energy. It then flies into the opponent. While its body is surrounded by the white streaks of energy, Shiftry can fly through the air.}}
+{{movemid|type=flying|user=Angela|user1=Angela's Shiftry|startcode=AG156|startname=From Cradle to Save!}}
+{{movep|type=flying|ms=0018|pkmn=Pidgeot|method=Pidgeot flies at the opponent and its body becomes surrounded by white streaks of energy. It then slams into the opponent.}}
+{{movemid|type=flying|user=Solidad|user1=Solidad's Pidgeot|startcode=AG182|startname=Channeling the Battle Zone!}}
+{{movep|type=flying|ms=0291|pkmn=Ninjask|method=Ninjask's body glows white and it slams into the opponent.}}
+{{movemid|type=flying|user=Brandon (anime)|user1=Brandon's Ninjask|startcode=AG190|startname=Pace - The Final Frontier!}}
+{{movep|type=flying|ms=0396|pkmn=Starly|method=Starly dives at the opponent and white streaks of energy surround its body. Starly then tackles the opponent.}}
+{{movemid|type=flying|user=Paul|user1=Paul's Starly|startcode=DP003|startname=When Pokémon Worlds Collide!}}
+{{movemid|type=flying|user=Ash's Starly|startcode=DP013|startname=A Staravia is Born!}}
+{{movep|type=flying|ms=0397|pkmn=Staravia|method=Staravia flies at the opponent and its body becomes surrounded by white streaks of energy. It then slams into the opponent.}}
+{{movemid|type=flying|user=Ash's Staravia|startcode=DP013|startname=A Staravia is Born!}}
+{{movep|type=flying|ms=0278|pkmn=Wingull|method=Wingull's body becomes surrounded by white streaks and it flies into the opponent.}}
+{{movemid|type=flying|user=Holly|user1=Holly's Wingull|startcode=DP050|startname=Tag! We're It...!}}
+{{movep|type=flying|ms=0267|pkmn=Beautifly|method=Beautifly flies into the air and does a flip. Then, its body becomes surrounded in white streaks of energy and it slams into the opponent.}}
+{{movemid|type=flying|user=May's Beautifly|startcode=DP079|startname=Strategy With a Smile!}}
+{{movep|type=flying|ms=0430|pkmn=Honchkrow|method=Honchkrow's body becomes surrounded by white streaks of energy and it flies down and slams into the opponent.}}
+{{movemid|type=flying|user=Paul's Honchkrow|startcode=DP100|startname=Aiding the Enemy!}}
+{{movep|type=flying|ms=0444|pkmn=Gabite|method=Gabite's body becomes surrounded by white streaks of energy and it flies into the opponent multiple times.}}
+{{movemid|type=flying|user=Ursula's Gabite|startcode=DP114|startname=Another One Gabites the Dust!}}
+{{movep|type=flying|ms=0398|pkmn=Staraptor|method=Staraptor flies at the opponent and back-flips in the air, then dives down at the opponent, with its body becoming surrounded by white streaks of energy. It then slams into the opponent.}}
+{{movemid|type=flying|user=Ash's Staraptor|startcode=DP127|startname=Sliding Into Seventh!}}
+{{movemid|type=flying|user=Narissa|user1=Narissa's Ditto One in the form of Staraptor|startcode=DP173|startname=Dealing With a Fierce Double Ditto Drama!|notes=Used via {{mcolor|Transform|000}}}}
+{{movemid|type=flying|user=Narissa|user1=Narissa's Ditto Two in the form of Staraptor|startcode=DP173|startname=Dealing With a Fierce Double Ditto Drama!|notes=Used via {{mcolor|Transform|000}}}}
+{{movep|type=flying|ms=0470|pkmn=Leafeon|method=Leafeon's body becomes surrounded by white streaks of energy and it slams into the opponent. As it is surrounded by white streaks of energy, Leafeon flies through the air.}}
+{{movemid|type=flying|user=Zoey|user1=Zoey's Leafeon|startcode=DP176|startname=Coming Full - Festival Circle!}}
+{{movep|type=flying|ms=0156|pkmn=Quilava|method=Quilava ignites the flames on its head and back and it jumps into the air. Its body then becomes surrounded by white streaks of energy and it slams into the opponent. As the white streaks surround its body, Quilava can fly through the air.}}
+{{movemid|type=flying|user=Ash's Quilava|startcode=DP183|startname=League Unleashed!}}
+{{movep|type=flying|ms=0520|pkmn=Tranquill|method=Tranquill dives down at the opponent and flaps its wings once. Once it does, it moves so fast it becomes a blur and it slams into the opponent twice.}}
+{{movemid|type=flying|user=Trip|user1=Trip's Tranquill|startcode=BW010|startname=A Rival Battle for Club Champ!}}
+{{movemid|type=flying|user=Dino|user1=Dino's Tranquill|startcode=BW041|startname=The Club Battle Hearts of Fury: Emolga Versus Sawk!}}
+{{movep|type=flying|ms=0587|pkmn=Emolga|method=Emolga flies into the air, then dives down towards the ground and shoots at the opponent, moving so fast that it becomes a blur. It then slams into the opponent two or more times.}}
+{{movemid|type=flying|user=Elesa|user1=Elesa's Emolga|startcode=BW050|startname=Dazzling the Nimbasa Gym!}}
+{{movep|type=flying|ms=0521|pkmn=Unfezant|method=Unfezant dives down at the opponent and flaps its wings once. Once it does, it moves so fast it becomes a blur and it slams into the opponent. Sometimes, Unfezant becomes outlined in white.}}
+{{movemid|type=flying|user=Skyla|user1=Skyla's Unfezant|startcode=BW068|startname=An Amazing Aerial Battle!}}
+{{movep|type=flying|ms=0521F|pkmn=Unfezant|method=Unfezant dives down at the opponent and flaps its wings once. Once it does, it moves so fast it becomes a blur and it slams into the opponent. Sometimes, Unfezant becomes outlined in white.}}
+{{movemid|type=flying|user=Ash's Unfezant|startcode=BW068|startname=An Amazing Aerial Battle!}}
+{{movep|type=flying|ms=0614|pkmn=Beartic|method=Beartic jumps up with a high burst of speed with a clear aura around it and hits the opponent. Beartic sometimes will charge forward with a high burst of speed with a clear aura around it and hit the opponent twice.}}
+{{movemid|type=flying|user=Brycen|user1=Brycen's Beartic|startcode=BW079|startname=Caution: Icy Battle Conditions!}}
+{{movep|type=flying|ms=0628|pkmn=Braviary|method=Braviary dives down at the opponent and flaps his wings once. Once he does, he moves so fast that he becomes a blur and he slams into the opponent.}}
+{{movemid|type=flying|user=Soren and Rocko|user1=Soren's Braviary|startcode=BW099|startname=A Surface to Air Tag Battle Team!}}
+{{movep|type=flying|ms=0553|pkmn=Krookodile|method=Krookodile jumps up with a high burst of speed with a clear aura around it and hits the opponent. Krookodile sometimes will charge forward with a high burst of speed with a clear aura around it and hit the opponent twice.}}
+{{movemid|type=flying|user=Ash's Krookodile|startcode=BW106|startname=Strong Strategy Steals the Show!}}
+{{movep|type=flying|ms=0657|pkmn=Frogadier|method=Frogadier jumps up with a high burst and dives on the opponent with a blue punch. It can follow up the attack with a series of kicks. Sometimes, Frogadier's arms turn into long blue knives and repeatedly slashes the opponent with them.}}
+{{movemid|type=flying|user=Ash's Frogadier|startcode=XY052|startname=A Stealthy Challenge!}}
+{{movep|type=flying|ms=0658A|pkmn=Greninja|method=Ash-Greninja's arms or legs glow light blue and it hits its opponent with them.}}
+{{movemid|type=flying|user=Ash's Greninja|startcode=XY102|startname=Meeting at Terminus Cave!}}
+{{movep|type=flying|ms=0658|pkmn=Greninja|method=Greninja's arms or legs glow light blue and it hits its opponent with them. It may also use the light-blue glow on its hands to create an "X" shaped energy slash that is also light blue and sends the slash towards its opponent.}}
+{{movemid|type=flying|user=Ash's Greninja|startcode=XY103|startname=A Cellular Connection!}}
+{{movep|type=flying|ms=0006|pkmn=Charizard|method=Charizard flies towards the opponent at a great speed, with white streaks of energy surrounding its body.}}
+{{movemid|type=flying|user=Kiawe's Charizard|startcode=SM107|startname=Run, Heroes, Run!}}
+{{movep|type=flying|ms=0015|pkmn=Beedrill|method=Beedrill flies towards the opponent with its stingers facing forward at a great speed, with white streaks surrounding its body.}}
+{{movemid|type=flying|user=Goh's Beedrill|startcode=JN030|startname=Betrayed, Bothered, and Beleaguered!}}
+{{movep|type=flying|ms=0214|pkmn=Heracross|method=Heracross's horn glows white with an outlined light blue glow and it swipes the opponent with it.}}
+{{movemid|type=flying|user=Goh's Heracross|startcode=JN033|startname=Trade, Borrow, and Steal!}}
+{{movep|type=flying|ms=0502|pkmn=Dewott|method=Dewott's fists glow light blue and it hits the opponent with them.}}
+{{movemid|type=flying|user=Ann|user1=Ann's Dewott|startcode=HZ046|startname=Welcome to Naranja Academy!}}
+{{movep|type=flying|ms=0178|pkmn=Xatu|method=Xatu's wings glow light blue and it hits the opponent with them.}}
+{{movemid|type=flying|user=Chalce|user1=Chalce's Xatu|startcode=HZ120|startname=Dot and Penny's Top-Secret Mission!}}
+{{movep|type=flying|ms=0448MZ|pkmn=Lucario|method=Mega Lucario Z's fists or legs glow light blue and it hits the opponent with them.}}
+{{movebtm|type=flying|user=Roy's Lucario|startcode=HZ132|startname=Lucario's Challenge!}}
+
+===Pokémon Evolutions===
+{{moveanime|type=flying|exp=yes|gen=The user is engulfed by light and hits the opponent.|image1=Barry Staraptor Aerial Ace Evolutions.png|image1p=Staraptor}}
+{{movep|type=flying|ms=0398|pkmn=Staraptor|method=Staraptor flies at the opponent and back-flips in the air, then dives down at the opponent, its body becoming surrounded by white streaks. It then slams into the opponent.}}
+{{movebtm|type=flying|user=Barry (game)|user1=Barry's Staraptor|startcode=PE05|startname=The Rival|notes=Debut}}
+
+==In the manga==
+===Ash & Pikachu===
+{{movemanga|type=flying|exp=yes|gen=The user confounds the target with speed, then attacks.|image1=Ash Swellow Aerial Ace AP.png|image1p=Swellow}}
+{{movep|type=flying|ms=277|pkmn=Swellow|method=Swellow charges forward in the air and flies down into the opponent.}}
+{{movebtmManga|type=flying|user=Ash's Swellow|startcode=SP29|startname=Battle Till The End! Drake, One Of The Elite Four!!|notes=Debut}}
+
+===Be the Best! Pokémon B+W===
+{{movemanga|type=flying|exp=yes|gen=The user confounds the target with speed, then attacks.|image1=Pokémon Ranger Swanna Aerial Ace PBW.png|image1p=Swanna}}
+{{movep|type=flying|ms=581|pkmn=Swanna|method=Swanna charges at the opponent.}}
+{{movebtmManga|type=flying|user=Pokémon Ranger (Trainer class)|user1=A Pokémon Ranger's Swanna|startcode=PBW3|startname=The Battle for More Friends!|notes=Debut}}
+
+===Pokémon Adventures===
+{{movemanga|type=flying|exp=yes|gen=The user confounds the target with speed, then attacks.|image1=Norman Vigoroth Aerial Ace Adventures.png|image1p=Vigoroth|image2=Rono Troppy Aerial Ace.png|image2p=Lairon and Tropius|image3=Brav Aerial Ace.png|image3p=Braviary|image4=Elesa Emolga Aerial Ace Adventures.png|image4p=Emolga}}
+{{movep|type=flying|ms=288|pkmn=Vigoroth|method=Vigoroth charges at the opponent and delivers multiple slashes with its claws.}}
+{{movemid|type=flying|user=Norman (Adventures)|user1=Norman's Vigoroth|startcode=PS186|startname=Brushing Past Breloom|notes=Debut}}
+{{movep|type=flying|ms=305|pkmn=Lairon|method=Lairon lunges at the opponent and slashes it with its claws.}}
+{{movemid|type=flying|user=Rono|user1=Sapphire's Rono|startcode=PS231|startname=Master Class with Masquerain}}
+{{movep|type=flying|ms=357|pkmn=Tropius|method=Tropius charges at the opponent and smashes it with its neck.}}
+{{movemid|type=flying|user=Troppy|user1=Sapphire's Troppy|startcode=PS231|startname=Master Class with Masquerain}}
+{{movep|type=flying|ms=628|pkmn=Braviary|method=Braviary flies at the opponent and strikes it with one of his wings, or Braviary flies up into the sky and flies down into the opponent.}}
+{{movemid|type=flying|user=Brav|user1=Black's Brav|startcode=PS464|startname=Black's First Trainer Battle}}
+{{movep|type=flying|ms=587|pkmn=Emolga|method=Emolga charges at the opponent and strikes it with its arms.}}
+{{movemid|type=flying|user=Elesa|user1=Elesa's Emolga|startcode=PS484|startname=Battle on a Roller Coaster}}
+{{movep|type=flying|ms=891|pkmn=Kubfu|method=Kubfu lunges at the opponent and slashes it with its claws.}}
+{{movebtmManga|type=flying|user=Mustard's Kubfu|startcode=PASS37|startname=Crackle!! Retrieve the Sword & Shield}}
+
+* In ''[[PS357|Magnificent Meditite & Really Riolu II]]'', {{adv|Platinum}} told {{adv|Pearl}}'s {{p|Chatot}}, [[Chatler]], to use Aerial Ace, but the move was executed off-panel.
+
+==In other generations==
+===Core series games===
+{{Movegen
+|type=Flying
+|genIII=Aerial Ace III
+|genIV=Aerial Ace IV
+|BW=Aerial Ace BW
+|B2W2=Aerial Ace B2W2
+}}
+{{Movegen
+|type=Flying
+|genVI=Aerial Ace VI
+|genVII=Aerial Ace VII
+|genVII2=Aerial Ace VII 2
+|genVIII=Aerial Ace VIII
+|LA=Aerial Ace LA
+}}
+{{Movegen
+|type=Flying
+|ZA=Aerial Ace ZA
+}}
+
+===Side series games===
+{{Movegen
+|type=Flying
+|Colo=Aerial Ace Colo
+|XD=Aerial Ace XD
+|PBR=Aerial Ace PBR
+|Champs=Aerial Ace Champs
+}}
+
+===Spin-off series games===
+{{Movegen
+|type=Flying
+|PMDRB=Aerial Ace PMD RB
+|PMDTDS=Aerial Ace PMD TDS
+|PMDGTI=Aerial Ace PMD GTI
+|PSMD=Aerial Ace PSMD
+}}
+{{Movegen
+|type=Flying
+|Masters=Aerial Ace Masters
+}}
+
+==Trivia==
+* This move is based on and named after {{wp|Sasaki Kojirō}}'s "{{wp|Sasaki Kojirō#Swallow cut|Turning Swallow Cut}}" sword technique, so named due to its resemblance to the motion of a swallow's tail in flight, and is usually construed as a quick upward slash followed by a second one down the same direction, same as the move's animation.
+
+==In other languages==
+{{Langtable|color={{flying color}}|bordercolor={{flying color light}}
+|ca=Cop Aeri
+|zh_yue=燕返 ''{{tt|Yinfáan|Swallow Return}}'' {{tt|*|Games}}<br>迴轉攻 ''{{tt|Wùihjyúngūng|Revolving Attack}}'' {{tt|*|Animated series, Adventures}}
+|zh_cmn=燕返 ''{{tt|Yànfǎn|Swallow Return}}'' {{tt|*|Games}}<br>迴轉攻 / 回转攻 ''{{tt|Huízhuǎngōng|Revolving Attack}}'' {{tt|*|Animated series, Adventures}}
+|cs=Vzdušné eso
+|da=Flyveres
+|nl=Luchttroef
+|fi=Taivasässä
+|fr=Aéropique
+|de=Aero-Ass
+|el=Εναέριος Ελιγμός ''Enaérios Eligmós''
+|hi=एरियल एस ''Aerial Ace'' {{tt|*|Pokémon GO}}<br>हवाई हमला  ''{{tt|Havaee Hamla|Air Assault}}''
+|id=Jungkiran Walet
+|it=Aeroassalto
+|ko=제비반환 ''{{tt|Jebibanhwan|Swallow Return}}''
+|pl=Powietrzny As
+|pt_br=Ás dos Ares (games, [[BW103]]–present, TCG, manga)<br>Golpe Aéreo ([[AG085]]–[[AG100]], [[AG111]], [[AG168]]–[[BW099]])<br>'''Other names:''' <small>Ás Aéreo ([[AG129]], [[AG131]]–[[AG164]]), Ataque Aéreo ([[AG101]], [[AG130]])</small>
+|pt_eu=Perícia Aérea ([[DP003]]–present)<br>Ás Aéreo ([[AG085]]–[[AG184]])
+|ro=As de Aer<br>Asul Atmosferic
+|ru=Высший Пилотаж ''{{tt|Vysshiy Pilotazh|Supreme Aerobatics}}'' {{tt|*|Pokémon GO, Pokémon.com}}<br>Воздушный Ас ''{{tt|Vozdushnyy As|Aerial Ace}}''
+|sr=Vazdušni As
+|es_la=As Aéreo (games, [[AG090]]–[[DP133]], [[BW010]]–present)<br>Golpe Aéreo ([[DP170]]–[[DP191]])<!--<br>Ataque Aéreo ([[AG182]])<br>As Elevado ([[AG085]])-->
+|es_eu=Golpe Aéreo
+|sv=Luftangrepp
+|th=คมมีดบูมเมอแรง ''{{tt|Khommit Boomerang|Boomerang Blade}}''
+|tr=Havaların Hakimi{{tt|*|Pokémon GO}}<br>Hava Saldırısı
+|vi=Phản Đòn Trên Không{{tt|*|Animated series & Adventures Vol.43 onwards}}<br>Nhát Chém Đuôi Én{{tt|*|Adventures Vol.18 & 19}}
+}}
+{{-}}
+
+<big>'''Spin-off series games'''</big>
+
+'''[[Pokémon Masters EX]]'''
+
+''Magnificent Winds Aerial Ace''
+{{langtable
+|color={{flying color}}|bordercolor={{flying color dark}}
+|ja=大空を舞う華麗なる つばめがえし ''{{tt|Ōzora o Mau Kareinaru Tsubamegaeshi|Magnificent Flight Aerial Ace}}''
+|zh_cmn=空中飛舞華麗燦爛之 燕返 ''{{tt|Kōngzhōng Fēiwǔ Huálì Cànlàn zhī Yànfǎn|Magnificent Flight Aerial Ace}}''
+|fr=Sur les ailes du vent ! Aéropique !
+|de=Aero-Ass des Auftriebs
+|ko=파란 하늘을 화려하게 나는 제비반환 ''{{tt|Paran Haneureul Hwaryeohage Naneun Jebibanhwan|Magnificent Flight in the Blue Sky Aerial Ace}}''
+|it=Aeroassalto dai volteggi eleganti
+|es=Golpe Aéreo de Gracilidad Sublime
+}}
+{{-}}
+
+{{Swift|Flying}}
+{{Generation III TMs}}
+{{Generation IV TMs}}
+{{Generation V TMs}}
+{{Generation VI TMs}}
+{{Generation VII TMs}}
+{{Generation VIII TMs}}
+{{Generation IX TMs}}
+{{Project Moves and Abilities notice}}
+
+[[Category:Slicing moves]]
+[[Category:Moves usable in Pokémon Sword and Shield]]
+[[Category:Moves in Pokémon Legends: Arceus]]
+[[Category:Moves usable in Pokémon Scarlet and Violet]]
+[[Category:Moves in Pokémon Legends: Z-A]]
+
+[[de:Aero-Ass]]
+[[es:As Aéreo/Golpe Aéreo]]
+[[fr:Aéropique]]
+[[it:Aeroassalto]]
+[[ja:つばめがえし]]
+[[zh:燕返（招式）]]

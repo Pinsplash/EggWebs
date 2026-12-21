@@ -8,19 +8,22 @@ const g_Tests =
 		//legal tests
 		//basic
 		["Chikorita", GAME_HEARTGOLD_SOULSILVER, ["Grass Knot", "Leech Seed"], ["Smeargle\nSketch", "Smeargle\nSketch", "Seedot\nBy TM", "Chikorita\nBy TM"], []],
-		["Mismagius", GAME_HEARTGOLD_SOULSILVER, ["Hidden Power", "Shadow Ball", "Thunderbolt"],
+		//electabuzz should be allowed in the hidden power chain because elekid can't breed
+		["Misdreavus", GAME_HEARTGOLD_SOULSILVER, ["Hidden Power", "Shadow Ball", "Thunderbolt"],
 			["Meditite\nLevel 15", "Electabuzz\nBy universal TM\nLearned as Elekid",
 				"Electabuzz\nLevel 43", "Buneary\nBy TM", "Snubbull\nBy TM", "Castform\nBy TM", "Gastly\nBy TM",
-				"Gastly\nLevel 29", "Mismagius\nLevel 37\nLearned as Misdreavus"],
+				"Gastly\nLevel 29", "Misdreavus\nLevel 37"],
 			["Smeargle"]],
 		//tests understanding breeding with ditto
 		["Hitmontop", GAME_EMERALD, ["High Jump Kick", "Mach Punch"], ["Hitmonchan\nLevel 20", "Hitmonlee\nEgg move\nLearned as Tyrogue", "Hitmonlee\nLevel 26", "Hitmontop\nEgg move\nLearned as Tyrogue"], []],
 		//tests that egg group redundancy check correctly identifies when not to apply
-		["Weezing", GAME_EMERALD, ["Pain Split", "Will-O-Wisp"], ["Misdreavus\nLevel 37", "Duskull\nEgg move", "Duskull\nLevel 38", "Weezing\nEgg move\nLearned as Koffing"], []],
+		["Koffing", GAME_EMERALD, ["Pain Split", "Will-O-Wisp"], ["Misdreavus\nLevel 37", "Duskull\nEgg move", "Duskull\nLevel 38", "Koffing\nEgg move"], []],
 		//tests understanding evolution to help with breeding (important part is "learned as Togepi")
 		["Chatot", GAME_HEARTGOLD_SOULSILVER, ["Nasty Plot", "Encore"], ["Plusle\nLevel 51", "Togetic\nEgg move\nLearned as Togepi", "Togetic\nLevel 19", "Chatot\nEgg move"], []],
 		//tests multiple moves coming from the same ancestor
 		["Delibird", GAME_BLACK2_WHITE2, ["Ice Beam", "Ice Shard", "Rapid Spin", "Toxic"], ["Smeargle\nSketch", "Smeargle\nSketch", "Smeargle\nSketch", "Smeargle\nSketch", "Delibird\nBy TM"], []],
+		//base form enforcement: 2nd pokemon should be psyduck, NOT golduck. golduck can't hatch from an egg.
+		["Totodile", GAME_HEARTGOLD_SOULSILVER, ["Aerial Ace", "Aqua Jet"], ["Farfetch'd\nLevel 13", "Psyduck\nBy TM", "Golduck\nLevel 1", "Totodile\nEgg move"], ["Kabuto", "Wingull"]],
 
 		//illegal tests
 		//basic
@@ -28,19 +31,16 @@ const g_Tests =
 		["Tropius", GAME_BLACK2_WHITE2, ["Leaf Blade", "Curse"], [], []],//Manual result: "Nothing"
 		//tests correct understanding of legality in consideration to generation transfer
 		["Paras", GAME_BLACK2_WHITE2, ["Bullet Seed", "Leech Seed"], [], []],//Manual result: "Illegal move combination: No game where hatching Paras is possible."
-		["Shiftry", GAME_OMEGA_RUBY_ALPHA_SAPPHIRE, ["Sucker Punch", "Leaf Blade"], [], []],//Manual result: "Illegal move combination: No game where hatching Shiftry is possible."
 		//all egg moves have to be hatched on one species
-		["Blissey", GAME_ULTRASUN_ULTRAMOON, ["Charm", "Seismic Toss"], [], []],//Manual result: "Illegal move combination: No game where all desired moves can be hatched onto the same species."
+		["Chansey", GAME_ULTRASUN_ULTRAMOON, ["Charm", "Seismic Toss"], [], []],//Manual result: "Illegal move combination: No game where all desired moves can be hatched onto the same species."
 		//tests understanding that some methods of learning a move (eg event) are sometimes unsuitable for the top ancestor of a chain, since other chains will target that learner
-		["Azumarill", GAME_BLACK2_WHITE2, ["Belly Drum", "Aqua Jet"], [], []],//Manual result: "Nothing"
+		["Marill", GAME_BLACK2_WHITE2, ["Belly Drum", "Aqua Jet"], [], []],//Manual result: "Nothing"
 
 		//combo mode off for all below (it turns off forever once there is a test with a move list with only one move)
-		//tests alternate parents
-		["Nidoqueen", GAME_ULTRASUN_ULTRAMOON, ["Charm"], ["Eevee\nLevel 29", "Nidoqueen\nEgg move\nLearned as Nidoran F"], []],
 		//because we sort learners by if they're evolved or not, we expect dewpider here. otherwise we'd expect mothim.
 		["Volbeat", GAME_ULTRASUN_ULTRAMOON, ["Lunge"], ["Dewpider\nLevel 37", "Volbeat\nEgg move"], []],
 		//tests understanding of forms
-		//both kantonian and alolan sandslash should findable, only kantonian form should give body slam, and only alolan form should give icicle crash
+		//both kantonian and alolan sandslash should be findable, only kantonian form should give body slam, and only alolan form should give icicle crash
 		["Swinub", GAME_ULTRASUN_ULTRAMOON, ["Body Slam", "Icicle Crash"], ["Sandshrew\nTutor\nin FRLG", "Swinub\nEgg move", "Sandslash\nAlolan\nLevel 1", "Swinub\nEgg move"],
 			["Smeargle", "Dunsparce", "Torkoal", "Spheal", "Sealeo", "Walrein", "Purugly", "Chespin", "Quilladin", "Chesnaught", "Pancham", "Pangoro", "Rattata", "Raticate", "Ekans", "Arbok", "Pikachu", "Raichu"]],
 		//tests learning accurate to game level (as opposed to generation level)

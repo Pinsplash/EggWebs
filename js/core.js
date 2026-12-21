@@ -38,6 +38,7 @@ const LearnInstance = Struct("LearnLevel", "LearnMethod", "LearnsInGame", "Origi
 
 //Container for data about a species learning a move
 //Form: Self-explanatory
+//Form: FormData structure
 //MoveName: Self-explanatory
 //LearnMonInfo: SpeciesInfo structure
 //Instances: List of LearnInstance structs
@@ -60,8 +61,8 @@ const FormData = Struct("FormName", "FormGenderRatio");
 
 //Evolution data
 //EvoOffset: Offset from my position in MonData to reach the evolved species
-//EvoForm: Form of evolved species I can become
-//RequiredForm: Form I must be to evolve into the new species and form
+//EvoForm: FormData of evolved species I can become
+//RequiredForm: FormData I must be to evolve into the new species and form
 const EvolveData = Struct("EvoOffset", "EvoForm", "RequiredForm");
 
 //gender ratios
@@ -156,6 +157,7 @@ const FATHER_FORCED_TOP_LEVEL = 23;
 const FATHER_GEN_PAST_MAX = 24;
 const CHILD_GEN_PAST_MAX = 25;
 const CHILD_LEVEL_ABOVE_MAX = 26;
+const CHILD_NOT_HATCHABLE = 27;
 
 const g_Games =
 	[
@@ -187,6 +189,47 @@ const AltParents =
 		//nidorina and nidoqueen are NED, so their mother must be nidoran f
 		"Nidorina", "Nidoran F",
 		"Nidoqueen", "Nidoran F"
+	];
+
+//pokemon who can hatch from an egg in addition to their base form
+//all of these pokemon had their lower form introduced in a generation later than their own.
+//in generations where those lower stages don't exist, these pokemon are the base form.
+const ExtraHatchables =
+	[
+		"Marill",
+		"Wobbuffet",
+		"Roselia",
+		"Chimecho",
+		"Sudowoodo",
+		"Mr. Mime",
+		"Chansey",
+		"Snorlax",
+		"Mantine"
+	];
+//these pokemon should be allowed (even outside of top-level) in chains even though they have a lower stage, because that species can't breed
+const EvolvedBreeders =
+	[
+		"Pikachu",
+		"Clefairy",
+		"Jigglypuff",
+		"Togetic",
+		"Hitmonlee",
+		"Hitmonchan",
+		"Hitmontop",
+		"Jynx",
+		"Electabuzz",
+		"Magmar",
+		"Marill",
+		"Wobbuffet",
+		"Roselia",
+		"Chimecho",
+		"Sudowoodo",
+		"Mr. Mime",
+		"Chansey",
+		"Snorlax",
+		"Lucario",
+		"Mantine",
+		"Toxtricity"
 	];
 
 let g_TargetSpecies = "";
