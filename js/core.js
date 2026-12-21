@@ -37,7 +37,6 @@ const GameData = Struct("UIName", "GenerationNum", "Acronym", "GameNum", "GameIs
 const LearnInstance = Struct("LearnLevel", "LearnMethod", "LearnsInGame", "OriginalLearn", "TMOfInterest", "EraseMe", "UserRejected", "LearnID");
 
 //Container for data about a species learning a move
-//Form: Self-explanatory
 //Form: FormData structure
 //MoveName: Self-explanatory
 //LearnMonInfo: SpeciesInfo structure
