@@ -594,6 +594,7 @@ function IterateGameCombo(GameInCombo, ComboNum)
 
 function ParseGameAnnotations()
 {
+	console.log("ParseGameAnnotations");
 	//sup
 	for (let iLearn = 0; iLearn < g_MoveLearners.length; iLearn++)
 	{
@@ -674,6 +675,7 @@ function ParseGameAnnotations()
 //we want each level to be its own data point
 function SplitMultiLevelLearns()
 {
+	console.log("SplitMultiLevelLearns");
 	for (let iLearner = 0; iLearner < g_MoveLearners.length; iLearner++)
 	{
 		let Learner = g_MoveLearners[iLearner];

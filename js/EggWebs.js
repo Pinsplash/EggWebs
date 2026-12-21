@@ -321,6 +321,7 @@ function GetFormByName(Info, FormName)
 
 async function ProcessFiles(Files)
 {
+	console.log("ProcessFiles");
 	for (let iFile = 0; iFile < Files.length; iFile++)
 	{
 		//if (Files.length > 1) console.log(iFile + "/" + Files.length + " " + Files[iFile]);
@@ -346,6 +347,7 @@ async function ProcessFiles(Files)
 //however there are cases where the target mon can't learn the move by TM, but can learn it by levelup or egg, so we'd have to teach it to someone else first
 function FindTMsOfInterest()
 {
+	console.log("FindTMsOfInterest");
 	for (let iLearner = 0; iLearner < g_MoveLearners.length; iLearner++)
 	{
 		let Learner = g_MoveLearners[iLearner];
@@ -382,6 +384,7 @@ function FindTMsOfInterest()
 
 function PreSearch()
 {
+	console.log("PreSearch");
 	for (let iLearner = 0; iLearner < g_MoveLearners.length; iLearner++)
 	{
 		let Learner = g_MoveLearners[iLearner];
@@ -638,6 +641,7 @@ function GetAnyHatchableInstance(Learner)
 
 function GenerateUniversalTMLearns(Game)
 {
+	console.log("GenerateUniversalTMLearns");
 	//get list of universal TMs that user cares about
 	let TMNames = [];
 	//search the target moves
@@ -679,6 +683,7 @@ function GenerateUniversalTMLearns(Game)
 
 function GenerateAltParentLearns(Game)
 {
+	console.log("GenerateAltParentLearns");
 	for (let iGame = 0; iGame < Game["GameNum"]; iGame++)
 	{
 		let MonData = GetGeneration(Game)["MonData"];
@@ -704,6 +709,7 @@ function GenerateAltParentLearns(Game)
 
 function GenerateMovelessLearns(Game)
 {
+	console.log("GenerateMovelessLearns");
 	for (let iInfo = 0; iInfo < GetGeneration(Game)["MonData"].length; iInfo++)
 		MakeMovelessLearn("N/A", iInfo, Game);
 }
@@ -739,6 +745,7 @@ function CopyLearnsToNewSpecies(OldLearner, TargetSpecies, TargetForm)
 
 function GenerateSketchLearns()
 {
+	console.log("GenerateSketchLearns");
 	//for every allowed game and every move we want
 	for (let iToLearn = 0; iToLearn < g_MovesToLearn.length; iToLearn++)
 	{
@@ -794,6 +801,7 @@ function MakeSmeargleLearn(WantedMoveName, Game)
 //we cannot depend on EW to suggest something like Oddish -> Gloom -> Bellossom. ValidateMatchup would throw this out.
 function CreatePriorEvolutionLearns()
 {
+	console.log("CreatePriorEvolutionLearns");
 	//in MonData we order pokemon by evolution family, then order families by the member with the lowest national dex number.
 	//bulbapedia orders learners by method, then orders within methods by national dex number. we parse them into g_MoveLearners in that same order,
 	//and g_MoveLearners is the main list this task iterates in. this means a pre-evo could come after its evolution in g_MoveLearners,
@@ -835,6 +843,7 @@ function CreatePriorEvolutionLearns()
 
 function ExcludeFromGivenList(ExcludeList)
 {
+	console.log("ExcludeFromGivenList");
 	for (let iLearn = 0; iLearn < g_MoveLearners.length; iLearn++)
 	{
 		let Learner = g_MoveLearners[iLearn];
@@ -915,6 +924,7 @@ function SortLearners(a, b)
 
 function SortData()
 {
+	console.log("SortData");
 	//all learn instances NEED to be sorted to have the newest generation first. this is because the ShowInstance property simply shows
 	//the result from ValidateMatchup that worked first. ShowInstance defines the maximum allowed generation in nested chain searches.
 	//if we don't sort like this, valid chains can be missed because ShowInstance's generation is lower than it should be.

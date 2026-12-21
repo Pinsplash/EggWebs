@@ -556,6 +556,7 @@ function SearchRetryLoop(Chains, Learner, Nested, MaxDepth, MacroDepth, MaxGen)
 
 function SearchStart()
 {
+	console.log("SearchStart");
 	let Chains = [];
 	let MaxGen = g_Generations.length - 1;
 	if (g_SlowMode && !g_NoMoves)
