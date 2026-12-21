@@ -99,7 +99,7 @@ function ValidateMatchup(ClosedList, ParentList, Mother, Child, Father, BottomCh
 		//fathers must be male, mothers must be female
 		if (GetLearnerGenderRatio(Father) === GR_FEMALE_ONLY || GetLearnerGenderRatio(Mother) === GR_MALE_ONLY)
 			if (GetLearnerGenderRatio(Father) === GR_FEMALE_ONLY)
-				return [FATHER_FEMALE_ONLY, "Father is female only species"];
+				return [FATHER_FEMALE_ONLY, "Father " + GetLearnerSpecies(Father) + " is female only species"];
 			else
 				return [MOTHER_MALE_ONLY, "Mother " + GetLearnerSpecies(Mother) + " is male only species"];
 	}
