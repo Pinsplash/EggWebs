@@ -19,4 +19,4 @@ When a breeding chain (or combination of chains) is found, it will be presented 
 
 EggWebs is focused only on breeding. EggWebs assumes that all moves you give it are intended to be acquired through breeding and it will only work toward that end. If a move is not meant to be bred, simply don't feed it into EggWebs.
 
-<img width="2560" height="1332" alt="image" src="https://github.com/user-attachments/assets/28526a1b-18e0-4b8e-b0df-6180a4d27b11" />
+<img width="2560" height="1337" alt="image" src="https://github.com/user-attachments/assets/10a6439b-bc87-4aa3-84f2-4eb7f17d6505" />
