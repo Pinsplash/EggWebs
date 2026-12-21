@@ -1,12 +1,67 @@
 const Struct = (...keys) => ((...v) => keys.reduce((o, k, i) => { o[k] = v[i]; return o }, {}));
+
+//Species data
+//SpeciesName: Self-explanatory
+//EggGroup1: Self-explanatory
+//EggGroup2: Self-explanatory
+//SpeciesGenderRatio: Gender ratios, as detailed as it needs to be for breeding purposes
+//Evolutions: EvolveData structure
+//BaseFormOffset: Offset from my position in MonData to reach the base form of this species
+//Forms: List of forms the species has. If a game has multiple forms of a species, they are all listed and treated equally. If a species has a new form in a game after the one in question, there are no forms listed.
 const SpeciesInfo = Struct("SpeciesName", "EggGroup1", "EggGroup2", "SpeciesGenderRatio", "Evolutions", "BaseFormOffset", "Forms");
+
+//Generation
+//BulbaHeader: A wikitext string that identifies a section associated with this generation
+//GameCombo: Identifier of which games Bulbapedia associates with a wikitext column (mainly important for Gen 7+)
+//UniversalTMs: List of TMs that are listed in a special way on Bulbapedia due to their massive distribution
+//MonData: List of SpeciesInfo structs for every Pokemon in the generation
 const Generation = Struct("BulbaHeader", "GameCombo", "UniversalTMs", "MonData");
+
+//Game data
+//UIName: Name to show in web UI
+//GenerationNum: Identifier of generation this game belongs to
+//Acronym: Acronym of game name for cases where a table denotes a difference between games by annotating data with acronyms
+//GameNum: Identifier of game or group of games that have distinct characteristics for breeding (eg ruby/sapphire, emerald, diamond/pearl, platinum)
+//GameIsAllowed: User allows moves to come from this game
 const GameData = Struct("UIName", "GenerationNum", "Acronym", "GameNum", "GameIsAllowed");
+
+//An instance of a method of a Pokemon learning a move (eg learning a move at level 1, level 40, and by TM)
+//LearnLevel: If learning the move by level, the level in question
+//LearnMethod: The method of learning the move (level, TM, Egg etc)
+//LearnsInGame: Game the move is learned in
+//OriginalLearn: MoveLearner struct which the move came from, in the case of learning a move at a previous evolutionary stage
+//TMOfInterest: This is a TM instance which meets the conditions to be top-level
+//EraseMe: Delete this instance at the end of an operation
+//UserRejected: User does not want to use this instance
+//LearnID: ID assigned during creation
 const LearnInstance = Struct("LearnLevel", "LearnMethod", "LearnsInGame", "OriginalLearn", "TMOfInterest", "EraseMe", "UserRejected", "LearnID");
+
+//Container for data about a species learning a move
+//Form: Self-explanatory
+//MoveName: Self-explanatory
+//LearnMonInfo: SpeciesInfo structure
+//Instances: List of LearnInstance structs
+//ShowInstance: A LearnInstance to show in UI which has already been determined to be appropriate to show to the user
 const MoveLearner = Struct("Form", "MoveName", "LearnMonInfo", "Instances", "ShowInstance");
+
+//Chain of breeding Pokemon to be shown to user
+//LearnList: List of MoveLearner structs
 const BreedChain = Struct("LearnList");
+
+//Container of data for accomplishing goals in combo mode
+//ComboMoves: List of names of moves user wants on target species
+//SatisfiedStatus: List of bools telling if the associated move in ComboMoves has found a usable father
 const ComboBreedData = Struct("ComboMoves", "SatisfiedStatus");
+
+//Form data
+//FormName: Self-explanatory
+//FormGenderRatio: Self-explanatory
 const FormData = Struct("FormName", "FormGenderRatio");
+
+//Evolution data
+//EvoOffset: Offset from my position in MonData to reach the evolved species
+//EvoForm: Form of evolved species I can become
+//RequiredForm: Form I must be to evolve into the new species and form
 const EvolveData = Struct("EvoOffset", "EvoForm", "RequiredForm");
 
 //gender ratios
